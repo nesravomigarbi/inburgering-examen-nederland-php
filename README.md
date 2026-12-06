@@ -54,4 +54,15 @@ CBS StatLine 37199ned and 85630NED (CC BY 4.0); IND Jaarcijfers 2023–2025 and 
 
 > Vomigarbi, N. (2026). Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025 (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/inburgering-examen-nederland-2026
 
+## Also available on
+
+- [Hugging Face](https://huggingface.co/datasets/examen-civique-test/inburgering-examen-nederland-2026)
+- [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/dutch-naturalisation-and-inburgering-exam-19852026)
+- [GitHub](https://github.com/nesravomigarbi/inburgering-examen-nederland-2026)
+- [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/inburgering-examen-nl-2026)
+- [Wikidata (Q142394867)](https://www.wikidata.org/wiki/Q142394867)
+- [Tableau Public](https://public.tableau.com/app/profile/nesra.vomigarbi/viz/Netherlandsnaturalisations20102025InburgeringExamendataset/Sheet1)
+- [Datawrapper](https://datawrapper.dwcdn.net/6O1rP/1/)
+- [Flourish](https://public.flourish.studio/visualisation/31161822/)
+
 Interactive practice tool built on this dataset: [Inburgering Examen](https://inburgering-examen.nl/)
