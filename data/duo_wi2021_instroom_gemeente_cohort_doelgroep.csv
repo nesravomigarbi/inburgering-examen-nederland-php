@@ -1,0 +1,4200 @@
+cohort,doelgroep,gemeente_code,gemeente_naam,aantal,opmerking
+2022,Asielstatushouder,-1,Onbekend,,"1-4 (privacy, DUO -1)"
+2022,Asielstatushouder,0000,Onbekend,5,
+2022,Asielstatushouder,0014,Groningen,338,
+2022,Asielstatushouder,0034,Almere,224,
+2022,Asielstatushouder,0037,Stadskanaal,29,
+2022,Asielstatushouder,0047,Veendam,25,
+2022,Asielstatushouder,0050,Zeewolde,17,
+2022,Asielstatushouder,0059,Achtkarspelen,19,
+2022,Asielstatushouder,0072,Harlingen,17,
+2022,Asielstatushouder,0074,Heerenveen,45,
+2022,Asielstatushouder,0080,Leeuwarden,190,
+2022,Asielstatushouder,0085,Ooststellingwerf,9,
+2022,Asielstatushouder,0086,Opsterland,26,
+2022,Asielstatushouder,0090,Smallingerland,35,
+2022,Asielstatushouder,0098,Weststellingwerf,15,
+2022,Asielstatushouder,0106,Assen,72,
+2022,Asielstatushouder,0109,Coevorden,27,
+2022,Asielstatushouder,0114,Emmen,102,
+2022,Asielstatushouder,0118,Hoogeveen,41,
+2022,Asielstatushouder,0119,Meppel,49,
+2022,Asielstatushouder,0141,Almelo,59,
+2022,Asielstatushouder,0147,Borne,20,
+2022,Asielstatushouder,0148,Dalfsen,26,
+2022,Asielstatushouder,0150,Deventer,115,
+2022,Asielstatushouder,0153,Enschede,178,
+2022,Asielstatushouder,0158,Haaksbergen,20,
+2022,Asielstatushouder,0160,Hardenberg,34,
+2022,Asielstatushouder,0163,Hellendoorn,34,
+2022,Asielstatushouder,0164,Hengelo,75,
+2022,Asielstatushouder,0166,Kampen,50,
+2022,Asielstatushouder,0168,Losser,14,
+2022,Asielstatushouder,0171,Noordoostpolder,35,
+2022,Asielstatushouder,0173,Oldenzaal,22,
+2022,Asielstatushouder,0175,Ommen,9,
+2022,Asielstatushouder,0177,Raalte,24,
+2022,Asielstatushouder,0180,Staphorst,15,
+2022,Asielstatushouder,0183,Tubbergen,13,
+2022,Asielstatushouder,0184,Urk,10,
+2022,Asielstatushouder,0189,Wierden,24,
+2022,Asielstatushouder,0193,Zwolle,154,
+2022,Asielstatushouder,0197,Aalten,25,
+2022,Asielstatushouder,0200,Apeldoorn,183,
+2022,Asielstatushouder,0202,Arnhem,218,
+2022,Asielstatushouder,0203,Barneveld,48,
+2022,Asielstatushouder,0209,Beuningen,31,
+2022,Asielstatushouder,0213,Brummen,8,
+2022,Asielstatushouder,0214,Buren,29,
+2022,Asielstatushouder,0216,Culemborg,34,
+2022,Asielstatushouder,0221,Doesburg,7,
+2022,Asielstatushouder,0222,Doetinchem,74,
+2022,Asielstatushouder,0225,Druten,17,
+2022,Asielstatushouder,0226,Duiven,21,
+2022,Asielstatushouder,0228,Ede,111,
+2022,Asielstatushouder,0230,Elburg,22,
+2022,Asielstatushouder,0232,Epe,31,
+2022,Asielstatushouder,0233,Ermelo,25,
+2022,Asielstatushouder,0243,Harderwijk,53,
+2022,Asielstatushouder,0244,Hattem,8,
+2022,Asielstatushouder,0246,Heerde,11,
+2022,Asielstatushouder,0252,Heumen,21,
+2022,Asielstatushouder,0262,Lochem,28,
+2022,Asielstatushouder,0263,Maasdriel,16,
+2022,Asielstatushouder,0267,Nijkerk,36,
+2022,Asielstatushouder,0268,Nijmegen,209,
+2022,Asielstatushouder,0269,Oldebroek,17,
+2022,Asielstatushouder,0273,Putten,20,
+2022,Asielstatushouder,0274,Renkum,40,
+2022,Asielstatushouder,0275,Rheden,32,
+2022,Asielstatushouder,0277,Rozendaal,,"1-4 (privacy, DUO -1)"
+2022,Asielstatushouder,0279,Scherpenzeel,9,
+2022,Asielstatushouder,0281,Tiel,43,
+2022,Asielstatushouder,0285,Voorst,22,
+2022,Asielstatushouder,0289,Wageningen,31,
+2022,Asielstatushouder,0293,Westervoort,10,
+2022,Asielstatushouder,0294,Winterswijk,33,
+2022,Asielstatushouder,0296,Wijchen,47,
+2022,Asielstatushouder,0297,Zaltbommel,18,
+2022,Asielstatushouder,0299,Zevenaar,34,
+2022,Asielstatushouder,0301,Zutphen,36,
+2022,Asielstatushouder,0302,Nunspeet,21,
+2022,Asielstatushouder,0303,Dronten,40,
+2022,Asielstatushouder,0307,Amersfoort,179,
+2022,Asielstatushouder,0308,Baarn,35,
+2022,Asielstatushouder,0310,De Bilt,42,
+2022,Asielstatushouder,0312,Bunnik,18,
+2022,Asielstatushouder,0313,Bunschoten,31,
+2022,Asielstatushouder,0317,Eemnes,9,
+2022,Asielstatushouder,0321,Houten,78,
+2022,Asielstatushouder,0327,Leusden,47,
+2022,Asielstatushouder,0331,Lopik,13,
+2022,Asielstatushouder,0335,Montfoort,17,
+2022,Asielstatushouder,0339,Renswoude,,"1-4 (privacy, DUO -1)"
+2022,Asielstatushouder,0340,Rhenen,22,
+2022,Asielstatushouder,0342,Soest,42,
+2022,Asielstatushouder,0344,Utrecht,429,
+2022,Asielstatushouder,0345,Veenendaal,85,
+2022,Asielstatushouder,0351,Woudenberg,11,
+2022,Asielstatushouder,0352,Wijk bij Duurstede,16,
+2022,Asielstatushouder,0353,IJsselstein,45,
+2022,Asielstatushouder,0355,Zeist,70,
+2022,Asielstatushouder,0356,Nieuwegein,80,
+2022,Asielstatushouder,0358,Aalsmeer,34,
+2022,Asielstatushouder,0361,Alkmaar,138,
+2022,Asielstatushouder,0362,Amstelveen,94,
+2022,Asielstatushouder,0363,Amsterdam,1047,
+2022,Asielstatushouder,0373,Bergen (NH.),38,
+2022,Asielstatushouder,0375,Beverwijk,51,
+2022,Asielstatushouder,0376,Blaricum,11,
+2022,Asielstatushouder,0377,Bloemendaal,38,
+2022,Asielstatushouder,0383,Castricum,18,
+2022,Asielstatushouder,0384,Diemen,33,
+2022,Asielstatushouder,0385,Edam-Volendam,26,
+2022,Asielstatushouder,0388,Enkhuizen,16,
+2022,Asielstatushouder,0392,Haarlem,202,
+2022,Asielstatushouder,0394,Haarlemmermeer,167,
+2022,Asielstatushouder,0396,Heemskerk,39,
+2022,Asielstatushouder,0397,Heemstede,36,
+2022,Asielstatushouder,0399,Heiloo,22,
+2022,Asielstatushouder,0400,Den Helder,62,
+2022,Asielstatushouder,0402,Hilversum,96,
+2022,Asielstatushouder,0405,Hoorn,91,
+2022,Asielstatushouder,0406,Huizen,25,
+2022,Asielstatushouder,0415,Landsmeer,7,
+2022,Asielstatushouder,0417,Laren,11,
+2022,Asielstatushouder,0420,Medemblik,48,
+2022,Asielstatushouder,0431,Oostzaan,11,
+2022,Asielstatushouder,0432,Opmeer,9,
+2022,Asielstatushouder,0437,Ouder-Amstel,18,
+2022,Asielstatushouder,0439,Purmerend,100,
+2022,Asielstatushouder,0441,Schagen,42,
+2022,Asielstatushouder,0448,Texel,13,
+2022,Asielstatushouder,0450,Uitgeest,12,
+2022,Asielstatushouder,0451,Uithoorn,34,
+2022,Asielstatushouder,0453,Velsen,98,
+2022,Asielstatushouder,0473,Zandvoort,21,
+2022,Asielstatushouder,0479,Zaanstad,194,
+2022,Asielstatushouder,0482,Alblasserdam,14,
+2022,Asielstatushouder,0484,Alphen aan den Rijn,122,
+2022,Asielstatushouder,0489,Barendrecht,85,
+2022,Asielstatushouder,0498,Drechterland,22,
+2022,Asielstatushouder,0502,Capelle aan den IJssel,70,
+2022,Asielstatushouder,0503,Delft,128,
+2022,Asielstatushouder,0505,Dordrecht,112,
+2022,Asielstatushouder,0512,Gorinchem,44,
+2022,Asielstatushouder,0513,Gouda,94,
+2022,Asielstatushouder,0518,'s-Gravenhage,640,
+2022,Asielstatushouder,0523,Hardinxveld-Giessendam,18,
+2022,Asielstatushouder,0531,Hendrik-Ido-Ambacht,35,
+2022,Asielstatushouder,0532,Stede Broec,18,
+2022,Asielstatushouder,0534,Hillegom,19,
+2022,Asielstatushouder,0537,Katwijk,74,
+2022,Asielstatushouder,0542,Krimpen aan den IJssel,33,
+2022,Asielstatushouder,0546,Leiden,183,
+2022,Asielstatushouder,0547,Leiderdorp,27,
+2022,Asielstatushouder,0553,Lisse,23,
+2022,Asielstatushouder,0556,Maassluis,56,
+2022,Asielstatushouder,0569,Nieuwkoop,31,
+2022,Asielstatushouder,0575,Noordwijk,32,
+2022,Asielstatushouder,0579,Oegstgeest,33,
+2022,Asielstatushouder,0589,Oudewater,8,
+2022,Asielstatushouder,0590,Papendrecht,32,
+2022,Asielstatushouder,0597,Ridderkerk,55,
+2022,Asielstatushouder,0599,Rotterdam,1015,
+2022,Asielstatushouder,0603,Rijswijk,107,
+2022,Asielstatushouder,0606,Schiedam,111,
+2022,Asielstatushouder,0610,Sliedrecht,26,
+2022,Asielstatushouder,0613,Albrandswaard,32,
+2022,Asielstatushouder,0622,Vlaardingen,92,
+2022,Asielstatushouder,0626,Voorschoten,31,
+2022,Asielstatushouder,0627,Waddinxveen,26,
+2022,Asielstatushouder,0629,Wassenaar,22,
+2022,Asielstatushouder,0632,Woerden,56,
+2022,Asielstatushouder,0637,Zoetermeer,160,
+2022,Asielstatushouder,0638,Zoeterwoude,12,
+2022,Asielstatushouder,0642,Zwijndrecht,46,
+2022,Asielstatushouder,0654,Borsele,13,
+2022,Asielstatushouder,0664,Goes,40,
+2022,Asielstatushouder,0668,West Maas en Waal,17,
+2022,Asielstatushouder,0677,Hulst,19,
+2022,Asielstatushouder,0678,Kapelle,12,
+2022,Asielstatushouder,0687,Middelburg,48,
+2022,Asielstatushouder,0703,Reimerswaal,19,
+2022,Asielstatushouder,0715,Terneuzen,54,
+2022,Asielstatushouder,0716,Tholen,18,
+2022,Asielstatushouder,0717,Veere,16,
+2022,Asielstatushouder,0718,Vlissingen,49,
+2022,Asielstatushouder,0736,De Ronde Venen,42,
+2022,Asielstatushouder,0737,Tytsjerksteradiel,40,
+2022,Asielstatushouder,0743,Asten,14,
+2022,Asielstatushouder,0744,Baarle-Nassau,6,
+2022,Asielstatushouder,0748,Bergen op Zoom,65,
+2022,Asielstatushouder,0753,Best,22,
+2022,Asielstatushouder,0755,Boekel,6,
+2022,Asielstatushouder,0757,Boxtel,36,
+2022,Asielstatushouder,0758,Breda,205,
+2022,Asielstatushouder,0762,Deurne,36,
+2022,Asielstatushouder,0765,Pekela,14,
+2022,Asielstatushouder,0766,Dongen,21,
+2022,Asielstatushouder,0770,Eersel,22,
+2022,Asielstatushouder,0772,Eindhoven,269,
+2022,Asielstatushouder,0777,Etten-Leur,50,
+2022,Asielstatushouder,0779,Geertruidenberg,20,
+2022,Asielstatushouder,0784,Gilze en Rijen,25,
+2022,Asielstatushouder,0785,Goirle,24,
+2022,Asielstatushouder,0794,Helmond,97,
+2022,Asielstatushouder,0796,'s-Hertogenbosch,152,
+2022,Asielstatushouder,0797,Heusden,33,
+2022,Asielstatushouder,0798,Hilvarenbeek,10,
+2022,Asielstatushouder,0809,Loon op Zand,22,
+2022,Asielstatushouder,0820,"Nuenen, Gerwen en Nederwetten",27,
+2022,Asielstatushouder,0823,Oirschot,20,
+2022,Asielstatushouder,0824,Oisterwijk,25,
+2022,Asielstatushouder,0826,Oosterhout,64,
+2022,Asielstatushouder,0828,Oss,103,
+2022,Asielstatushouder,0840,Rucphen,19,
+2022,Asielstatushouder,0845,Sint-Michielsgestel,30,
+2022,Asielstatushouder,0847,Someren,14,
+2022,Asielstatushouder,0848,Son en Breugel,6,
+2022,Asielstatushouder,0851,Steenbergen,20,
+2022,Asielstatushouder,0852,Waterland,13,
+2022,Asielstatushouder,0855,Tilburg,202,
+2022,Asielstatushouder,0858,Valkenswaard,26,
+2022,Asielstatushouder,0861,Veldhoven,41,
+2022,Asielstatushouder,0865,Vught,36,
+2022,Asielstatushouder,0866,Waalre,24,
+2022,Asielstatushouder,0867,Waalwijk,44,
+2022,Asielstatushouder,0873,Woensdrecht,19,
+2022,Asielstatushouder,0879,Zundert,13,
+2022,Asielstatushouder,0880,Wormerland,19,
+2022,Asielstatushouder,0882,Landgraaf,27,
+2022,Asielstatushouder,0888,Beek,16,
+2022,Asielstatushouder,0889,Beesel,14,
+2022,Asielstatushouder,0893,Bergen (L.),14,
+2022,Asielstatushouder,0899,Brunssum,27,
+2022,Asielstatushouder,0907,Gennep,15,
+2022,Asielstatushouder,0917,Heerlen,104,
+2022,Asielstatushouder,0928,Kerkrade,46,
+2022,Asielstatushouder,0935,Maastricht,130,
+2022,Asielstatushouder,0938,Meerssen,8,
+2022,Asielstatushouder,0944,Mook en Middelaar,17,
+2022,Asielstatushouder,0946,Nederweert,14,
+2022,Asielstatushouder,0957,Roermond,76,
+2022,Asielstatushouder,0965,Simpelveld,11,
+2022,Asielstatushouder,0971,Stein,30,
+2022,Asielstatushouder,0981,Vaals,8,
+2022,Asielstatushouder,0983,Venlo,113,
+2022,Asielstatushouder,0984,Venray,34,
+2022,Asielstatushouder,0986,Voerendaal,7,
+2022,Asielstatushouder,0988,Weert,62,
+2022,Asielstatushouder,0994,Valkenburg aan de Geul,9,
+2022,Asielstatushouder,0995,Lelystad,51,
+2022,Asielstatushouder,1507,Horst aan de Maas,28,
+2022,Asielstatushouder,1509,Oude IJsselstreek,25,
+2022,Asielstatushouder,1525,Teylingen,36,
+2022,Asielstatushouder,1581,Utrechtse Heuvelrug,43,
+2022,Asielstatushouder,1586,Oost Gelre,28,
+2022,Asielstatushouder,1598,Koggenland,21,
+2022,Asielstatushouder,1621,Lansingerland,69,
+2022,Asielstatushouder,1640,Leudal,34,
+2022,Asielstatushouder,1641,Maasgouw,18,
+2022,Asielstatushouder,1652,Gemert-Bakel,27,
+2022,Asielstatushouder,1655,Halderberge,49,
+2022,Asielstatushouder,1658,Heeze-Leende,9,
+2022,Asielstatushouder,1659,Laarbeek,20,
+2022,Asielstatushouder,1667,Reusel-De Mierden,6,
+2022,Asielstatushouder,1669,Roerdalen,25,
+2022,Asielstatushouder,1674,Roosendaal,79,
+2022,Asielstatushouder,1676,Schouwen-Duiveland,20,
+2022,Asielstatushouder,1680,Aa en Hunze,20,
+2022,Asielstatushouder,1681,Borger-Odoorn,14,
+2022,Asielstatushouder,1690,De Wolden,18,
+2022,Asielstatushouder,1695,Noord-Beveland,8,
+2022,Asielstatushouder,1696,Wijdemeren,25,
+2022,Asielstatushouder,1699,Noordenveld,20,
+2022,Asielstatushouder,1700,Twenterand,15,
+2022,Asielstatushouder,1701,Westerveld,15,
+2022,Asielstatushouder,1705,Lingewaard,48,
+2022,Asielstatushouder,1706,Cranendonck,21,
+2022,Asielstatushouder,1708,Steenwijkerland,25,
+2022,Asielstatushouder,1709,Moerdijk,39,
+2022,Asielstatushouder,1711,Echt-Susteren,29,
+2022,Asielstatushouder,1714,Sluis,16,
+2022,Asielstatushouder,1719,Drimmelen,20,
+2022,Asielstatushouder,1721,Bernheze,29,
+2022,Asielstatushouder,1723,Alphen-Chaam,11,
+2022,Asielstatushouder,1724,Bergeijk,13,
+2022,Asielstatushouder,1728,Bladel,11,
+2022,Asielstatushouder,1729,Gulpen-Wittem,8,
+2022,Asielstatushouder,1730,Tynaarlo,32,
+2022,Asielstatushouder,1731,Midden-Drenthe,42,
+2022,Asielstatushouder,1734,Overbetuwe,40,
+2022,Asielstatushouder,1735,Hof van Twente,35,
+2022,Asielstatushouder,1740,Neder-Betuwe,19,
+2022,Asielstatushouder,1742,Rijssen-Holten,25,
+2022,Asielstatushouder,1771,Geldrop-Mierlo,35,
+2022,Asielstatushouder,1773,Olst-Wijhe,15,
+2022,Asielstatushouder,1774,Dinkelland,14,
+2022,Asielstatushouder,1783,Westland,126,
+2022,Asielstatushouder,1842,Midden-Delfland,19,
+2022,Asielstatushouder,1859,Berkelland,34,
+2022,Asielstatushouder,1876,Bronckhorst,35,
+2022,Asielstatushouder,1883,Sittard-Geleen,72,
+2022,Asielstatushouder,1884,Kaag en Braassem,24,
+2022,Asielstatushouder,1891,Dantumadiel,17,
+2022,Asielstatushouder,1892,Zuidplas,46,
+2022,Asielstatushouder,1894,Peel en Maas,43,
+2022,Asielstatushouder,1895,Oldambt,55,
+2022,Asielstatushouder,1896,Zwartewaterland,9,
+2022,Asielstatushouder,1900,Súdwest-Fryslân,62,
+2022,Asielstatushouder,1901,Bodegraven-Reeuwijk,40,
+2022,Asielstatushouder,1903,Eijsden-Margraten,16,
+2022,Asielstatushouder,1904,Stichtse Vecht,56,
+2022,Asielstatushouder,1911,Hollands Kroon,48,
+2022,Asielstatushouder,1916,Leidschendam-Voorburg,102,
+2022,Asielstatushouder,1924,Goeree-Overflakkee,36,
+2022,Asielstatushouder,1926,Pijnacker-Nootdorp,68,
+2022,Asielstatushouder,1930,Nissewaard,94,
+2022,Asielstatushouder,1931,Krimpenerwaard,46,
+2022,Asielstatushouder,1940,De Fryske Marren,36,
+2022,Asielstatushouder,1942,Gooise Meren,74,
+2022,Asielstatushouder,1945,Berg en Dal,30,
+2022,Asielstatushouder,1948,Meierijstad,97,
+2022,Asielstatushouder,1949,Waadhoeke,28,
+2022,Asielstatushouder,1950,Westerwolde,16,
+2022,Asielstatushouder,1952,Midden-Groningen,69,
+2022,Asielstatushouder,1954,Beekdaelen,14,
+2022,Asielstatushouder,1955,Montferland,17,
+2022,Asielstatushouder,1959,Altena,48,
+2022,Asielstatushouder,1960,West Betuwe,50,
+2022,Asielstatushouder,1961,Vijfheerenlanden,57,
+2022,Asielstatushouder,1963,Hoeksche Waard,66,
+2022,Asielstatushouder,1966,Het Hogeland,52,
+2022,Asielstatushouder,1969,Westerkwartier,66,
+2022,Asielstatushouder,1970,Noardeast-Fryslan,34,
+2022,Asielstatushouder,1978,Molenlanden,32,
+2022,Asielstatushouder,1979,Eemsdelta,18,
+2022,Asielstatushouder,1980,Dijk en Waard,102,
+2022,Asielstatushouder,1982,Land van Cuijk,62,
+2022,Asielstatushouder,1991,Maashorst,52,
+2022,Asielstatushouder,1992,Voorne aan Zee,67,
+2022,Asielstatushouder,1999,Register Niet Ingezetenen (RNI),328,
+2022,Gezinsmigrant,-1,Onbekend,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0014,Groningen,69,
+2022,Gezinsmigrant,0034,Almere,151,
+2022,Gezinsmigrant,0037,Stadskanaal,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0047,Veendam,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0050,Zeewolde,6,
+2022,Gezinsmigrant,0059,Achtkarspelen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0072,Harlingen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0074,Heerenveen,10,
+2022,Gezinsmigrant,0080,Leeuwarden,30,
+2022,Gezinsmigrant,0085,Ooststellingwerf,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0086,Opsterland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0090,Smallingerland,15,
+2022,Gezinsmigrant,0096,Vlieland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0098,Weststellingwerf,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0106,Assen,21,
+2022,Gezinsmigrant,0109,Coevorden,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0114,Emmen,14,
+2022,Gezinsmigrant,0118,Hoogeveen,11,
+2022,Gezinsmigrant,0119,Meppel,10,
+2022,Gezinsmigrant,0141,Almelo,25,
+2022,Gezinsmigrant,0147,Borne,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0148,Dalfsen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0150,Deventer,35,
+2022,Gezinsmigrant,0153,Enschede,48,
+2022,Gezinsmigrant,0158,Haaksbergen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0160,Hardenberg,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0163,Hellendoorn,6,
+2022,Gezinsmigrant,0164,Hengelo,21,
+2022,Gezinsmigrant,0166,Kampen,13,
+2022,Gezinsmigrant,0168,Losser,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0171,Noordoostpolder,8,
+2022,Gezinsmigrant,0173,Oldenzaal,5,
+2022,Gezinsmigrant,0175,Ommen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0177,Raalte,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0183,Tubbergen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0184,Urk,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0189,Wierden,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0193,Zwolle,50,
+2022,Gezinsmigrant,0197,Aalten,5,
+2022,Gezinsmigrant,0200,Apeldoorn,42,
+2022,Gezinsmigrant,0202,Arnhem,83,
+2022,Gezinsmigrant,0203,Barneveld,6,
+2022,Gezinsmigrant,0209,Beuningen,7,
+2022,Gezinsmigrant,0213,Brummen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0214,Buren,5,
+2022,Gezinsmigrant,0216,Culemborg,7,
+2022,Gezinsmigrant,0221,Doesburg,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0222,Doetinchem,16,
+2022,Gezinsmigrant,0225,Druten,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0226,Duiven,10,
+2022,Gezinsmigrant,0228,Ede,51,
+2022,Gezinsmigrant,0232,Epe,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0233,Ermelo,5,
+2022,Gezinsmigrant,0243,Harderwijk,11,
+2022,Gezinsmigrant,0246,Heerde,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0252,Heumen,5,
+2022,Gezinsmigrant,0262,Lochem,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0263,Maasdriel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0267,Nijkerk,7,
+2022,Gezinsmigrant,0268,Nijmegen,54,
+2022,Gezinsmigrant,0269,Oldebroek,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0273,Putten,5,
+2022,Gezinsmigrant,0274,Renkum,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0275,Rheden,9,
+2022,Gezinsmigrant,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0281,Tiel,17,
+2022,Gezinsmigrant,0285,Voorst,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0289,Wageningen,15,
+2022,Gezinsmigrant,0293,Westervoort,7,
+2022,Gezinsmigrant,0294,Winterswijk,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0296,Wijchen,11,
+2022,Gezinsmigrant,0297,Zaltbommel,9,
+2022,Gezinsmigrant,0299,Zevenaar,8,
+2022,Gezinsmigrant,0301,Zutphen,5,
+2022,Gezinsmigrant,0302,Nunspeet,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0303,Dronten,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0307,Amersfoort,62,
+2022,Gezinsmigrant,0308,Baarn,5,
+2022,Gezinsmigrant,0310,De Bilt,17,
+2022,Gezinsmigrant,0312,Bunnik,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0313,Bunschoten,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0317,Eemnes,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0321,Houten,10,
+2022,Gezinsmigrant,0327,Leusden,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0331,Lopik,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0335,Montfoort,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0339,Renswoude,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0340,Rhenen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0342,Soest,9,
+2022,Gezinsmigrant,0344,Utrecht,195,
+2022,Gezinsmigrant,0345,Veenendaal,33,
+2022,Gezinsmigrant,0351,Woudenberg,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0352,Wijk bij Duurstede,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0353,IJsselstein,9,
+2022,Gezinsmigrant,0355,Zeist,19,
+2022,Gezinsmigrant,0356,Nieuwegein,36,
+2022,Gezinsmigrant,0358,Aalsmeer,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0361,Alkmaar,52,
+2022,Gezinsmigrant,0362,Amstelveen,45,
+2022,Gezinsmigrant,0363,Amsterdam,654,
+2022,Gezinsmigrant,0373,Bergen (NH.),6,
+2022,Gezinsmigrant,0375,Beverwijk,9,
+2022,Gezinsmigrant,0376,Blaricum,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0377,Bloemendaal,7,
+2022,Gezinsmigrant,0383,Castricum,6,
+2022,Gezinsmigrant,0384,Diemen,14,
+2022,Gezinsmigrant,0385,Edam-Volendam,7,
+2022,Gezinsmigrant,0388,Enkhuizen,9,
+2022,Gezinsmigrant,0392,Haarlem,72,
+2022,Gezinsmigrant,0394,Haarlemmermeer,75,
+2022,Gezinsmigrant,0396,Heemskerk,10,
+2022,Gezinsmigrant,0397,Heemstede,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0399,Heiloo,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0400,Den Helder,24,
+2022,Gezinsmigrant,0402,Hilversum,39,
+2022,Gezinsmigrant,0405,Hoorn,35,
+2022,Gezinsmigrant,0406,Huizen,17,
+2022,Gezinsmigrant,0415,Landsmeer,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0417,Laren,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0420,Medemblik,5,
+2022,Gezinsmigrant,0431,Oostzaan,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0432,Opmeer,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0437,Ouder-Amstel,7,
+2022,Gezinsmigrant,0439,Purmerend,45,
+2022,Gezinsmigrant,0441,Schagen,11,
+2022,Gezinsmigrant,0448,Texel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0450,Uitgeest,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0451,Uithoorn,14,
+2022,Gezinsmigrant,0453,Velsen,19,
+2022,Gezinsmigrant,0473,Zandvoort,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0479,Zaanstad,88,
+2022,Gezinsmigrant,0482,Alblasserdam,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0484,Alphen aan den Rijn,36,
+2022,Gezinsmigrant,0489,Barendrecht,15,
+2022,Gezinsmigrant,0498,Drechterland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0502,Capelle aan den IJssel,31,
+2022,Gezinsmigrant,0503,Delft,51,
+2022,Gezinsmigrant,0505,Dordrecht,55,
+2022,Gezinsmigrant,0512,Gorinchem,12,
+2022,Gezinsmigrant,0513,Gouda,41,
+2022,Gezinsmigrant,0518,'s-Gravenhage,495,
+2022,Gezinsmigrant,0523,Hardinxveld-Giessendam,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0531,Hendrik-Ido-Ambacht,10,
+2022,Gezinsmigrant,0532,Stede Broec,6,
+2022,Gezinsmigrant,0534,Hillegom,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0537,Katwijk,16,
+2022,Gezinsmigrant,0542,Krimpen aan den IJssel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0546,Leiden,61,
+2022,Gezinsmigrant,0547,Leiderdorp,8,
+2022,Gezinsmigrant,0553,Lisse,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0556,Maassluis,15,
+2022,Gezinsmigrant,0569,Nieuwkoop,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0575,Noordwijk,11,
+2022,Gezinsmigrant,0579,Oegstgeest,18,
+2022,Gezinsmigrant,0589,Oudewater,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0590,Papendrecht,6,
+2022,Gezinsmigrant,0597,Ridderkerk,16,
+2022,Gezinsmigrant,0599,Rotterdam,515,
+2022,Gezinsmigrant,0603,Rijswijk,33,
+2022,Gezinsmigrant,0606,Schiedam,47,
+2022,Gezinsmigrant,0610,Sliedrecht,5,
+2022,Gezinsmigrant,0613,Albrandswaard,5,
+2022,Gezinsmigrant,0622,Vlaardingen,40,
+2022,Gezinsmigrant,0626,Voorschoten,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0627,Waddinxveen,12,
+2022,Gezinsmigrant,0629,Wassenaar,10,
+2022,Gezinsmigrant,0632,Woerden,13,
+2022,Gezinsmigrant,0637,Zoetermeer,65,
+2022,Gezinsmigrant,0638,Zoeterwoude,7,
+2022,Gezinsmigrant,0642,Zwijndrecht,14,
+2022,Gezinsmigrant,0654,Borsele,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0664,Goes,13,
+2022,Gezinsmigrant,0668,West Maas en Waal,5,
+2022,Gezinsmigrant,0677,Hulst,5,
+2022,Gezinsmigrant,0678,Kapelle,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0687,Middelburg,23,
+2022,Gezinsmigrant,0703,Reimerswaal,5,
+2022,Gezinsmigrant,0715,Terneuzen,24,
+2022,Gezinsmigrant,0716,Tholen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0717,Veere,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0718,Vlissingen,21,
+2022,Gezinsmigrant,0736,De Ronde Venen,9,
+2022,Gezinsmigrant,0737,Tytsjerksteradiel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0744,Baarle-Nassau,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0748,Bergen op Zoom,27,
+2022,Gezinsmigrant,0753,Best,9,
+2022,Gezinsmigrant,0757,Boxtel,10,
+2022,Gezinsmigrant,0758,Breda,56,
+2022,Gezinsmigrant,0762,Deurne,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0765,Pekela,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0766,Dongen,6,
+2022,Gezinsmigrant,0770,Eersel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0772,Eindhoven,127,
+2022,Gezinsmigrant,0777,Etten-Leur,12,
+2022,Gezinsmigrant,0779,Geertruidenberg,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0784,Gilze en Rijen,11,
+2022,Gezinsmigrant,0785,Goirle,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0794,Helmond,42,
+2022,Gezinsmigrant,0796,'s-Hertogenbosch,58,
+2022,Gezinsmigrant,0797,Heusden,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0798,Hilvarenbeek,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0809,Loon op Zand,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0820,"Nuenen, Gerwen en Nederwetten",7,
+2022,Gezinsmigrant,0823,Oirschot,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0824,Oisterwijk,5,
+2022,Gezinsmigrant,0826,Oosterhout,17,
+2022,Gezinsmigrant,0828,Oss,23,
+2022,Gezinsmigrant,0840,Rucphen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0845,Sint-Michielsgestel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0847,Someren,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0848,Son en Breugel,5,
+2022,Gezinsmigrant,0851,Steenbergen,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0852,Waterland,5,
+2022,Gezinsmigrant,0855,Tilburg,75,
+2022,Gezinsmigrant,0858,Valkenswaard,5,
+2022,Gezinsmigrant,0861,Veldhoven,20,
+2022,Gezinsmigrant,0865,Vught,5,
+2022,Gezinsmigrant,0866,Waalre,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0867,Waalwijk,8,
+2022,Gezinsmigrant,0873,Woensdrecht,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0879,Zundert,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0880,Wormerland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0882,Landgraaf,8,
+2022,Gezinsmigrant,0888,Beek,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0889,Beesel,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0893,Bergen (L.),,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0899,Brunssum,6,
+2022,Gezinsmigrant,0907,Gennep,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0917,Heerlen,31,
+2022,Gezinsmigrant,0928,Kerkrade,8,
+2022,Gezinsmigrant,0935,Maastricht,31,
+2022,Gezinsmigrant,0944,Mook en Middelaar,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0946,Nederweert,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0957,Roermond,32,
+2022,Gezinsmigrant,0965,Simpelveld,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0971,Stein,8,
+2022,Gezinsmigrant,0983,Venlo,34,
+2022,Gezinsmigrant,0984,Venray,13,
+2022,Gezinsmigrant,0986,Voerendaal,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0988,Weert,8,
+2022,Gezinsmigrant,0994,Valkenburg aan de Geul,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,0995,Lelystad,48,
+2022,Gezinsmigrant,1507,Horst aan de Maas,8,
+2022,Gezinsmigrant,1509,Oude IJsselstreek,6,
+2022,Gezinsmigrant,1525,Teylingen,10,
+2022,Gezinsmigrant,1581,Utrechtse Heuvelrug,8,
+2022,Gezinsmigrant,1586,Oost Gelre,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1598,Koggenland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1621,Lansingerland,15,
+2022,Gezinsmigrant,1640,Leudal,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1641,Maasgouw,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1652,Gemert-Bakel,5,
+2022,Gezinsmigrant,1655,Halderberge,7,
+2022,Gezinsmigrant,1658,Heeze-Leende,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1659,Laarbeek,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1667,Reusel-De Mierden,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1669,Roerdalen,6,
+2022,Gezinsmigrant,1674,Roosendaal,19,
+2022,Gezinsmigrant,1676,Schouwen-Duiveland,5,
+2022,Gezinsmigrant,1680,Aa en Hunze,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1681,Borger-Odoorn,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1690,De Wolden,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1695,Noord-Beveland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1696,Wijdemeren,5,
+2022,Gezinsmigrant,1699,Noordenveld,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1700,Twenterand,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1701,Westerveld,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1705,Lingewaard,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1706,Cranendonck,7,
+2022,Gezinsmigrant,1708,Steenwijkerland,6,
+2022,Gezinsmigrant,1709,Moerdijk,5,
+2022,Gezinsmigrant,1711,Echt-Susteren,6,
+2022,Gezinsmigrant,1714,Sluis,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1719,Drimmelen,7,
+2022,Gezinsmigrant,1721,Bernheze,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1723,Alphen-Chaam,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1724,Bergeijk,6,
+2022,Gezinsmigrant,1729,Gulpen-Wittem,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1730,Tynaarlo,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1731,Midden-Drenthe,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1734,Overbetuwe,6,
+2022,Gezinsmigrant,1735,Hof van Twente,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1740,Neder-Betuwe,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1742,Rijssen-Holten,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1771,Geldrop-Mierlo,9,
+2022,Gezinsmigrant,1774,Dinkelland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1783,Westland,19,
+2022,Gezinsmigrant,1842,Midden-Delfland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1859,Berkelland,6,
+2022,Gezinsmigrant,1876,Bronckhorst,5,
+2022,Gezinsmigrant,1883,Sittard-Geleen,24,
+2022,Gezinsmigrant,1884,Kaag en Braassem,10,
+2022,Gezinsmigrant,1892,Zuidplas,9,
+2022,Gezinsmigrant,1894,Peel en Maas,7,
+2022,Gezinsmigrant,1895,Oldambt,6,
+2022,Gezinsmigrant,1896,Zwartewaterland,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1900,Súdwest-Fryslân,10,
+2022,Gezinsmigrant,1901,Bodegraven-Reeuwijk,9,
+2022,Gezinsmigrant,1903,Eijsden-Margraten,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1904,Stichtse Vecht,19,
+2022,Gezinsmigrant,1911,Hollands Kroon,6,
+2022,Gezinsmigrant,1916,Leidschendam-Voorburg,53,
+2022,Gezinsmigrant,1924,Goeree-Overflakkee,8,
+2022,Gezinsmigrant,1926,Pijnacker-Nootdorp,14,
+2022,Gezinsmigrant,1930,Nissewaard,27,
+2022,Gezinsmigrant,1931,Krimpenerwaard,12,
+2022,Gezinsmigrant,1940,De Fryske Marren,5,
+2022,Gezinsmigrant,1942,Gooise Meren,20,
+2022,Gezinsmigrant,1945,Berg en Dal,6,
+2022,Gezinsmigrant,1948,Meierijstad,13,
+2022,Gezinsmigrant,1949,Waadhoeke,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1950,Westerwolde,5,
+2022,Gezinsmigrant,1952,Midden-Groningen,11,
+2022,Gezinsmigrant,1955,Montferland,7,
+2022,Gezinsmigrant,1959,Altena,7,
+2022,Gezinsmigrant,1960,West Betuwe,12,
+2022,Gezinsmigrant,1961,Vijfheerenlanden,19,
+2022,Gezinsmigrant,1963,Hoeksche Waard,14,
+2022,Gezinsmigrant,1966,Het Hogeland,6,
+2022,Gezinsmigrant,1969,Westerkwartier,9,
+2022,Gezinsmigrant,1970,Noardeast-Fryslan,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1978,Molenlanden,,"1-4 (privacy, DUO -1)"
+2022,Gezinsmigrant,1979,Eemsdelta,8,
+2022,Gezinsmigrant,1980,Dijk en Waard,27,
+2022,Gezinsmigrant,1982,Land van Cuijk,17,
+2022,Gezinsmigrant,1991,Maashorst,9,
+2022,Gezinsmigrant,1992,Voorne aan Zee,19,
+2022,Gezinsmigrant,1999,Register Niet Ingezetenen (RNI),480,
+2022,Overig,0014,Groningen,12,
+2022,Overig,0034,Almere,17,
+2022,Overig,0037,Stadskanaal,,"1-4 (privacy, DUO -1)"
+2022,Overig,0047,Veendam,,"1-4 (privacy, DUO -1)"
+2022,Overig,0074,Heerenveen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0080,Leeuwarden,5,
+2022,Overig,0086,Opsterland,,"1-4 (privacy, DUO -1)"
+2022,Overig,0090,Smallingerland,,"1-4 (privacy, DUO -1)"
+2022,Overig,0106,Assen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0119,Meppel,,"1-4 (privacy, DUO -1)"
+2022,Overig,0141,Almelo,,"1-4 (privacy, DUO -1)"
+2022,Overig,0150,Deventer,,"1-4 (privacy, DUO -1)"
+2022,Overig,0153,Enschede,9,
+2022,Overig,0164,Hengelo,,"1-4 (privacy, DUO -1)"
+2022,Overig,0166,Kampen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0171,Noordoostpolder,,"1-4 (privacy, DUO -1)"
+2022,Overig,0173,Oldenzaal,,"1-4 (privacy, DUO -1)"
+2022,Overig,0193,Zwolle,,"1-4 (privacy, DUO -1)"
+2022,Overig,0200,Apeldoorn,11,
+2022,Overig,0202,Arnhem,6,
+2022,Overig,0203,Barneveld,,"1-4 (privacy, DUO -1)"
+2022,Overig,0214,Buren,,"1-4 (privacy, DUO -1)"
+2022,Overig,0221,Doesburg,,"1-4 (privacy, DUO -1)"
+2022,Overig,0226,Duiven,,"1-4 (privacy, DUO -1)"
+2022,Overig,0228,Ede,,"1-4 (privacy, DUO -1)"
+2022,Overig,0243,Harderwijk,,"1-4 (privacy, DUO -1)"
+2022,Overig,0268,Nijmegen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0281,Tiel,,"1-4 (privacy, DUO -1)"
+2022,Overig,0289,Wageningen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0296,Wijchen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0299,Zevenaar,,"1-4 (privacy, DUO -1)"
+2022,Overig,0303,Dronten,,"1-4 (privacy, DUO -1)"
+2022,Overig,0307,Amersfoort,14,
+2022,Overig,0308,Baarn,,"1-4 (privacy, DUO -1)"
+2022,Overig,0310,De Bilt,,"1-4 (privacy, DUO -1)"
+2022,Overig,0312,Bunnik,,"1-4 (privacy, DUO -1)"
+2022,Overig,0313,Bunschoten,,"1-4 (privacy, DUO -1)"
+2022,Overig,0317,Eemnes,,"1-4 (privacy, DUO -1)"
+2022,Overig,0321,Houten,,"1-4 (privacy, DUO -1)"
+2022,Overig,0340,Rhenen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0344,Utrecht,42,
+2022,Overig,0345,Veenendaal,,"1-4 (privacy, DUO -1)"
+2022,Overig,0353,IJsselstein,,"1-4 (privacy, DUO -1)"
+2022,Overig,0355,Zeist,,"1-4 (privacy, DUO -1)"
+2022,Overig,0356,Nieuwegein,,"1-4 (privacy, DUO -1)"
+2022,Overig,0358,Aalsmeer,,"1-4 (privacy, DUO -1)"
+2022,Overig,0361,Alkmaar,,"1-4 (privacy, DUO -1)"
+2022,Overig,0362,Amstelveen,10,
+2022,Overig,0363,Amsterdam,114,
+2022,Overig,0375,Beverwijk,,"1-4 (privacy, DUO -1)"
+2022,Overig,0383,Castricum,,"1-4 (privacy, DUO -1)"
+2022,Overig,0384,Diemen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0388,Enkhuizen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0392,Haarlem,,"1-4 (privacy, DUO -1)"
+2022,Overig,0394,Haarlemmermeer,9,
+2022,Overig,0396,Heemskerk,,"1-4 (privacy, DUO -1)"
+2022,Overig,0402,Hilversum,,"1-4 (privacy, DUO -1)"
+2022,Overig,0405,Hoorn,,"1-4 (privacy, DUO -1)"
+2022,Overig,0415,Landsmeer,,"1-4 (privacy, DUO -1)"
+2022,Overig,0431,Oostzaan,,"1-4 (privacy, DUO -1)"
+2022,Overig,0439,Purmerend,,"1-4 (privacy, DUO -1)"
+2022,Overig,0441,Schagen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0451,Uithoorn,,"1-4 (privacy, DUO -1)"
+2022,Overig,0453,Velsen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0473,Zandvoort,,"1-4 (privacy, DUO -1)"
+2022,Overig,0479,Zaanstad,5,
+2022,Overig,0484,Alphen aan den Rijn,8,
+2022,Overig,0489,Barendrecht,,"1-4 (privacy, DUO -1)"
+2022,Overig,0502,Capelle aan den IJssel,,"1-4 (privacy, DUO -1)"
+2022,Overig,0503,Delft,8,
+2022,Overig,0505,Dordrecht,,"1-4 (privacy, DUO -1)"
+2022,Overig,0512,Gorinchem,,"1-4 (privacy, DUO -1)"
+2022,Overig,0513,Gouda,5,
+2022,Overig,0518,'s-Gravenhage,89,
+2022,Overig,0532,Stede Broec,,"1-4 (privacy, DUO -1)"
+2022,Overig,0546,Leiden,9,
+2022,Overig,0547,Leiderdorp,,"1-4 (privacy, DUO -1)"
+2022,Overig,0556,Maassluis,,"1-4 (privacy, DUO -1)"
+2022,Overig,0569,Nieuwkoop,,"1-4 (privacy, DUO -1)"
+2022,Overig,0597,Ridderkerk,7,
+2022,Overig,0599,Rotterdam,76,
+2022,Overig,0603,Rijswijk,5,
+2022,Overig,0606,Schiedam,10,
+2022,Overig,0610,Sliedrecht,,"1-4 (privacy, DUO -1)"
+2022,Overig,0613,Albrandswaard,,"1-4 (privacy, DUO -1)"
+2022,Overig,0622,Vlaardingen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0626,Voorschoten,,"1-4 (privacy, DUO -1)"
+2022,Overig,0627,Waddinxveen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0629,Wassenaar,,"1-4 (privacy, DUO -1)"
+2022,Overig,0632,Woerden,,"1-4 (privacy, DUO -1)"
+2022,Overig,0637,Zoetermeer,6,
+2022,Overig,0664,Goes,,"1-4 (privacy, DUO -1)"
+2022,Overig,0715,Terneuzen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0718,Vlissingen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0736,De Ronde Venen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0748,Bergen op Zoom,,"1-4 (privacy, DUO -1)"
+2022,Overig,0753,Best,,"1-4 (privacy, DUO -1)"
+2022,Overig,0758,Breda,15,
+2022,Overig,0772,Eindhoven,28,
+2022,Overig,0794,Helmond,,"1-4 (privacy, DUO -1)"
+2022,Overig,0796,'s-Hertogenbosch,7,
+2022,Overig,0797,Heusden,,"1-4 (privacy, DUO -1)"
+2022,Overig,0826,Oosterhout,,"1-4 (privacy, DUO -1)"
+2022,Overig,0828,Oss,,"1-4 (privacy, DUO -1)"
+2022,Overig,0840,Rucphen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0855,Tilburg,8,
+2022,Overig,0867,Waalwijk,,"1-4 (privacy, DUO -1)"
+2022,Overig,0873,Woensdrecht,,"1-4 (privacy, DUO -1)"
+2022,Overig,0882,Landgraaf,,"1-4 (privacy, DUO -1)"
+2022,Overig,0917,Heerlen,,"1-4 (privacy, DUO -1)"
+2022,Overig,0935,Maastricht,6,
+2022,Overig,0944,Mook en Middelaar,,"1-4 (privacy, DUO -1)"
+2022,Overig,0957,Roermond,,"1-4 (privacy, DUO -1)"
+2022,Overig,0981,Vaals,,"1-4 (privacy, DUO -1)"
+2022,Overig,0983,Venlo,,"1-4 (privacy, DUO -1)"
+2022,Overig,0988,Weert,,"1-4 (privacy, DUO -1)"
+2022,Overig,0995,Lelystad,7,
+2022,Overig,1507,Horst aan de Maas,,"1-4 (privacy, DUO -1)"
+2022,Overig,1581,Utrechtse Heuvelrug,,"1-4 (privacy, DUO -1)"
+2022,Overig,1621,Lansingerland,,"1-4 (privacy, DUO -1)"
+2022,Overig,1655,Halderberge,,"1-4 (privacy, DUO -1)"
+2022,Overig,1659,Laarbeek,,"1-4 (privacy, DUO -1)"
+2022,Overig,1674,Roosendaal,,"1-4 (privacy, DUO -1)"
+2022,Overig,1696,Wijdemeren,,"1-4 (privacy, DUO -1)"
+2022,Overig,1699,Noordenveld,,"1-4 (privacy, DUO -1)"
+2022,Overig,1711,Echt-Susteren,,"1-4 (privacy, DUO -1)"
+2022,Overig,1721,Bernheze,,"1-4 (privacy, DUO -1)"
+2022,Overig,1730,Tynaarlo,,"1-4 (privacy, DUO -1)"
+2022,Overig,1734,Overbetuwe,,"1-4 (privacy, DUO -1)"
+2022,Overig,1735,Hof van Twente,,"1-4 (privacy, DUO -1)"
+2022,Overig,1742,Rijssen-Holten,,"1-4 (privacy, DUO -1)"
+2022,Overig,1783,Westland,,"1-4 (privacy, DUO -1)"
+2022,Overig,1883,Sittard-Geleen,,"1-4 (privacy, DUO -1)"
+2022,Overig,1884,Kaag en Braassem,,"1-4 (privacy, DUO -1)"
+2022,Overig,1892,Zuidplas,,"1-4 (privacy, DUO -1)"
+2022,Overig,1901,Bodegraven-Reeuwijk,,"1-4 (privacy, DUO -1)"
+2022,Overig,1904,Stichtse Vecht,,"1-4 (privacy, DUO -1)"
+2022,Overig,1916,Leidschendam-Voorburg,5,
+2022,Overig,1924,Goeree-Overflakkee,,"1-4 (privacy, DUO -1)"
+2022,Overig,1930,Nissewaard,,"1-4 (privacy, DUO -1)"
+2022,Overig,1931,Krimpenerwaard,,"1-4 (privacy, DUO -1)"
+2022,Overig,1942,Gooise Meren,,"1-4 (privacy, DUO -1)"
+2022,Overig,1952,Midden-Groningen,,"1-4 (privacy, DUO -1)"
+2022,Overig,1954,Beekdaelen,,"1-4 (privacy, DUO -1)"
+2022,Overig,1961,Vijfheerenlanden,,"1-4 (privacy, DUO -1)"
+2022,Overig,1963,Hoeksche Waard,,"1-4 (privacy, DUO -1)"
+2022,Overig,1980,Dijk en Waard,,"1-4 (privacy, DUO -1)"
+2022,Overig,1982,Land van Cuijk,,"1-4 (privacy, DUO -1)"
+2022,Overig,1992,Voorne aan Zee,6,
+2022,Overig,1999,Register Niet Ingezetenen (RNI),57,
+2023,Asielstatushouder,-1,Onbekend,18,
+2023,Asielstatushouder,0000,Onbekend,14,
+2023,Asielstatushouder,0014,Groningen,284,
+2023,Asielstatushouder,0034,Almere,345,
+2023,Asielstatushouder,0037,Stadskanaal,27,
+2023,Asielstatushouder,0047,Veendam,33,
+2023,Asielstatushouder,0050,Zeewolde,19,
+2023,Asielstatushouder,0059,Achtkarspelen,34,
+2023,Asielstatushouder,0072,Harlingen,17,
+2023,Asielstatushouder,0074,Heerenveen,54,
+2023,Asielstatushouder,0080,Leeuwarden,198,
+2023,Asielstatushouder,0085,Ooststellingwerf,27,
+2023,Asielstatushouder,0086,Opsterland,36,
+2023,Asielstatushouder,0090,Smallingerland,69,
+2023,Asielstatushouder,0098,Weststellingwerf,50,
+2023,Asielstatushouder,0106,Assen,93,
+2023,Asielstatushouder,0109,Coevorden,47,
+2023,Asielstatushouder,0114,Emmen,126,
+2023,Asielstatushouder,0118,Hoogeveen,74,
+2023,Asielstatushouder,0119,Meppel,33,
+2023,Asielstatushouder,0141,Almelo,106,
+2023,Asielstatushouder,0147,Borne,47,
+2023,Asielstatushouder,0148,Dalfsen,38,
+2023,Asielstatushouder,0150,Deventer,141,
+2023,Asielstatushouder,0153,Enschede,330,
+2023,Asielstatushouder,0158,Haaksbergen,32,
+2023,Asielstatushouder,0160,Hardenberg,97,
+2023,Asielstatushouder,0163,Hellendoorn,45,
+2023,Asielstatushouder,0164,Hengelo,155,
+2023,Asielstatushouder,0166,Kampen,67,
+2023,Asielstatushouder,0168,Losser,11,
+2023,Asielstatushouder,0171,Noordoostpolder,63,
+2023,Asielstatushouder,0173,Oldenzaal,31,
+2023,Asielstatushouder,0175,Ommen,12,
+2023,Asielstatushouder,0177,Raalte,52,
+2023,Asielstatushouder,0180,Staphorst,26,
+2023,Asielstatushouder,0183,Tubbergen,20,
+2023,Asielstatushouder,0184,Urk,25,
+2023,Asielstatushouder,0189,Wierden,37,
+2023,Asielstatushouder,0193,Zwolle,216,
+2023,Asielstatushouder,0197,Aalten,25,
+2023,Asielstatushouder,0200,Apeldoorn,172,
+2023,Asielstatushouder,0202,Arnhem,217,
+2023,Asielstatushouder,0203,Barneveld,69,
+2023,Asielstatushouder,0209,Beuningen,26,
+2023,Asielstatushouder,0213,Brummen,36,
+2023,Asielstatushouder,0214,Buren,32,
+2023,Asielstatushouder,0216,Culemborg,26,
+2023,Asielstatushouder,0221,Doesburg,24,
+2023,Asielstatushouder,0222,Doetinchem,64,
+2023,Asielstatushouder,0225,Druten,11,
+2023,Asielstatushouder,0226,Duiven,28,
+2023,Asielstatushouder,0228,Ede,134,
+2023,Asielstatushouder,0230,Elburg,35,
+2023,Asielstatushouder,0232,Epe,40,
+2023,Asielstatushouder,0233,Ermelo,38,
+2023,Asielstatushouder,0243,Harderwijk,67,
+2023,Asielstatushouder,0244,Hattem,19,
+2023,Asielstatushouder,0246,Heerde,13,
+2023,Asielstatushouder,0252,Heumen,17,
+2023,Asielstatushouder,0262,Lochem,31,
+2023,Asielstatushouder,0263,Maasdriel,32,
+2023,Asielstatushouder,0267,Nijkerk,57,
+2023,Asielstatushouder,0268,Nijmegen,288,
+2023,Asielstatushouder,0269,Oldebroek,23,
+2023,Asielstatushouder,0273,Putten,20,
+2023,Asielstatushouder,0274,Renkum,25,
+2023,Asielstatushouder,0275,Rheden,55,
+2023,Asielstatushouder,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2023,Asielstatushouder,0281,Tiel,34,
+2023,Asielstatushouder,0285,Voorst,32,
+2023,Asielstatushouder,0289,Wageningen,60,
+2023,Asielstatushouder,0293,Westervoort,22,
+2023,Asielstatushouder,0294,Winterswijk,42,
+2023,Asielstatushouder,0296,Wijchen,60,
+2023,Asielstatushouder,0297,Zaltbommel,33,
+2023,Asielstatushouder,0299,Zevenaar,53,
+2023,Asielstatushouder,0301,Zutphen,72,
+2023,Asielstatushouder,0302,Nunspeet,45,
+2023,Asielstatushouder,0303,Dronten,53,
+2023,Asielstatushouder,0307,Amersfoort,153,
+2023,Asielstatushouder,0308,Baarn,22,
+2023,Asielstatushouder,0310,De Bilt,49,
+2023,Asielstatushouder,0312,Bunnik,16,
+2023,Asielstatushouder,0313,Bunschoten,27,
+2023,Asielstatushouder,0317,Eemnes,9,
+2023,Asielstatushouder,0321,Houten,48,
+2023,Asielstatushouder,0327,Leusden,36,
+2023,Asielstatushouder,0331,Lopik,15,
+2023,Asielstatushouder,0335,Montfoort,19,
+2023,Asielstatushouder,0339,Renswoude,9,
+2023,Asielstatushouder,0340,Rhenen,18,
+2023,Asielstatushouder,0342,Soest,57,
+2023,Asielstatushouder,0344,Utrecht,412,
+2023,Asielstatushouder,0345,Veenendaal,81,
+2023,Asielstatushouder,0351,Woudenberg,12,
+2023,Asielstatushouder,0352,Wijk bij Duurstede,25,
+2023,Asielstatushouder,0353,IJsselstein,40,
+2023,Asielstatushouder,0355,Zeist,65,
+2023,Asielstatushouder,0356,Nieuwegein,65,
+2023,Asielstatushouder,0358,Aalsmeer,49,
+2023,Asielstatushouder,0361,Alkmaar,95,
+2023,Asielstatushouder,0362,Amstelveen,128,
+2023,Asielstatushouder,0363,Amsterdam,1108,
+2023,Asielstatushouder,0373,Bergen (NH.),34,
+2023,Asielstatushouder,0375,Beverwijk,62,
+2023,Asielstatushouder,0376,Blaricum,13,
+2023,Asielstatushouder,0377,Bloemendaal,17,
+2023,Asielstatushouder,0383,Castricum,25,
+2023,Asielstatushouder,0384,Diemen,46,
+2023,Asielstatushouder,0385,Edam-Volendam,43,
+2023,Asielstatushouder,0388,Enkhuizen,19,
+2023,Asielstatushouder,0392,Haarlem,201,
+2023,Asielstatushouder,0394,Haarlemmermeer,189,
+2023,Asielstatushouder,0396,Heemskerk,57,
+2023,Asielstatushouder,0397,Heemstede,29,
+2023,Asielstatushouder,0399,Heiloo,36,
+2023,Asielstatushouder,0400,Den Helder,61,
+2023,Asielstatushouder,0402,Hilversum,106,
+2023,Asielstatushouder,0405,Hoorn,80,
+2023,Asielstatushouder,0406,Huizen,35,
+2023,Asielstatushouder,0415,Landsmeer,15,
+2023,Asielstatushouder,0417,Laren,10,
+2023,Asielstatushouder,0420,Medemblik,45,
+2023,Asielstatushouder,0431,Oostzaan,15,
+2023,Asielstatushouder,0432,Opmeer,14,
+2023,Asielstatushouder,0437,Ouder-Amstel,27,
+2023,Asielstatushouder,0439,Purmerend,140,
+2023,Asielstatushouder,0441,Schagen,44,
+2023,Asielstatushouder,0448,Texel,12,
+2023,Asielstatushouder,0450,Uitgeest,22,
+2023,Asielstatushouder,0451,Uithoorn,41,
+2023,Asielstatushouder,0453,Velsen,87,
+2023,Asielstatushouder,0473,Zandvoort,19,
+2023,Asielstatushouder,0479,Zaanstad,209,
+2023,Asielstatushouder,0482,Alblasserdam,17,
+2023,Asielstatushouder,0484,Alphen aan den Rijn,110,
+2023,Asielstatushouder,0489,Barendrecht,47,
+2023,Asielstatushouder,0498,Drechterland,20,
+2023,Asielstatushouder,0502,Capelle aan den IJssel,84,
+2023,Asielstatushouder,0503,Delft,136,
+2023,Asielstatushouder,0505,Dordrecht,134,
+2023,Asielstatushouder,0512,Gorinchem,55,
+2023,Asielstatushouder,0513,Gouda,106,
+2023,Asielstatushouder,0518,'s-Gravenhage,781,
+2023,Asielstatushouder,0523,Hardinxveld-Giessendam,29,
+2023,Asielstatushouder,0531,Hendrik-Ido-Ambacht,23,
+2023,Asielstatushouder,0532,Stede Broec,25,
+2023,Asielstatushouder,0534,Hillegom,22,
+2023,Asielstatushouder,0537,Katwijk,57,
+2023,Asielstatushouder,0542,Krimpen aan den IJssel,34,
+2023,Asielstatushouder,0546,Leiden,151,
+2023,Asielstatushouder,0547,Leiderdorp,26,
+2023,Asielstatushouder,0553,Lisse,28,
+2023,Asielstatushouder,0556,Maassluis,38,
+2023,Asielstatushouder,0569,Nieuwkoop,21,
+2023,Asielstatushouder,0575,Noordwijk,43,
+2023,Asielstatushouder,0579,Oegstgeest,25,
+2023,Asielstatushouder,0589,Oudewater,11,
+2023,Asielstatushouder,0590,Papendrecht,28,
+2023,Asielstatushouder,0597,Ridderkerk,52,
+2023,Asielstatushouder,0599,Rotterdam,925,
+2023,Asielstatushouder,0603,Rijswijk,59,
+2023,Asielstatushouder,0606,Schiedam,78,
+2023,Asielstatushouder,0610,Sliedrecht,24,
+2023,Asielstatushouder,0613,Albrandswaard,32,
+2023,Asielstatushouder,0622,Vlaardingen,81,
+2023,Asielstatushouder,0626,Voorschoten,30,
+2023,Asielstatushouder,0627,Waddinxveen,35,
+2023,Asielstatushouder,0629,Wassenaar,25,
+2023,Asielstatushouder,0632,Woerden,75,
+2023,Asielstatushouder,0637,Zoetermeer,128,
+2023,Asielstatushouder,0638,Zoeterwoude,11,
+2023,Asielstatushouder,0642,Zwijndrecht,52,
+2023,Asielstatushouder,0654,Borsele,29,
+2023,Asielstatushouder,0664,Goes,69,
+2023,Asielstatushouder,0668,West Maas en Waal,33,
+2023,Asielstatushouder,0677,Hulst,24,
+2023,Asielstatushouder,0678,Kapelle,12,
+2023,Asielstatushouder,0687,Middelburg,86,
+2023,Asielstatushouder,0703,Reimerswaal,20,
+2023,Asielstatushouder,0715,Terneuzen,68,
+2023,Asielstatushouder,0716,Tholen,24,
+2023,Asielstatushouder,0717,Veere,11,
+2023,Asielstatushouder,0718,Vlissingen,61,
+2023,Asielstatushouder,0736,De Ronde Venen,56,
+2023,Asielstatushouder,0737,Tytsjerksteradiel,26,
+2023,Asielstatushouder,0743,Asten,18,
+2023,Asielstatushouder,0744,Baarle-Nassau,7,
+2023,Asielstatushouder,0748,Bergen op Zoom,125,
+2023,Asielstatushouder,0753,Best,35,
+2023,Asielstatushouder,0755,Boekel,9,
+2023,Asielstatushouder,0757,Boxtel,59,
+2023,Asielstatushouder,0758,Breda,266,
+2023,Asielstatushouder,0762,Deurne,37,
+2023,Asielstatushouder,0765,Pekela,19,
+2023,Asielstatushouder,0766,Dongen,32,
+2023,Asielstatushouder,0770,Eersel,18,
+2023,Asielstatushouder,0772,Eindhoven,396,
+2023,Asielstatushouder,0777,Etten-Leur,50,
+2023,Asielstatushouder,0779,Geertruidenberg,18,
+2023,Asielstatushouder,0784,Gilze en Rijen,40,
+2023,Asielstatushouder,0785,Goirle,30,
+2023,Asielstatushouder,0794,Helmond,113,
+2023,Asielstatushouder,0796,'s-Hertogenbosch,241,
+2023,Asielstatushouder,0797,Heusden,70,
+2023,Asielstatushouder,0798,Hilvarenbeek,20,
+2023,Asielstatushouder,0809,Loon op Zand,27,
+2023,Asielstatushouder,0820,"Nuenen, Gerwen en Nederwetten",34,
+2023,Asielstatushouder,0823,Oirschot,22,
+2023,Asielstatushouder,0824,Oisterwijk,32,
+2023,Asielstatushouder,0826,Oosterhout,68,
+2023,Asielstatushouder,0828,Oss,154,
+2023,Asielstatushouder,0840,Rucphen,29,
+2023,Asielstatushouder,0845,Sint-Michielsgestel,19,
+2023,Asielstatushouder,0847,Someren,25,
+2023,Asielstatushouder,0848,Son en Breugel,19,
+2023,Asielstatushouder,0851,Steenbergen,29,
+2023,Asielstatushouder,0852,Waterland,25,
+2023,Asielstatushouder,0855,Tilburg,236,
+2023,Asielstatushouder,0858,Valkenswaard,42,
+2023,Asielstatushouder,0861,Veldhoven,59,
+2023,Asielstatushouder,0865,Vught,30,
+2023,Asielstatushouder,0866,Waalre,22,
+2023,Asielstatushouder,0867,Waalwijk,73,
+2023,Asielstatushouder,0873,Woensdrecht,27,
+2023,Asielstatushouder,0879,Zundert,23,
+2023,Asielstatushouder,0880,Wormerland,16,
+2023,Asielstatushouder,0882,Landgraaf,26,
+2023,Asielstatushouder,0888,Beek,24,
+2023,Asielstatushouder,0889,Beesel,13,
+2023,Asielstatushouder,0893,Bergen (L.),14,
+2023,Asielstatushouder,0899,Brunssum,39,
+2023,Asielstatushouder,0907,Gennep,19,
+2023,Asielstatushouder,0917,Heerlen,90,
+2023,Asielstatushouder,0928,Kerkrade,59,
+2023,Asielstatushouder,0935,Maastricht,172,
+2023,Asielstatushouder,0938,Meerssen,21,
+2023,Asielstatushouder,0944,Mook en Middelaar,9,
+2023,Asielstatushouder,0946,Nederweert,13,
+2023,Asielstatushouder,0957,Roermond,76,
+2023,Asielstatushouder,0965,Simpelveld,12,
+2023,Asielstatushouder,0971,Stein,22,
+2023,Asielstatushouder,0981,Vaals,14,
+2023,Asielstatushouder,0983,Venlo,182,
+2023,Asielstatushouder,0984,Venray,51,
+2023,Asielstatushouder,0986,Voerendaal,13,
+2023,Asielstatushouder,0988,Weert,66,
+2023,Asielstatushouder,0994,Valkenburg aan de Geul,17,
+2023,Asielstatushouder,0995,Lelystad,103,
+2023,Asielstatushouder,1507,Horst aan de Maas,65,
+2023,Asielstatushouder,1509,Oude IJsselstreek,45,
+2023,Asielstatushouder,1525,Teylingen,38,
+2023,Asielstatushouder,1581,Utrechtse Heuvelrug,36,
+2023,Asielstatushouder,1586,Oost Gelre,28,
+2023,Asielstatushouder,1598,Koggenland,21,
+2023,Asielstatushouder,1621,Lansingerland,50,
+2023,Asielstatushouder,1640,Leudal,34,
+2023,Asielstatushouder,1641,Maasgouw,25,
+2023,Asielstatushouder,1652,Gemert-Bakel,32,
+2023,Asielstatushouder,1655,Halderberge,26,
+2023,Asielstatushouder,1658,Heeze-Leende,21,
+2023,Asielstatushouder,1659,Laarbeek,23,
+2023,Asielstatushouder,1667,Reusel-De Mierden,18,
+2023,Asielstatushouder,1669,Roerdalen,31,
+2023,Asielstatushouder,1674,Roosendaal,81,
+2023,Asielstatushouder,1676,Schouwen-Duiveland,26,
+2023,Asielstatushouder,1680,Aa en Hunze,35,
+2023,Asielstatushouder,1681,Borger-Odoorn,27,
+2023,Asielstatushouder,1690,De Wolden,27,
+2023,Asielstatushouder,1695,Noord-Beveland,8,
+2023,Asielstatushouder,1696,Wijdemeren,18,
+2023,Asielstatushouder,1699,Noordenveld,36,
+2023,Asielstatushouder,1700,Twenterand,36,
+2023,Asielstatushouder,1701,Westerveld,26,
+2023,Asielstatushouder,1705,Lingewaard,46,
+2023,Asielstatushouder,1706,Cranendonck,39,
+2023,Asielstatushouder,1708,Steenwijkerland,61,
+2023,Asielstatushouder,1709,Moerdijk,53,
+2023,Asielstatushouder,1711,Echt-Susteren,42,
+2023,Asielstatushouder,1714,Sluis,25,
+2023,Asielstatushouder,1719,Drimmelen,28,
+2023,Asielstatushouder,1721,Bernheze,27,
+2023,Asielstatushouder,1723,Alphen-Chaam,13,
+2023,Asielstatushouder,1724,Bergeijk,22,
+2023,Asielstatushouder,1728,Bladel,18,
+2023,Asielstatushouder,1729,Gulpen-Wittem,15,
+2023,Asielstatushouder,1730,Tynaarlo,48,
+2023,Asielstatushouder,1731,Midden-Drenthe,34,
+2023,Asielstatushouder,1734,Overbetuwe,47,
+2023,Asielstatushouder,1735,Hof van Twente,44,
+2023,Asielstatushouder,1740,Neder-Betuwe,18,
+2023,Asielstatushouder,1742,Rijssen-Holten,47,
+2023,Asielstatushouder,1771,Geldrop-Mierlo,47,
+2023,Asielstatushouder,1773,Olst-Wijhe,27,
+2023,Asielstatushouder,1774,Dinkelland,26,
+2023,Asielstatushouder,1783,Westland,125,
+2023,Asielstatushouder,1842,Midden-Delfland,20,
+2023,Asielstatushouder,1859,Berkelland,55,
+2023,Asielstatushouder,1876,Bronckhorst,34,
+2023,Asielstatushouder,1883,Sittard-Geleen,123,
+2023,Asielstatushouder,1884,Kaag en Braassem,19,
+2023,Asielstatushouder,1891,Dantumadiel,19,
+2023,Asielstatushouder,1892,Zuidplas,64,
+2023,Asielstatushouder,1894,Peel en Maas,53,
+2023,Asielstatushouder,1895,Oldambt,29,
+2023,Asielstatushouder,1896,Zwartewaterland,26,
+2023,Asielstatushouder,1900,Súdwest-Fryslân,100,
+2023,Asielstatushouder,1901,Bodegraven-Reeuwijk,49,
+2023,Asielstatushouder,1903,Eijsden-Margraten,28,
+2023,Asielstatushouder,1904,Stichtse Vecht,57,
+2023,Asielstatushouder,1911,Hollands Kroon,42,
+2023,Asielstatushouder,1916,Leidschendam-Voorburg,65,
+2023,Asielstatushouder,1924,Goeree-Overflakkee,66,
+2023,Asielstatushouder,1926,Pijnacker-Nootdorp,59,
+2023,Asielstatushouder,1930,Nissewaard,111,
+2023,Asielstatushouder,1931,Krimpenerwaard,71,
+2023,Asielstatushouder,1940,De Fryske Marren,62,
+2023,Asielstatushouder,1942,Gooise Meren,56,
+2023,Asielstatushouder,1945,Berg en Dal,38,
+2023,Asielstatushouder,1948,Meierijstad,107,
+2023,Asielstatushouder,1949,Waadhoeke,43,
+2023,Asielstatushouder,1950,Westerwolde,23,
+2023,Asielstatushouder,1952,Midden-Groningen,55,
+2023,Asielstatushouder,1954,Beekdaelen,36,
+2023,Asielstatushouder,1955,Montferland,50,
+2023,Asielstatushouder,1959,Altena,65,
+2023,Asielstatushouder,1960,West Betuwe,61,
+2023,Asielstatushouder,1961,Vijfheerenlanden,68,
+2023,Asielstatushouder,1963,Hoeksche Waard,81,
+2023,Asielstatushouder,1966,Het Hogeland,35,
+2023,Asielstatushouder,1969,Westerkwartier,44,
+2023,Asielstatushouder,1970,Noardeast-Fryslan,58,
+2023,Asielstatushouder,1978,Molenlanden,44,
+2023,Asielstatushouder,1979,Eemsdelta,14,
+2023,Asielstatushouder,1980,Dijk en Waard,118,
+2023,Asielstatushouder,1982,Land van Cuijk,118,
+2023,Asielstatushouder,1991,Maashorst,72,
+2023,Asielstatushouder,1992,Voorne aan Zee,59,
+2023,Asielstatushouder,1999,Register Niet Ingezetenen (RNI),342,
+2023,Gezinsmigrant,-1,Onbekend,6,
+2023,Gezinsmigrant,0014,Groningen,158,
+2023,Gezinsmigrant,0034,Almere,345,
+2023,Gezinsmigrant,0037,Stadskanaal,6,
+2023,Gezinsmigrant,0047,Veendam,11,
+2023,Gezinsmigrant,0050,Zeewolde,9,
+2023,Gezinsmigrant,0059,Achtkarspelen,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0060,Ameland,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0072,Harlingen,5,
+2023,Gezinsmigrant,0074,Heerenveen,25,
+2023,Gezinsmigrant,0080,Leeuwarden,84,
+2023,Gezinsmigrant,0085,Ooststellingwerf,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0086,Opsterland,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0090,Smallingerland,20,
+2023,Gezinsmigrant,0093,Terschelling,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0098,Weststellingwerf,5,
+2023,Gezinsmigrant,0106,Assen,36,
+2023,Gezinsmigrant,0109,Coevorden,7,
+2023,Gezinsmigrant,0114,Emmen,44,
+2023,Gezinsmigrant,0118,Hoogeveen,20,
+2023,Gezinsmigrant,0119,Meppel,13,
+2023,Gezinsmigrant,0141,Almelo,55,
+2023,Gezinsmigrant,0147,Borne,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0148,Dalfsen,8,
+2023,Gezinsmigrant,0150,Deventer,78,
+2023,Gezinsmigrant,0153,Enschede,116,
+2023,Gezinsmigrant,0158,Haaksbergen,5,
+2023,Gezinsmigrant,0160,Hardenberg,19,
+2023,Gezinsmigrant,0163,Hellendoorn,5,
+2023,Gezinsmigrant,0164,Hengelo,48,
+2023,Gezinsmigrant,0166,Kampen,23,
+2023,Gezinsmigrant,0168,Losser,6,
+2023,Gezinsmigrant,0171,Noordoostpolder,24,
+2023,Gezinsmigrant,0173,Oldenzaal,14,
+2023,Gezinsmigrant,0175,Ommen,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0177,Raalte,9,
+2023,Gezinsmigrant,0180,Staphorst,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0184,Urk,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0189,Wierden,6,
+2023,Gezinsmigrant,0193,Zwolle,72,
+2023,Gezinsmigrant,0197,Aalten,16,
+2023,Gezinsmigrant,0200,Apeldoorn,103,
+2023,Gezinsmigrant,0202,Arnhem,171,
+2023,Gezinsmigrant,0203,Barneveld,14,
+2023,Gezinsmigrant,0209,Beuningen,11,
+2023,Gezinsmigrant,0213,Brummen,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0214,Buren,9,
+2023,Gezinsmigrant,0216,Culemborg,18,
+2023,Gezinsmigrant,0221,Doesburg,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0222,Doetinchem,40,
+2023,Gezinsmigrant,0225,Druten,9,
+2023,Gezinsmigrant,0226,Duiven,15,
+2023,Gezinsmigrant,0228,Ede,66,
+2023,Gezinsmigrant,0230,Elburg,6,
+2023,Gezinsmigrant,0232,Epe,9,
+2023,Gezinsmigrant,0233,Ermelo,5,
+2023,Gezinsmigrant,0243,Harderwijk,25,
+2023,Gezinsmigrant,0246,Heerde,5,
+2023,Gezinsmigrant,0252,Heumen,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0262,Lochem,11,
+2023,Gezinsmigrant,0263,Maasdriel,9,
+2023,Gezinsmigrant,0267,Nijkerk,19,
+2023,Gezinsmigrant,0268,Nijmegen,124,
+2023,Gezinsmigrant,0269,Oldebroek,13,
+2023,Gezinsmigrant,0273,Putten,6,
+2023,Gezinsmigrant,0274,Renkum,6,
+2023,Gezinsmigrant,0275,Rheden,16,
+2023,Gezinsmigrant,0277,Rozendaal,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0281,Tiel,28,
+2023,Gezinsmigrant,0285,Voorst,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0289,Wageningen,26,
+2023,Gezinsmigrant,0293,Westervoort,8,
+2023,Gezinsmigrant,0294,Winterswijk,18,
+2023,Gezinsmigrant,0296,Wijchen,17,
+2023,Gezinsmigrant,0297,Zaltbommel,11,
+2023,Gezinsmigrant,0299,Zevenaar,22,
+2023,Gezinsmigrant,0301,Zutphen,27,
+2023,Gezinsmigrant,0302,Nunspeet,9,
+2023,Gezinsmigrant,0303,Dronten,15,
+2023,Gezinsmigrant,0307,Amersfoort,114,
+2023,Gezinsmigrant,0308,Baarn,10,
+2023,Gezinsmigrant,0310,De Bilt,20,
+2023,Gezinsmigrant,0312,Bunnik,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0313,Bunschoten,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0317,Eemnes,6,
+2023,Gezinsmigrant,0321,Houten,29,
+2023,Gezinsmigrant,0327,Leusden,11,
+2023,Gezinsmigrant,0331,Lopik,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0335,Montfoort,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0339,Renswoude,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0340,Rhenen,8,
+2023,Gezinsmigrant,0342,Soest,33,
+2023,Gezinsmigrant,0344,Utrecht,370,
+2023,Gezinsmigrant,0345,Veenendaal,43,
+2023,Gezinsmigrant,0351,Woudenberg,8,
+2023,Gezinsmigrant,0352,Wijk bij Duurstede,5,
+2023,Gezinsmigrant,0353,IJsselstein,16,
+2023,Gezinsmigrant,0355,Zeist,36,
+2023,Gezinsmigrant,0356,Nieuwegein,72,
+2023,Gezinsmigrant,0358,Aalsmeer,17,
+2023,Gezinsmigrant,0361,Alkmaar,78,
+2023,Gezinsmigrant,0362,Amstelveen,90,
+2023,Gezinsmigrant,0363,Amsterdam,1511,
+2023,Gezinsmigrant,0373,Bergen (NH.),9,
+2023,Gezinsmigrant,0375,Beverwijk,53,
+2023,Gezinsmigrant,0376,Blaricum,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0377,Bloemendaal,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0383,Castricum,13,
+2023,Gezinsmigrant,0384,Diemen,39,
+2023,Gezinsmigrant,0385,Edam-Volendam,14,
+2023,Gezinsmigrant,0388,Enkhuizen,9,
+2023,Gezinsmigrant,0392,Haarlem,141,
+2023,Gezinsmigrant,0394,Haarlemmermeer,134,
+2023,Gezinsmigrant,0396,Heemskerk,18,
+2023,Gezinsmigrant,0397,Heemstede,8,
+2023,Gezinsmigrant,0399,Heiloo,8,
+2023,Gezinsmigrant,0400,Den Helder,28,
+2023,Gezinsmigrant,0402,Hilversum,95,
+2023,Gezinsmigrant,0405,Hoorn,75,
+2023,Gezinsmigrant,0406,Huizen,24,
+2023,Gezinsmigrant,0415,Landsmeer,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0417,Laren,9,
+2023,Gezinsmigrant,0420,Medemblik,15,
+2023,Gezinsmigrant,0431,Oostzaan,11,
+2023,Gezinsmigrant,0432,Opmeer,5,
+2023,Gezinsmigrant,0437,Ouder-Amstel,11,
+2023,Gezinsmigrant,0439,Purmerend,104,
+2023,Gezinsmigrant,0441,Schagen,18,
+2023,Gezinsmigrant,0448,Texel,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0450,Uitgeest,5,
+2023,Gezinsmigrant,0451,Uithoorn,28,
+2023,Gezinsmigrant,0453,Velsen,53,
+2023,Gezinsmigrant,0473,Zandvoort,13,
+2023,Gezinsmigrant,0479,Zaanstad,193,
+2023,Gezinsmigrant,0482,Alblasserdam,5,
+2023,Gezinsmigrant,0484,Alphen aan den Rijn,83,
+2023,Gezinsmigrant,0489,Barendrecht,27,
+2023,Gezinsmigrant,0498,Drechterland,9,
+2023,Gezinsmigrant,0502,Capelle aan den IJssel,59,
+2023,Gezinsmigrant,0503,Delft,103,
+2023,Gezinsmigrant,0505,Dordrecht,86,
+2023,Gezinsmigrant,0512,Gorinchem,31,
+2023,Gezinsmigrant,0513,Gouda,80,
+2023,Gezinsmigrant,0518,'s-Gravenhage,785,
+2023,Gezinsmigrant,0523,Hardinxveld-Giessendam,7,
+2023,Gezinsmigrant,0531,Hendrik-Ido-Ambacht,12,
+2023,Gezinsmigrant,0532,Stede Broec,8,
+2023,Gezinsmigrant,0534,Hillegom,12,
+2023,Gezinsmigrant,0537,Katwijk,25,
+2023,Gezinsmigrant,0542,Krimpen aan den IJssel,12,
+2023,Gezinsmigrant,0546,Leiden,118,
+2023,Gezinsmigrant,0547,Leiderdorp,19,
+2023,Gezinsmigrant,0553,Lisse,5,
+2023,Gezinsmigrant,0556,Maassluis,23,
+2023,Gezinsmigrant,0569,Nieuwkoop,10,
+2023,Gezinsmigrant,0575,Noordwijk,25,
+2023,Gezinsmigrant,0579,Oegstgeest,22,
+2023,Gezinsmigrant,0589,Oudewater,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0590,Papendrecht,12,
+2023,Gezinsmigrant,0597,Ridderkerk,30,
+2023,Gezinsmigrant,0599,Rotterdam,849,
+2023,Gezinsmigrant,0603,Rijswijk,73,
+2023,Gezinsmigrant,0606,Schiedam,77,
+2023,Gezinsmigrant,0610,Sliedrecht,11,
+2023,Gezinsmigrant,0613,Albrandswaard,11,
+2023,Gezinsmigrant,0622,Vlaardingen,64,
+2023,Gezinsmigrant,0626,Voorschoten,9,
+2023,Gezinsmigrant,0627,Waddinxveen,13,
+2023,Gezinsmigrant,0629,Wassenaar,21,
+2023,Gezinsmigrant,0632,Woerden,26,
+2023,Gezinsmigrant,0637,Zoetermeer,97,
+2023,Gezinsmigrant,0638,Zoeterwoude,6,
+2023,Gezinsmigrant,0642,Zwijndrecht,28,
+2023,Gezinsmigrant,0654,Borsele,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0664,Goes,13,
+2023,Gezinsmigrant,0668,West Maas en Waal,12,
+2023,Gezinsmigrant,0677,Hulst,6,
+2023,Gezinsmigrant,0678,Kapelle,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0687,Middelburg,16,
+2023,Gezinsmigrant,0703,Reimerswaal,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0715,Terneuzen,27,
+2023,Gezinsmigrant,0716,Tholen,8,
+2023,Gezinsmigrant,0717,Veere,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0718,Vlissingen,29,
+2023,Gezinsmigrant,0736,De Ronde Venen,28,
+2023,Gezinsmigrant,0737,Tytsjerksteradiel,8,
+2023,Gezinsmigrant,0743,Asten,5,
+2023,Gezinsmigrant,0744,Baarle-Nassau,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0748,Bergen op Zoom,41,
+2023,Gezinsmigrant,0753,Best,17,
+2023,Gezinsmigrant,0757,Boxtel,11,
+2023,Gezinsmigrant,0758,Breda,105,
+2023,Gezinsmigrant,0762,Deurne,9,
+2023,Gezinsmigrant,0765,Pekela,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0766,Dongen,7,
+2023,Gezinsmigrant,0770,Eersel,5,
+2023,Gezinsmigrant,0772,Eindhoven,276,
+2023,Gezinsmigrant,0777,Etten-Leur,18,
+2023,Gezinsmigrant,0779,Geertruidenberg,7,
+2023,Gezinsmigrant,0784,Gilze en Rijen,7,
+2023,Gezinsmigrant,0785,Goirle,6,
+2023,Gezinsmigrant,0794,Helmond,42,
+2023,Gezinsmigrant,0796,'s-Hertogenbosch,113,
+2023,Gezinsmigrant,0797,Heusden,12,
+2023,Gezinsmigrant,0798,Hilvarenbeek,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0809,Loon op Zand,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0820,"Nuenen, Gerwen en Nederwetten",8,
+2023,Gezinsmigrant,0823,Oirschot,5,
+2023,Gezinsmigrant,0824,Oisterwijk,7,
+2023,Gezinsmigrant,0826,Oosterhout,28,
+2023,Gezinsmigrant,0828,Oss,44,
+2023,Gezinsmigrant,0840,Rucphen,6,
+2023,Gezinsmigrant,0845,Sint-Michielsgestel,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0847,Someren,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0848,Son en Breugel,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0851,Steenbergen,10,
+2023,Gezinsmigrant,0852,Waterland,5,
+2023,Gezinsmigrant,0855,Tilburg,141,
+2023,Gezinsmigrant,0858,Valkenswaard,8,
+2023,Gezinsmigrant,0861,Veldhoven,35,
+2023,Gezinsmigrant,0865,Vught,9,
+2023,Gezinsmigrant,0866,Waalre,8,
+2023,Gezinsmigrant,0867,Waalwijk,26,
+2023,Gezinsmigrant,0873,Woensdrecht,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0879,Zundert,5,
+2023,Gezinsmigrant,0880,Wormerland,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0882,Landgraaf,8,
+2023,Gezinsmigrant,0888,Beek,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0889,Beesel,6,
+2023,Gezinsmigrant,0893,Bergen (L.),,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0899,Brunssum,13,
+2023,Gezinsmigrant,0907,Gennep,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0917,Heerlen,55,
+2023,Gezinsmigrant,0928,Kerkrade,20,
+2023,Gezinsmigrant,0935,Maastricht,81,
+2023,Gezinsmigrant,0938,Meerssen,5,
+2023,Gezinsmigrant,0944,Mook en Middelaar,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0946,Nederweert,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0957,Roermond,53,
+2023,Gezinsmigrant,0965,Simpelveld,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0971,Stein,6,
+2023,Gezinsmigrant,0981,Vaals,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0983,Venlo,57,
+2023,Gezinsmigrant,0984,Venray,20,
+2023,Gezinsmigrant,0986,Voerendaal,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,0988,Weert,24,
+2023,Gezinsmigrant,0994,Valkenburg aan de Geul,5,
+2023,Gezinsmigrant,0995,Lelystad,112,
+2023,Gezinsmigrant,1507,Horst aan de Maas,10,
+2023,Gezinsmigrant,1509,Oude IJsselstreek,9,
+2023,Gezinsmigrant,1525,Teylingen,17,
+2023,Gezinsmigrant,1581,Utrechtse Heuvelrug,12,
+2023,Gezinsmigrant,1586,Oost Gelre,7,
+2023,Gezinsmigrant,1598,Koggenland,7,
+2023,Gezinsmigrant,1621,Lansingerland,23,
+2023,Gezinsmigrant,1640,Leudal,11,
+2023,Gezinsmigrant,1641,Maasgouw,9,
+2023,Gezinsmigrant,1652,Gemert-Bakel,11,
+2023,Gezinsmigrant,1655,Halderberge,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1658,Heeze-Leende,7,
+2023,Gezinsmigrant,1659,Laarbeek,9,
+2023,Gezinsmigrant,1667,Reusel-De Mierden,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1669,Roerdalen,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1674,Roosendaal,47,
+2023,Gezinsmigrant,1676,Schouwen-Duiveland,13,
+2023,Gezinsmigrant,1680,Aa en Hunze,5,
+2023,Gezinsmigrant,1681,Borger-Odoorn,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1690,De Wolden,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1695,Noord-Beveland,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1696,Wijdemeren,7,
+2023,Gezinsmigrant,1699,Noordenveld,5,
+2023,Gezinsmigrant,1700,Twenterand,11,
+2023,Gezinsmigrant,1701,Westerveld,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1705,Lingewaard,11,
+2023,Gezinsmigrant,1706,Cranendonck,8,
+2023,Gezinsmigrant,1708,Steenwijkerland,18,
+2023,Gezinsmigrant,1709,Moerdijk,12,
+2023,Gezinsmigrant,1711,Echt-Susteren,16,
+2023,Gezinsmigrant,1714,Sluis,8,
+2023,Gezinsmigrant,1719,Drimmelen,9,
+2023,Gezinsmigrant,1721,Bernheze,6,
+2023,Gezinsmigrant,1723,Alphen-Chaam,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1724,Bergeijk,6,
+2023,Gezinsmigrant,1728,Bladel,7,
+2023,Gezinsmigrant,1729,Gulpen-Wittem,6,
+2023,Gezinsmigrant,1730,Tynaarlo,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1731,Midden-Drenthe,9,
+2023,Gezinsmigrant,1734,Overbetuwe,13,
+2023,Gezinsmigrant,1735,Hof van Twente,8,
+2023,Gezinsmigrant,1740,Neder-Betuwe,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1742,Rijssen-Holten,13,
+2023,Gezinsmigrant,1771,Geldrop-Mierlo,17,
+2023,Gezinsmigrant,1773,Olst-Wijhe,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1774,Dinkelland,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1783,Westland,36,
+2023,Gezinsmigrant,1842,Midden-Delfland,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1859,Berkelland,15,
+2023,Gezinsmigrant,1876,Bronckhorst,6,
+2023,Gezinsmigrant,1883,Sittard-Geleen,47,
+2023,Gezinsmigrant,1884,Kaag en Braassem,8,
+2023,Gezinsmigrant,1891,Dantumadiel,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1892,Zuidplas,23,
+2023,Gezinsmigrant,1894,Peel en Maas,16,
+2023,Gezinsmigrant,1895,Oldambt,13,
+2023,Gezinsmigrant,1896,Zwartewaterland,7,
+2023,Gezinsmigrant,1900,Súdwest-Fryslân,25,
+2023,Gezinsmigrant,1901,Bodegraven-Reeuwijk,18,
+2023,Gezinsmigrant,1903,Eijsden-Margraten,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1904,Stichtse Vecht,40,
+2023,Gezinsmigrant,1911,Hollands Kroon,12,
+2023,Gezinsmigrant,1916,Leidschendam-Voorburg,64,
+2023,Gezinsmigrant,1924,Goeree-Overflakkee,9,
+2023,Gezinsmigrant,1926,Pijnacker-Nootdorp,26,
+2023,Gezinsmigrant,1930,Nissewaard,71,
+2023,Gezinsmigrant,1931,Krimpenerwaard,13,
+2023,Gezinsmigrant,1940,De Fryske Marren,10,
+2023,Gezinsmigrant,1942,Gooise Meren,30,
+2023,Gezinsmigrant,1945,Berg en Dal,15,
+2023,Gezinsmigrant,1948,Meierijstad,29,
+2023,Gezinsmigrant,1949,Waadhoeke,15,
+2023,Gezinsmigrant,1950,Westerwolde,,"1-4 (privacy, DUO -1)"
+2023,Gezinsmigrant,1952,Midden-Groningen,29,
+2023,Gezinsmigrant,1954,Beekdaelen,11,
+2023,Gezinsmigrant,1955,Montferland,10,
+2023,Gezinsmigrant,1959,Altena,11,
+2023,Gezinsmigrant,1960,West Betuwe,10,
+2023,Gezinsmigrant,1961,Vijfheerenlanden,25,
+2023,Gezinsmigrant,1963,Hoeksche Waard,26,
+2023,Gezinsmigrant,1966,Het Hogeland,14,
+2023,Gezinsmigrant,1969,Westerkwartier,9,
+2023,Gezinsmigrant,1970,Noardeast-Fryslan,12,
+2023,Gezinsmigrant,1978,Molenlanden,6,
+2023,Gezinsmigrant,1979,Eemsdelta,15,
+2023,Gezinsmigrant,1980,Dijk en Waard,49,
+2023,Gezinsmigrant,1982,Land van Cuijk,34,
+2023,Gezinsmigrant,1991,Maashorst,10,
+2023,Gezinsmigrant,1992,Voorne aan Zee,29,
+2023,Gezinsmigrant,1999,Register Niet Ingezetenen (RNI),782,
+2023,Overig,-1,Onbekend,,"1-4 (privacy, DUO -1)"
+2023,Overig,0014,Groningen,26,
+2023,Overig,0034,Almere,30,
+2023,Overig,0037,Stadskanaal,,"1-4 (privacy, DUO -1)"
+2023,Overig,0047,Veendam,,"1-4 (privacy, DUO -1)"
+2023,Overig,0074,Heerenveen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0080,Leeuwarden,12,
+2023,Overig,0085,Ooststellingwerf,,"1-4 (privacy, DUO -1)"
+2023,Overig,0090,Smallingerland,,"1-4 (privacy, DUO -1)"
+2023,Overig,0106,Assen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0114,Emmen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0118,Hoogeveen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0119,Meppel,,"1-4 (privacy, DUO -1)"
+2023,Overig,0141,Almelo,,"1-4 (privacy, DUO -1)"
+2023,Overig,0150,Deventer,,"1-4 (privacy, DUO -1)"
+2023,Overig,0153,Enschede,6,
+2023,Overig,0164,Hengelo,,"1-4 (privacy, DUO -1)"
+2023,Overig,0166,Kampen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0173,Oldenzaal,,"1-4 (privacy, DUO -1)"
+2023,Overig,0180,Staphorst,,"1-4 (privacy, DUO -1)"
+2023,Overig,0193,Zwolle,8,
+2023,Overig,0200,Apeldoorn,7,
+2023,Overig,0202,Arnhem,18,
+2023,Overig,0203,Barneveld,,"1-4 (privacy, DUO -1)"
+2023,Overig,0216,Culemborg,,"1-4 (privacy, DUO -1)"
+2023,Overig,0221,Doesburg,,"1-4 (privacy, DUO -1)"
+2023,Overig,0222,Doetinchem,,"1-4 (privacy, DUO -1)"
+2023,Overig,0228,Ede,5,
+2023,Overig,0232,Epe,,"1-4 (privacy, DUO -1)"
+2023,Overig,0233,Ermelo,,"1-4 (privacy, DUO -1)"
+2023,Overig,0246,Heerde,,"1-4 (privacy, DUO -1)"
+2023,Overig,0252,Heumen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0262,Lochem,,"1-4 (privacy, DUO -1)"
+2023,Overig,0267,Nijkerk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0268,Nijmegen,9,
+2023,Overig,0273,Putten,,"1-4 (privacy, DUO -1)"
+2023,Overig,0274,Renkum,,"1-4 (privacy, DUO -1)"
+2023,Overig,0275,Rheden,,"1-4 (privacy, DUO -1)"
+2023,Overig,0289,Wageningen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0293,Westervoort,,"1-4 (privacy, DUO -1)"
+2023,Overig,0296,Wijchen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0297,Zaltbommel,,"1-4 (privacy, DUO -1)"
+2023,Overig,0299,Zevenaar,,"1-4 (privacy, DUO -1)"
+2023,Overig,0301,Zutphen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0302,Nunspeet,,"1-4 (privacy, DUO -1)"
+2023,Overig,0303,Dronten,,"1-4 (privacy, DUO -1)"
+2023,Overig,0307,Amersfoort,15,
+2023,Overig,0308,Baarn,,"1-4 (privacy, DUO -1)"
+2023,Overig,0313,Bunschoten,,"1-4 (privacy, DUO -1)"
+2023,Overig,0321,Houten,,"1-4 (privacy, DUO -1)"
+2023,Overig,0340,Rhenen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0342,Soest,,"1-4 (privacy, DUO -1)"
+2023,Overig,0344,Utrecht,57,
+2023,Overig,0345,Veenendaal,,"1-4 (privacy, DUO -1)"
+2023,Overig,0351,Woudenberg,,"1-4 (privacy, DUO -1)"
+2023,Overig,0353,IJsselstein,,"1-4 (privacy, DUO -1)"
+2023,Overig,0355,Zeist,5,
+2023,Overig,0356,Nieuwegein,5,
+2023,Overig,0361,Alkmaar,6,
+2023,Overig,0362,Amstelveen,18,
+2023,Overig,0363,Amsterdam,228,
+2023,Overig,0375,Beverwijk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0383,Castricum,,"1-4 (privacy, DUO -1)"
+2023,Overig,0384,Diemen,7,
+2023,Overig,0388,Enkhuizen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0392,Haarlem,17,
+2023,Overig,0394,Haarlemmermeer,13,
+2023,Overig,0396,Heemskerk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0400,Den Helder,,"1-4 (privacy, DUO -1)"
+2023,Overig,0402,Hilversum,11,
+2023,Overig,0405,Hoorn,5,
+2023,Overig,0406,Huizen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0415,Landsmeer,,"1-4 (privacy, DUO -1)"
+2023,Overig,0417,Laren,,"1-4 (privacy, DUO -1)"
+2023,Overig,0420,Medemblik,,"1-4 (privacy, DUO -1)"
+2023,Overig,0431,Oostzaan,,"1-4 (privacy, DUO -1)"
+2023,Overig,0437,Ouder-Amstel,,"1-4 (privacy, DUO -1)"
+2023,Overig,0439,Purmerend,11,
+2023,Overig,0441,Schagen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0448,Texel,,"1-4 (privacy, DUO -1)"
+2023,Overig,0451,Uithoorn,,"1-4 (privacy, DUO -1)"
+2023,Overig,0453,Velsen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0473,Zandvoort,,"1-4 (privacy, DUO -1)"
+2023,Overig,0479,Zaanstad,21,
+2023,Overig,0484,Alphen aan den Rijn,5,
+2023,Overig,0489,Barendrecht,,"1-4 (privacy, DUO -1)"
+2023,Overig,0502,Capelle aan den IJssel,7,
+2023,Overig,0503,Delft,15,
+2023,Overig,0505,Dordrecht,9,
+2023,Overig,0512,Gorinchem,,"1-4 (privacy, DUO -1)"
+2023,Overig,0513,Gouda,6,
+2023,Overig,0518,'s-Gravenhage,120,
+2023,Overig,0532,Stede Broec,,"1-4 (privacy, DUO -1)"
+2023,Overig,0537,Katwijk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0546,Leiden,15,
+2023,Overig,0569,Nieuwkoop,,"1-4 (privacy, DUO -1)"
+2023,Overig,0575,Noordwijk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0579,Oegstgeest,,"1-4 (privacy, DUO -1)"
+2023,Overig,0589,Oudewater,,"1-4 (privacy, DUO -1)"
+2023,Overig,0590,Papendrecht,,"1-4 (privacy, DUO -1)"
+2023,Overig,0597,Ridderkerk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0599,Rotterdam,97,
+2023,Overig,0603,Rijswijk,9,
+2023,Overig,0606,Schiedam,9,
+2023,Overig,0622,Vlaardingen,5,
+2023,Overig,0626,Voorschoten,,"1-4 (privacy, DUO -1)"
+2023,Overig,0629,Wassenaar,,"1-4 (privacy, DUO -1)"
+2023,Overig,0632,Woerden,,"1-4 (privacy, DUO -1)"
+2023,Overig,0637,Zoetermeer,,"1-4 (privacy, DUO -1)"
+2023,Overig,0638,Zoeterwoude,,"1-4 (privacy, DUO -1)"
+2023,Overig,0664,Goes,,"1-4 (privacy, DUO -1)"
+2023,Overig,0678,Kapelle,,"1-4 (privacy, DUO -1)"
+2023,Overig,0715,Terneuzen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0718,Vlissingen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0736,De Ronde Venen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0743,Asten,,"1-4 (privacy, DUO -1)"
+2023,Overig,0748,Bergen op Zoom,,"1-4 (privacy, DUO -1)"
+2023,Overig,0753,Best,5,
+2023,Overig,0757,Boxtel,,"1-4 (privacy, DUO -1)"
+2023,Overig,0758,Breda,12,
+2023,Overig,0772,Eindhoven,31,
+2023,Overig,0777,Etten-Leur,,"1-4 (privacy, DUO -1)"
+2023,Overig,0784,Gilze en Rijen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0794,Helmond,6,
+2023,Overig,0796,'s-Hertogenbosch,6,
+2023,Overig,0820,"Nuenen, Gerwen en Nederwetten",,"1-4 (privacy, DUO -1)"
+2023,Overig,0824,Oisterwijk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0826,Oosterhout,,"1-4 (privacy, DUO -1)"
+2023,Overig,0828,Oss,,"1-4 (privacy, DUO -1)"
+2023,Overig,0840,Rucphen,,"1-4 (privacy, DUO -1)"
+2023,Overig,0845,Sint-Michielsgestel,,"1-4 (privacy, DUO -1)"
+2023,Overig,0852,Waterland,,"1-4 (privacy, DUO -1)"
+2023,Overig,0855,Tilburg,15,
+2023,Overig,0858,Valkenswaard,,"1-4 (privacy, DUO -1)"
+2023,Overig,0861,Veldhoven,,"1-4 (privacy, DUO -1)"
+2023,Overig,0865,Vught,,"1-4 (privacy, DUO -1)"
+2023,Overig,0867,Waalwijk,,"1-4 (privacy, DUO -1)"
+2023,Overig,0882,Landgraaf,,"1-4 (privacy, DUO -1)"
+2023,Overig,0888,Beek,,"1-4 (privacy, DUO -1)"
+2023,Overig,0899,Brunssum,,"1-4 (privacy, DUO -1)"
+2023,Overig,0907,Gennep,,"1-4 (privacy, DUO -1)"
+2023,Overig,0917,Heerlen,9,
+2023,Overig,0928,Kerkrade,,"1-4 (privacy, DUO -1)"
+2023,Overig,0935,Maastricht,14,
+2023,Overig,0957,Roermond,,"1-4 (privacy, DUO -1)"
+2023,Overig,0965,Simpelveld,,"1-4 (privacy, DUO -1)"
+2023,Overig,0981,Vaals,,"1-4 (privacy, DUO -1)"
+2023,Overig,0983,Venlo,5,
+2023,Overig,0984,Venray,,"1-4 (privacy, DUO -1)"
+2023,Overig,0988,Weert,,"1-4 (privacy, DUO -1)"
+2023,Overig,0994,Valkenburg aan de Geul,,"1-4 (privacy, DUO -1)"
+2023,Overig,0995,Lelystad,6,
+2023,Overig,1509,Oude IJsselstreek,,"1-4 (privacy, DUO -1)"
+2023,Overig,1581,Utrechtse Heuvelrug,,"1-4 (privacy, DUO -1)"
+2023,Overig,1586,Oost Gelre,,"1-4 (privacy, DUO -1)"
+2023,Overig,1621,Lansingerland,,"1-4 (privacy, DUO -1)"
+2023,Overig,1640,Leudal,,"1-4 (privacy, DUO -1)"
+2023,Overig,1641,Maasgouw,,"1-4 (privacy, DUO -1)"
+2023,Overig,1655,Halderberge,,"1-4 (privacy, DUO -1)"
+2023,Overig,1674,Roosendaal,7,
+2023,Overig,1676,Schouwen-Duiveland,,"1-4 (privacy, DUO -1)"
+2023,Overig,1700,Twenterand,,"1-4 (privacy, DUO -1)"
+2023,Overig,1705,Lingewaard,,"1-4 (privacy, DUO -1)"
+2023,Overig,1711,Echt-Susteren,,"1-4 (privacy, DUO -1)"
+2023,Overig,1721,Bernheze,,"1-4 (privacy, DUO -1)"
+2023,Overig,1724,Bergeijk,,"1-4 (privacy, DUO -1)"
+2023,Overig,1728,Bladel,,"1-4 (privacy, DUO -1)"
+2023,Overig,1730,Tynaarlo,,"1-4 (privacy, DUO -1)"
+2023,Overig,1734,Overbetuwe,,"1-4 (privacy, DUO -1)"
+2023,Overig,1735,Hof van Twente,,"1-4 (privacy, DUO -1)"
+2023,Overig,1742,Rijssen-Holten,,"1-4 (privacy, DUO -1)"
+2023,Overig,1783,Westland,,"1-4 (privacy, DUO -1)"
+2023,Overig,1859,Berkelland,,"1-4 (privacy, DUO -1)"
+2023,Overig,1883,Sittard-Geleen,,"1-4 (privacy, DUO -1)"
+2023,Overig,1892,Zuidplas,,"1-4 (privacy, DUO -1)"
+2023,Overig,1894,Peel en Maas,,"1-4 (privacy, DUO -1)"
+2023,Overig,1895,Oldambt,,"1-4 (privacy, DUO -1)"
+2023,Overig,1900,Súdwest-Fryslân,,"1-4 (privacy, DUO -1)"
+2023,Overig,1901,Bodegraven-Reeuwijk,,"1-4 (privacy, DUO -1)"
+2023,Overig,1904,Stichtse Vecht,5,
+2023,Overig,1911,Hollands Kroon,,"1-4 (privacy, DUO -1)"
+2023,Overig,1916,Leidschendam-Voorburg,9,
+2023,Overig,1924,Goeree-Overflakkee,,"1-4 (privacy, DUO -1)"
+2023,Overig,1926,Pijnacker-Nootdorp,,"1-4 (privacy, DUO -1)"
+2023,Overig,1930,Nissewaard,,"1-4 (privacy, DUO -1)"
+2023,Overig,1942,Gooise Meren,,"1-4 (privacy, DUO -1)"
+2023,Overig,1945,Berg en Dal,,"1-4 (privacy, DUO -1)"
+2023,Overig,1948,Meierijstad,,"1-4 (privacy, DUO -1)"
+2023,Overig,1960,West Betuwe,,"1-4 (privacy, DUO -1)"
+2023,Overig,1961,Vijfheerenlanden,,"1-4 (privacy, DUO -1)"
+2023,Overig,1963,Hoeksche Waard,,"1-4 (privacy, DUO -1)"
+2023,Overig,1966,Het Hogeland,,"1-4 (privacy, DUO -1)"
+2023,Overig,1969,Westerkwartier,,"1-4 (privacy, DUO -1)"
+2023,Overig,1978,Molenlanden,,"1-4 (privacy, DUO -1)"
+2023,Overig,1979,Eemsdelta,,"1-4 (privacy, DUO -1)"
+2023,Overig,1980,Dijk en Waard,5,
+2023,Overig,1991,Maashorst,,"1-4 (privacy, DUO -1)"
+2023,Overig,1992,Voorne aan Zee,,"1-4 (privacy, DUO -1)"
+2023,Overig,1999,Register Niet Ingezetenen (RNI),143,
+2024,Asielstatushouder,-1,Onbekend,37,
+2024,Asielstatushouder,0000,Onbekend,43,
+2024,Asielstatushouder,0014,Groningen,354,
+2024,Asielstatushouder,0034,Almere,281,
+2024,Asielstatushouder,0037,Stadskanaal,28,
+2024,Asielstatushouder,0047,Veendam,39,
+2024,Asielstatushouder,0050,Zeewolde,23,
+2024,Asielstatushouder,0059,Achtkarspelen,27,
+2024,Asielstatushouder,0072,Harlingen,23,
+2024,Asielstatushouder,0074,Heerenveen,69,
+2024,Asielstatushouder,0080,Leeuwarden,168,
+2024,Asielstatushouder,0085,Ooststellingwerf,42,
+2024,Asielstatushouder,0086,Opsterland,57,
+2024,Asielstatushouder,0090,Smallingerland,86,
+2024,Asielstatushouder,0098,Weststellingwerf,35,
+2024,Asielstatushouder,0106,Assen,114,
+2024,Asielstatushouder,0109,Coevorden,34,
+2024,Asielstatushouder,0114,Emmen,130,
+2024,Asielstatushouder,0118,Hoogeveen,76,
+2024,Asielstatushouder,0119,Meppel,37,
+2024,Asielstatushouder,0141,Almelo,93,
+2024,Asielstatushouder,0147,Borne,28,
+2024,Asielstatushouder,0148,Dalfsen,26,
+2024,Asielstatushouder,0150,Deventer,120,
+2024,Asielstatushouder,0153,Enschede,279,
+2024,Asielstatushouder,0158,Haaksbergen,34,
+2024,Asielstatushouder,0160,Hardenberg,78,
+2024,Asielstatushouder,0163,Hellendoorn,46,
+2024,Asielstatushouder,0164,Hengelo,143,
+2024,Asielstatushouder,0166,Kampen,77,
+2024,Asielstatushouder,0168,Losser,38,
+2024,Asielstatushouder,0171,Noordoostpolder,80,
+2024,Asielstatushouder,0173,Oldenzaal,33,
+2024,Asielstatushouder,0175,Ommen,28,
+2024,Asielstatushouder,0177,Raalte,74,
+2024,Asielstatushouder,0180,Staphorst,24,
+2024,Asielstatushouder,0183,Tubbergen,35,
+2024,Asielstatushouder,0184,Urk,9,
+2024,Asielstatushouder,0189,Wierden,27,
+2024,Asielstatushouder,0193,Zwolle,231,
+2024,Asielstatushouder,0197,Aalten,41,
+2024,Asielstatushouder,0200,Apeldoorn,249,
+2024,Asielstatushouder,0202,Arnhem,324,
+2024,Asielstatushouder,0203,Barneveld,48,
+2024,Asielstatushouder,0209,Beuningen,42,
+2024,Asielstatushouder,0213,Brummen,33,
+2024,Asielstatushouder,0214,Buren,41,
+2024,Asielstatushouder,0216,Culemborg,24,
+2024,Asielstatushouder,0221,Doesburg,15,
+2024,Asielstatushouder,0222,Doetinchem,77,
+2024,Asielstatushouder,0225,Druten,38,
+2024,Asielstatushouder,0226,Duiven,37,
+2024,Asielstatushouder,0228,Ede,212,
+2024,Asielstatushouder,0230,Elburg,33,
+2024,Asielstatushouder,0232,Epe,55,
+2024,Asielstatushouder,0233,Ermelo,41,
+2024,Asielstatushouder,0243,Harderwijk,93,
+2024,Asielstatushouder,0244,Hattem,22,
+2024,Asielstatushouder,0246,Heerde,30,
+2024,Asielstatushouder,0252,Heumen,22,
+2024,Asielstatushouder,0262,Lochem,56,
+2024,Asielstatushouder,0263,Maasdriel,39,
+2024,Asielstatushouder,0267,Nijkerk,85,
+2024,Asielstatushouder,0268,Nijmegen,344,
+2024,Asielstatushouder,0269,Oldebroek,32,
+2024,Asielstatushouder,0273,Putten,48,
+2024,Asielstatushouder,0274,Renkum,43,
+2024,Asielstatushouder,0275,Rheden,72,
+2024,Asielstatushouder,0277,Rozendaal,,"1-4 (privacy, DUO -1)"
+2024,Asielstatushouder,0279,Scherpenzeel,17,
+2024,Asielstatushouder,0281,Tiel,68,
+2024,Asielstatushouder,0285,Voorst,29,
+2024,Asielstatushouder,0289,Wageningen,56,
+2024,Asielstatushouder,0293,Westervoort,31,
+2024,Asielstatushouder,0294,Winterswijk,34,
+2024,Asielstatushouder,0296,Wijchen,87,
+2024,Asielstatushouder,0297,Zaltbommel,52,
+2024,Asielstatushouder,0299,Zevenaar,68,
+2024,Asielstatushouder,0301,Zutphen,80,
+2024,Asielstatushouder,0302,Nunspeet,37,
+2024,Asielstatushouder,0303,Dronten,58,
+2024,Asielstatushouder,0307,Amersfoort,258,
+2024,Asielstatushouder,0308,Baarn,34,
+2024,Asielstatushouder,0310,De Bilt,53,
+2024,Asielstatushouder,0312,Bunnik,23,
+2024,Asielstatushouder,0313,Bunschoten,35,
+2024,Asielstatushouder,0317,Eemnes,20,
+2024,Asielstatushouder,0321,Houten,59,
+2024,Asielstatushouder,0327,Leusden,46,
+2024,Asielstatushouder,0331,Lopik,26,
+2024,Asielstatushouder,0335,Montfoort,8,
+2024,Asielstatushouder,0339,Renswoude,,"1-4 (privacy, DUO -1)"
+2024,Asielstatushouder,0340,Rhenen,27,
+2024,Asielstatushouder,0342,Soest,62,
+2024,Asielstatushouder,0344,Utrecht,559,
+2024,Asielstatushouder,0345,Veenendaal,103,
+2024,Asielstatushouder,0351,Woudenberg,22,
+2024,Asielstatushouder,0352,Wijk bij Duurstede,26,
+2024,Asielstatushouder,0353,IJsselstein,31,
+2024,Asielstatushouder,0355,Zeist,68,
+2024,Asielstatushouder,0356,Nieuwegein,63,
+2024,Asielstatushouder,0358,Aalsmeer,31,
+2024,Asielstatushouder,0361,Alkmaar,120,
+2024,Asielstatushouder,0362,Amstelveen,107,
+2024,Asielstatushouder,0363,Amsterdam,1168,
+2024,Asielstatushouder,0373,Bergen (NH.),28,
+2024,Asielstatushouder,0375,Beverwijk,68,
+2024,Asielstatushouder,0376,Blaricum,14,
+2024,Asielstatushouder,0377,Bloemendaal,18,
+2024,Asielstatushouder,0383,Castricum,71,
+2024,Asielstatushouder,0384,Diemen,36,
+2024,Asielstatushouder,0385,Edam-Volendam,55,
+2024,Asielstatushouder,0388,Enkhuizen,34,
+2024,Asielstatushouder,0392,Haarlem,149,
+2024,Asielstatushouder,0394,Haarlemmermeer,191,
+2024,Asielstatushouder,0396,Heemskerk,53,
+2024,Asielstatushouder,0397,Heemstede,34,
+2024,Asielstatushouder,0399,Heiloo,33,
+2024,Asielstatushouder,0400,Den Helder,86,
+2024,Asielstatushouder,0402,Hilversum,147,
+2024,Asielstatushouder,0405,Hoorn,104,
+2024,Asielstatushouder,0406,Huizen,54,
+2024,Asielstatushouder,0415,Landsmeer,16,
+2024,Asielstatushouder,0417,Laren,10,
+2024,Asielstatushouder,0420,Medemblik,75,
+2024,Asielstatushouder,0431,Oostzaan,12,
+2024,Asielstatushouder,0432,Opmeer,19,
+2024,Asielstatushouder,0437,Ouder-Amstel,13,
+2024,Asielstatushouder,0439,Purmerend,73,
+2024,Asielstatushouder,0441,Schagen,79,
+2024,Asielstatushouder,0448,Texel,14,
+2024,Asielstatushouder,0450,Uitgeest,19,
+2024,Asielstatushouder,0451,Uithoorn,27,
+2024,Asielstatushouder,0453,Velsen,80,
+2024,Asielstatushouder,0473,Zandvoort,22,
+2024,Asielstatushouder,0479,Zaanstad,180,
+2024,Asielstatushouder,0482,Alblasserdam,37,
+2024,Asielstatushouder,0484,Alphen aan den Rijn,173,
+2024,Asielstatushouder,0489,Barendrecht,58,
+2024,Asielstatushouder,0498,Drechterland,28,
+2024,Asielstatushouder,0502,Capelle aan den IJssel,109,
+2024,Asielstatushouder,0503,Delft,131,
+2024,Asielstatushouder,0505,Dordrecht,230,
+2024,Asielstatushouder,0512,Gorinchem,65,
+2024,Asielstatushouder,0513,Gouda,84,
+2024,Asielstatushouder,0518,'s-Gravenhage,969,
+2024,Asielstatushouder,0523,Hardinxveld-Giessendam,31,
+2024,Asielstatushouder,0531,Hendrik-Ido-Ambacht,55,
+2024,Asielstatushouder,0532,Stede Broec,27,
+2024,Asielstatushouder,0534,Hillegom,40,
+2024,Asielstatushouder,0537,Katwijk,93,
+2024,Asielstatushouder,0542,Krimpen aan den IJssel,41,
+2024,Asielstatushouder,0546,Leiden,159,
+2024,Asielstatushouder,0547,Leiderdorp,41,
+2024,Asielstatushouder,0553,Lisse,29,
+2024,Asielstatushouder,0556,Maassluis,53,
+2024,Asielstatushouder,0569,Nieuwkoop,39,
+2024,Asielstatushouder,0575,Noordwijk,62,
+2024,Asielstatushouder,0579,Oegstgeest,24,
+2024,Asielstatushouder,0589,Oudewater,7,
+2024,Asielstatushouder,0590,Papendrecht,52,
+2024,Asielstatushouder,0597,Ridderkerk,58,
+2024,Asielstatushouder,0599,Rotterdam,743,
+2024,Asielstatushouder,0603,Rijswijk,83,
+2024,Asielstatushouder,0606,Schiedam,76,
+2024,Asielstatushouder,0610,Sliedrecht,56,
+2024,Asielstatushouder,0613,Albrandswaard,39,
+2024,Asielstatushouder,0622,Vlaardingen,119,
+2024,Asielstatushouder,0626,Voorschoten,42,
+2024,Asielstatushouder,0627,Waddinxveen,63,
+2024,Asielstatushouder,0629,Wassenaar,39,
+2024,Asielstatushouder,0632,Woerden,76,
+2024,Asielstatushouder,0637,Zoetermeer,161,
+2024,Asielstatushouder,0638,Zoeterwoude,12,
+2024,Asielstatushouder,0642,Zwijndrecht,73,
+2024,Asielstatushouder,0654,Borsele,28,
+2024,Asielstatushouder,0664,Goes,38,
+2024,Asielstatushouder,0668,West Maas en Waal,22,
+2024,Asielstatushouder,0677,Hulst,27,
+2024,Asielstatushouder,0678,Kapelle,22,
+2024,Asielstatushouder,0687,Middelburg,53,
+2024,Asielstatushouder,0703,Reimerswaal,27,
+2024,Asielstatushouder,0715,Terneuzen,60,
+2024,Asielstatushouder,0716,Tholen,22,
+2024,Asielstatushouder,0717,Veere,22,
+2024,Asielstatushouder,0718,Vlissingen,67,
+2024,Asielstatushouder,0736,De Ronde Venen,48,
+2024,Asielstatushouder,0737,Tytsjerksteradiel,37,
+2024,Asielstatushouder,0743,Asten,12,
+2024,Asielstatushouder,0744,Baarle-Nassau,5,
+2024,Asielstatushouder,0748,Bergen op Zoom,85,
+2024,Asielstatushouder,0753,Best,40,
+2024,Asielstatushouder,0755,Boekel,11,
+2024,Asielstatushouder,0757,Boxtel,35,
+2024,Asielstatushouder,0758,Breda,306,
+2024,Asielstatushouder,0762,Deurne,33,
+2024,Asielstatushouder,0765,Pekela,31,
+2024,Asielstatushouder,0766,Dongen,37,
+2024,Asielstatushouder,0770,Eersel,31,
+2024,Asielstatushouder,0772,Eindhoven,303,
+2024,Asielstatushouder,0777,Etten-Leur,63,
+2024,Asielstatushouder,0779,Geertruidenberg,31,
+2024,Asielstatushouder,0784,Gilze en Rijen,28,
+2024,Asielstatushouder,0785,Goirle,31,
+2024,Asielstatushouder,0794,Helmond,118,
+2024,Asielstatushouder,0796,'s-Hertogenbosch,235,
+2024,Asielstatushouder,0797,Heusden,51,
+2024,Asielstatushouder,0798,Hilvarenbeek,22,
+2024,Asielstatushouder,0809,Loon op Zand,36,
+2024,Asielstatushouder,0820,"Nuenen, Gerwen en Nederwetten",35,
+2024,Asielstatushouder,0823,Oirschot,39,
+2024,Asielstatushouder,0824,Oisterwijk,40,
+2024,Asielstatushouder,0826,Oosterhout,71,
+2024,Asielstatushouder,0828,Oss,100,
+2024,Asielstatushouder,0840,Rucphen,27,
+2024,Asielstatushouder,0845,Sint-Michielsgestel,25,
+2024,Asielstatushouder,0847,Someren,19,
+2024,Asielstatushouder,0848,Son en Breugel,22,
+2024,Asielstatushouder,0851,Steenbergen,33,
+2024,Asielstatushouder,0852,Waterland,19,
+2024,Asielstatushouder,0855,Tilburg,338,
+2024,Asielstatushouder,0858,Valkenswaard,38,
+2024,Asielstatushouder,0861,Veldhoven,63,
+2024,Asielstatushouder,0865,Vught,48,
+2024,Asielstatushouder,0866,Waalre,27,
+2024,Asielstatushouder,0867,Waalwijk,60,
+2024,Asielstatushouder,0873,Woensdrecht,24,
+2024,Asielstatushouder,0879,Zundert,16,
+2024,Asielstatushouder,0880,Wormerland,24,
+2024,Asielstatushouder,0882,Landgraaf,59,
+2024,Asielstatushouder,0888,Beek,9,
+2024,Asielstatushouder,0889,Beesel,16,
+2024,Asielstatushouder,0893,Bergen (L.),9,
+2024,Asielstatushouder,0899,Brunssum,25,
+2024,Asielstatushouder,0907,Gennep,31,
+2024,Asielstatushouder,0917,Heerlen,117,
+2024,Asielstatushouder,0928,Kerkrade,59,
+2024,Asielstatushouder,0935,Maastricht,158,
+2024,Asielstatushouder,0938,Meerssen,14,
+2024,Asielstatushouder,0944,Mook en Middelaar,7,
+2024,Asielstatushouder,0946,Nederweert,27,
+2024,Asielstatushouder,0957,Roermond,97,
+2024,Asielstatushouder,0965,Simpelveld,17,
+2024,Asielstatushouder,0971,Stein,39,
+2024,Asielstatushouder,0981,Vaals,11,
+2024,Asielstatushouder,0983,Venlo,158,
+2024,Asielstatushouder,0984,Venray,75,
+2024,Asielstatushouder,0986,Voerendaal,13,
+2024,Asielstatushouder,0988,Weert,72,
+2024,Asielstatushouder,0994,Valkenburg aan de Geul,20,
+2024,Asielstatushouder,0995,Lelystad,114,
+2024,Asielstatushouder,1507,Horst aan de Maas,88,
+2024,Asielstatushouder,1509,Oude IJsselstreek,23,
+2024,Asielstatushouder,1525,Teylingen,39,
+2024,Asielstatushouder,1581,Utrechtse Heuvelrug,45,
+2024,Asielstatushouder,1586,Oost Gelre,19,
+2024,Asielstatushouder,1598,Koggenland,29,
+2024,Asielstatushouder,1621,Lansingerland,91,
+2024,Asielstatushouder,1640,Leudal,53,
+2024,Asielstatushouder,1641,Maasgouw,28,
+2024,Asielstatushouder,1652,Gemert-Bakel,46,
+2024,Asielstatushouder,1655,Halderberge,32,
+2024,Asielstatushouder,1658,Heeze-Leende,27,
+2024,Asielstatushouder,1659,Laarbeek,19,
+2024,Asielstatushouder,1667,Reusel-De Mierden,22,
+2024,Asielstatushouder,1669,Roerdalen,27,
+2024,Asielstatushouder,1674,Roosendaal,121,
+2024,Asielstatushouder,1676,Schouwen-Duiveland,33,
+2024,Asielstatushouder,1680,Aa en Hunze,38,
+2024,Asielstatushouder,1681,Borger-Odoorn,27,
+2024,Asielstatushouder,1690,De Wolden,21,
+2024,Asielstatushouder,1695,Noord-Beveland,11,
+2024,Asielstatushouder,1696,Wijdemeren,23,
+2024,Asielstatushouder,1699,Noordenveld,31,
+2024,Asielstatushouder,1700,Twenterand,39,
+2024,Asielstatushouder,1701,Westerveld,22,
+2024,Asielstatushouder,1705,Lingewaard,67,
+2024,Asielstatushouder,1706,Cranendonck,20,
+2024,Asielstatushouder,1708,Steenwijkerland,49,
+2024,Asielstatushouder,1709,Moerdijk,46,
+2024,Asielstatushouder,1711,Echt-Susteren,39,
+2024,Asielstatushouder,1714,Sluis,19,
+2024,Asielstatushouder,1719,Drimmelen,38,
+2024,Asielstatushouder,1721,Bernheze,52,
+2024,Asielstatushouder,1723,Alphen-Chaam,,"1-4 (privacy, DUO -1)"
+2024,Asielstatushouder,1724,Bergeijk,29,
+2024,Asielstatushouder,1728,Bladel,30,
+2024,Asielstatushouder,1729,Gulpen-Wittem,14,
+2024,Asielstatushouder,1730,Tynaarlo,47,
+2024,Asielstatushouder,1731,Midden-Drenthe,49,
+2024,Asielstatushouder,1734,Overbetuwe,73,
+2024,Asielstatushouder,1735,Hof van Twente,38,
+2024,Asielstatushouder,1740,Neder-Betuwe,38,
+2024,Asielstatushouder,1742,Rijssen-Holten,55,
+2024,Asielstatushouder,1771,Geldrop-Mierlo,50,
+2024,Asielstatushouder,1773,Olst-Wijhe,18,
+2024,Asielstatushouder,1774,Dinkelland,22,
+2024,Asielstatushouder,1783,Westland,131,
+2024,Asielstatushouder,1842,Midden-Delfland,19,
+2024,Asielstatushouder,1859,Berkelland,53,
+2024,Asielstatushouder,1876,Bronckhorst,43,
+2024,Asielstatushouder,1883,Sittard-Geleen,110,
+2024,Asielstatushouder,1884,Kaag en Braassem,37,
+2024,Asielstatushouder,1891,Dantumadiel,32,
+2024,Asielstatushouder,1892,Zuidplas,45,
+2024,Asielstatushouder,1894,Peel en Maas,57,
+2024,Asielstatushouder,1895,Oldambt,51,
+2024,Asielstatushouder,1896,Zwartewaterland,35,
+2024,Asielstatushouder,1900,Súdwest-Fryslân,101,
+2024,Asielstatushouder,1901,Bodegraven-Reeuwijk,33,
+2024,Asielstatushouder,1903,Eijsden-Margraten,16,
+2024,Asielstatushouder,1904,Stichtse Vecht,63,
+2024,Asielstatushouder,1911,Hollands Kroon,59,
+2024,Asielstatushouder,1916,Leidschendam-Voorburg,58,
+2024,Asielstatushouder,1924,Goeree-Overflakkee,86,
+2024,Asielstatushouder,1926,Pijnacker-Nootdorp,53,
+2024,Asielstatushouder,1930,Nissewaard,112,
+2024,Asielstatushouder,1931,Krimpenerwaard,54,
+2024,Asielstatushouder,1940,De Fryske Marren,56,
+2024,Asielstatushouder,1942,Gooise Meren,74,
+2024,Asielstatushouder,1945,Berg en Dal,57,
+2024,Asielstatushouder,1948,Meierijstad,77,
+2024,Asielstatushouder,1949,Waadhoeke,62,
+2024,Asielstatushouder,1950,Westerwolde,37,
+2024,Asielstatushouder,1952,Midden-Groningen,69,
+2024,Asielstatushouder,1954,Beekdaelen,38,
+2024,Asielstatushouder,1955,Montferland,68,
+2024,Asielstatushouder,1959,Altena,57,
+2024,Asielstatushouder,1960,West Betuwe,68,
+2024,Asielstatushouder,1961,Vijfheerenlanden,55,
+2024,Asielstatushouder,1963,Hoeksche Waard,143,
+2024,Asielstatushouder,1966,Het Hogeland,40,
+2024,Asielstatushouder,1969,Westerkwartier,116,
+2024,Asielstatushouder,1970,Noardeast-Fryslan,51,
+2024,Asielstatushouder,1978,Molenlanden,72,
+2024,Asielstatushouder,1979,Eemsdelta,6,
+2024,Asielstatushouder,1980,Dijk en Waard,98,
+2024,Asielstatushouder,1982,Land van Cuijk,125,
+2024,Asielstatushouder,1991,Maashorst,62,
+2024,Asielstatushouder,1992,Voorne aan Zee,95,
+2024,Asielstatushouder,1999,Register Niet Ingezetenen (RNI),324,
+2024,Gezinsmigrant,-1,Onbekend,9,
+2024,Gezinsmigrant,0014,Groningen,150,
+2024,Gezinsmigrant,0034,Almere,342,
+2024,Gezinsmigrant,0037,Stadskanaal,15,
+2024,Gezinsmigrant,0047,Veendam,10,
+2024,Gezinsmigrant,0050,Zeewolde,9,
+2024,Gezinsmigrant,0059,Achtkarspelen,9,
+2024,Gezinsmigrant,0072,Harlingen,7,
+2024,Gezinsmigrant,0074,Heerenveen,19,
+2024,Gezinsmigrant,0080,Leeuwarden,77,
+2024,Gezinsmigrant,0085,Ooststellingwerf,5,
+2024,Gezinsmigrant,0086,Opsterland,6,
+2024,Gezinsmigrant,0090,Smallingerland,26,
+2024,Gezinsmigrant,0093,Terschelling,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0098,Weststellingwerf,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0106,Assen,19,
+2024,Gezinsmigrant,0109,Coevorden,10,
+2024,Gezinsmigrant,0114,Emmen,31,
+2024,Gezinsmigrant,0118,Hoogeveen,13,
+2024,Gezinsmigrant,0119,Meppel,11,
+2024,Gezinsmigrant,0141,Almelo,40,
+2024,Gezinsmigrant,0147,Borne,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0148,Dalfsen,6,
+2024,Gezinsmigrant,0150,Deventer,42,
+2024,Gezinsmigrant,0153,Enschede,91,
+2024,Gezinsmigrant,0158,Haaksbergen,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0160,Hardenberg,14,
+2024,Gezinsmigrant,0163,Hellendoorn,7,
+2024,Gezinsmigrant,0164,Hengelo,39,
+2024,Gezinsmigrant,0166,Kampen,20,
+2024,Gezinsmigrant,0171,Noordoostpolder,20,
+2024,Gezinsmigrant,0173,Oldenzaal,8,
+2024,Gezinsmigrant,0175,Ommen,6,
+2024,Gezinsmigrant,0177,Raalte,12,
+2024,Gezinsmigrant,0180,Staphorst,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0183,Tubbergen,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0184,Urk,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0193,Zwolle,52,
+2024,Gezinsmigrant,0197,Aalten,6,
+2024,Gezinsmigrant,0200,Apeldoorn,70,
+2024,Gezinsmigrant,0202,Arnhem,139,
+2024,Gezinsmigrant,0203,Barneveld,15,
+2024,Gezinsmigrant,0209,Beuningen,12,
+2024,Gezinsmigrant,0213,Brummen,8,
+2024,Gezinsmigrant,0214,Buren,6,
+2024,Gezinsmigrant,0216,Culemborg,17,
+2024,Gezinsmigrant,0221,Doesburg,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0222,Doetinchem,17,
+2024,Gezinsmigrant,0225,Druten,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0226,Duiven,5,
+2024,Gezinsmigrant,0228,Ede,57,
+2024,Gezinsmigrant,0230,Elburg,8,
+2024,Gezinsmigrant,0232,Epe,9,
+2024,Gezinsmigrant,0233,Ermelo,12,
+2024,Gezinsmigrant,0243,Harderwijk,15,
+2024,Gezinsmigrant,0244,Hattem,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0246,Heerde,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0252,Heumen,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0262,Lochem,12,
+2024,Gezinsmigrant,0263,Maasdriel,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0267,Nijkerk,18,
+2024,Gezinsmigrant,0268,Nijmegen,113,
+2024,Gezinsmigrant,0269,Oldebroek,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0273,Putten,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0274,Renkum,11,
+2024,Gezinsmigrant,0275,Rheden,19,
+2024,Gezinsmigrant,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0281,Tiel,23,
+2024,Gezinsmigrant,0285,Voorst,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0289,Wageningen,23,
+2024,Gezinsmigrant,0293,Westervoort,7,
+2024,Gezinsmigrant,0294,Winterswijk,8,
+2024,Gezinsmigrant,0296,Wijchen,8,
+2024,Gezinsmigrant,0297,Zaltbommel,21,
+2024,Gezinsmigrant,0299,Zevenaar,15,
+2024,Gezinsmigrant,0301,Zutphen,21,
+2024,Gezinsmigrant,0302,Nunspeet,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0303,Dronten,13,
+2024,Gezinsmigrant,0307,Amersfoort,88,
+2024,Gezinsmigrant,0308,Baarn,9,
+2024,Gezinsmigrant,0310,De Bilt,21,
+2024,Gezinsmigrant,0312,Bunnik,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0313,Bunschoten,8,
+2024,Gezinsmigrant,0317,Eemnes,6,
+2024,Gezinsmigrant,0321,Houten,16,
+2024,Gezinsmigrant,0327,Leusden,10,
+2024,Gezinsmigrant,0331,Lopik,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0335,Montfoort,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0340,Rhenen,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0342,Soest,23,
+2024,Gezinsmigrant,0344,Utrecht,355,
+2024,Gezinsmigrant,0345,Veenendaal,36,
+2024,Gezinsmigrant,0351,Woudenberg,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0352,Wijk bij Duurstede,10,
+2024,Gezinsmigrant,0353,IJsselstein,11,
+2024,Gezinsmigrant,0355,Zeist,40,
+2024,Gezinsmigrant,0356,Nieuwegein,87,
+2024,Gezinsmigrant,0358,Aalsmeer,18,
+2024,Gezinsmigrant,0361,Alkmaar,60,
+2024,Gezinsmigrant,0362,Amstelveen,88,
+2024,Gezinsmigrant,0363,Amsterdam,1274,
+2024,Gezinsmigrant,0373,Bergen (NH.),6,
+2024,Gezinsmigrant,0375,Beverwijk,27,
+2024,Gezinsmigrant,0376,Blaricum,5,
+2024,Gezinsmigrant,0377,Bloemendaal,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0383,Castricum,14,
+2024,Gezinsmigrant,0384,Diemen,36,
+2024,Gezinsmigrant,0385,Edam-Volendam,12,
+2024,Gezinsmigrant,0388,Enkhuizen,11,
+2024,Gezinsmigrant,0392,Haarlem,155,
+2024,Gezinsmigrant,0394,Haarlemmermeer,115,
+2024,Gezinsmigrant,0396,Heemskerk,23,
+2024,Gezinsmigrant,0397,Heemstede,11,
+2024,Gezinsmigrant,0399,Heiloo,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0400,Den Helder,44,
+2024,Gezinsmigrant,0402,Hilversum,72,
+2024,Gezinsmigrant,0405,Hoorn,50,
+2024,Gezinsmigrant,0406,Huizen,29,
+2024,Gezinsmigrant,0415,Landsmeer,7,
+2024,Gezinsmigrant,0417,Laren,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0420,Medemblik,10,
+2024,Gezinsmigrant,0431,Oostzaan,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0432,Opmeer,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0437,Ouder-Amstel,8,
+2024,Gezinsmigrant,0439,Purmerend,76,
+2024,Gezinsmigrant,0441,Schagen,11,
+2024,Gezinsmigrant,0448,Texel,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0450,Uitgeest,5,
+2024,Gezinsmigrant,0451,Uithoorn,26,
+2024,Gezinsmigrant,0453,Velsen,42,
+2024,Gezinsmigrant,0473,Zandvoort,11,
+2024,Gezinsmigrant,0479,Zaanstad,166,
+2024,Gezinsmigrant,0482,Alblasserdam,6,
+2024,Gezinsmigrant,0484,Alphen aan den Rijn,72,
+2024,Gezinsmigrant,0489,Barendrecht,16,
+2024,Gezinsmigrant,0498,Drechterland,5,
+2024,Gezinsmigrant,0502,Capelle aan den IJssel,62,
+2024,Gezinsmigrant,0503,Delft,128,
+2024,Gezinsmigrant,0505,Dordrecht,94,
+2024,Gezinsmigrant,0512,Gorinchem,24,
+2024,Gezinsmigrant,0513,Gouda,59,
+2024,Gezinsmigrant,0518,'s-Gravenhage,771,
+2024,Gezinsmigrant,0523,Hardinxveld-Giessendam,7,
+2024,Gezinsmigrant,0531,Hendrik-Ido-Ambacht,8,
+2024,Gezinsmigrant,0532,Stede Broec,6,
+2024,Gezinsmigrant,0534,Hillegom,8,
+2024,Gezinsmigrant,0537,Katwijk,25,
+2024,Gezinsmigrant,0542,Krimpen aan den IJssel,13,
+2024,Gezinsmigrant,0546,Leiden,108,
+2024,Gezinsmigrant,0547,Leiderdorp,12,
+2024,Gezinsmigrant,0553,Lisse,8,
+2024,Gezinsmigrant,0556,Maassluis,22,
+2024,Gezinsmigrant,0569,Nieuwkoop,5,
+2024,Gezinsmigrant,0575,Noordwijk,10,
+2024,Gezinsmigrant,0579,Oegstgeest,12,
+2024,Gezinsmigrant,0589,Oudewater,5,
+2024,Gezinsmigrant,0590,Papendrecht,17,
+2024,Gezinsmigrant,0597,Ridderkerk,22,
+2024,Gezinsmigrant,0599,Rotterdam,734,
+2024,Gezinsmigrant,0603,Rijswijk,56,
+2024,Gezinsmigrant,0606,Schiedam,65,
+2024,Gezinsmigrant,0610,Sliedrecht,10,
+2024,Gezinsmigrant,0613,Albrandswaard,6,
+2024,Gezinsmigrant,0622,Vlaardingen,85,
+2024,Gezinsmigrant,0626,Voorschoten,10,
+2024,Gezinsmigrant,0627,Waddinxveen,17,
+2024,Gezinsmigrant,0629,Wassenaar,14,
+2024,Gezinsmigrant,0632,Woerden,28,
+2024,Gezinsmigrant,0637,Zoetermeer,100,
+2024,Gezinsmigrant,0638,Zoeterwoude,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0642,Zwijndrecht,26,
+2024,Gezinsmigrant,0654,Borsele,10,
+2024,Gezinsmigrant,0664,Goes,22,
+2024,Gezinsmigrant,0668,West Maas en Waal,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0677,Hulst,7,
+2024,Gezinsmigrant,0678,Kapelle,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0687,Middelburg,11,
+2024,Gezinsmigrant,0703,Reimerswaal,9,
+2024,Gezinsmigrant,0715,Terneuzen,22,
+2024,Gezinsmigrant,0716,Tholen,6,
+2024,Gezinsmigrant,0717,Veere,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0718,Vlissingen,22,
+2024,Gezinsmigrant,0736,De Ronde Venen,14,
+2024,Gezinsmigrant,0737,Tytsjerksteradiel,8,
+2024,Gezinsmigrant,0743,Asten,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0748,Bergen op Zoom,27,
+2024,Gezinsmigrant,0753,Best,14,
+2024,Gezinsmigrant,0757,Boxtel,12,
+2024,Gezinsmigrant,0758,Breda,105,
+2024,Gezinsmigrant,0762,Deurne,11,
+2024,Gezinsmigrant,0765,Pekela,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0766,Dongen,10,
+2024,Gezinsmigrant,0770,Eersel,6,
+2024,Gezinsmigrant,0772,Eindhoven,255,
+2024,Gezinsmigrant,0777,Etten-Leur,19,
+2024,Gezinsmigrant,0779,Geertruidenberg,5,
+2024,Gezinsmigrant,0784,Gilze en Rijen,9,
+2024,Gezinsmigrant,0785,Goirle,6,
+2024,Gezinsmigrant,0794,Helmond,41,
+2024,Gezinsmigrant,0796,'s-Hertogenbosch,93,
+2024,Gezinsmigrant,0797,Heusden,10,
+2024,Gezinsmigrant,0798,Hilvarenbeek,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0809,Loon op Zand,7,
+2024,Gezinsmigrant,0820,"Nuenen, Gerwen en Nederwetten",8,
+2024,Gezinsmigrant,0823,Oirschot,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0824,Oisterwijk,6,
+2024,Gezinsmigrant,0826,Oosterhout,21,
+2024,Gezinsmigrant,0828,Oss,44,
+2024,Gezinsmigrant,0840,Rucphen,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0845,Sint-Michielsgestel,5,
+2024,Gezinsmigrant,0847,Someren,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0848,Son en Breugel,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0851,Steenbergen,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0852,Waterland,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0855,Tilburg,133,
+2024,Gezinsmigrant,0858,Valkenswaard,14,
+2024,Gezinsmigrant,0861,Veldhoven,29,
+2024,Gezinsmigrant,0865,Vught,8,
+2024,Gezinsmigrant,0866,Waalre,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0867,Waalwijk,25,
+2024,Gezinsmigrant,0873,Woensdrecht,5,
+2024,Gezinsmigrant,0879,Zundert,5,
+2024,Gezinsmigrant,0880,Wormerland,5,
+2024,Gezinsmigrant,0882,Landgraaf,14,
+2024,Gezinsmigrant,0888,Beek,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0889,Beesel,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0893,Bergen (L.),6,
+2024,Gezinsmigrant,0899,Brunssum,15,
+2024,Gezinsmigrant,0907,Gennep,5,
+2024,Gezinsmigrant,0917,Heerlen,56,
+2024,Gezinsmigrant,0928,Kerkrade,17,
+2024,Gezinsmigrant,0935,Maastricht,78,
+2024,Gezinsmigrant,0938,Meerssen,6,
+2024,Gezinsmigrant,0946,Nederweert,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0957,Roermond,46,
+2024,Gezinsmigrant,0965,Simpelveld,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0971,Stein,6,
+2024,Gezinsmigrant,0981,Vaals,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0983,Venlo,53,
+2024,Gezinsmigrant,0984,Venray,15,
+2024,Gezinsmigrant,0988,Weert,26,
+2024,Gezinsmigrant,0994,Valkenburg aan de Geul,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,0995,Lelystad,97,
+2024,Gezinsmigrant,1507,Horst aan de Maas,9,
+2024,Gezinsmigrant,1509,Oude IJsselstreek,5,
+2024,Gezinsmigrant,1525,Teylingen,12,
+2024,Gezinsmigrant,1581,Utrechtse Heuvelrug,12,
+2024,Gezinsmigrant,1586,Oost Gelre,5,
+2024,Gezinsmigrant,1598,Koggenland,7,
+2024,Gezinsmigrant,1621,Lansingerland,21,
+2024,Gezinsmigrant,1640,Leudal,14,
+2024,Gezinsmigrant,1641,Maasgouw,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1652,Gemert-Bakel,7,
+2024,Gezinsmigrant,1655,Halderberge,10,
+2024,Gezinsmigrant,1658,Heeze-Leende,7,
+2024,Gezinsmigrant,1659,Laarbeek,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1669,Roerdalen,7,
+2024,Gezinsmigrant,1674,Roosendaal,44,
+2024,Gezinsmigrant,1676,Schouwen-Duiveland,5,
+2024,Gezinsmigrant,1680,Aa en Hunze,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1681,Borger-Odoorn,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1690,De Wolden,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1695,Noord-Beveland,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1696,Wijdemeren,7,
+2024,Gezinsmigrant,1699,Noordenveld,6,
+2024,Gezinsmigrant,1700,Twenterand,8,
+2024,Gezinsmigrant,1701,Westerveld,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1705,Lingewaard,10,
+2024,Gezinsmigrant,1706,Cranendonck,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1708,Steenwijkerland,14,
+2024,Gezinsmigrant,1709,Moerdijk,15,
+2024,Gezinsmigrant,1711,Echt-Susteren,9,
+2024,Gezinsmigrant,1714,Sluis,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1719,Drimmelen,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1721,Bernheze,6,
+2024,Gezinsmigrant,1724,Bergeijk,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1728,Bladel,5,
+2024,Gezinsmigrant,1729,Gulpen-Wittem,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1730,Tynaarlo,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1731,Midden-Drenthe,6,
+2024,Gezinsmigrant,1734,Overbetuwe,14,
+2024,Gezinsmigrant,1735,Hof van Twente,8,
+2024,Gezinsmigrant,1740,Neder-Betuwe,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1742,Rijssen-Holten,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1771,Geldrop-Mierlo,20,
+2024,Gezinsmigrant,1773,Olst-Wijhe,5,
+2024,Gezinsmigrant,1774,Dinkelland,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1783,Westland,34,
+2024,Gezinsmigrant,1842,Midden-Delfland,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1859,Berkelland,5,
+2024,Gezinsmigrant,1876,Bronckhorst,5,
+2024,Gezinsmigrant,1883,Sittard-Geleen,31,
+2024,Gezinsmigrant,1884,Kaag en Braassem,10,
+2024,Gezinsmigrant,1891,Dantumadiel,5,
+2024,Gezinsmigrant,1892,Zuidplas,14,
+2024,Gezinsmigrant,1894,Peel en Maas,7,
+2024,Gezinsmigrant,1895,Oldambt,15,
+2024,Gezinsmigrant,1896,Zwartewaterland,8,
+2024,Gezinsmigrant,1900,Súdwest-Fryslân,32,
+2024,Gezinsmigrant,1901,Bodegraven-Reeuwijk,16,
+2024,Gezinsmigrant,1903,Eijsden-Margraten,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1904,Stichtse Vecht,36,
+2024,Gezinsmigrant,1911,Hollands Kroon,10,
+2024,Gezinsmigrant,1916,Leidschendam-Voorburg,76,
+2024,Gezinsmigrant,1924,Goeree-Overflakkee,14,
+2024,Gezinsmigrant,1926,Pijnacker-Nootdorp,24,
+2024,Gezinsmigrant,1930,Nissewaard,57,
+2024,Gezinsmigrant,1931,Krimpenerwaard,12,
+2024,Gezinsmigrant,1940,De Fryske Marren,12,
+2024,Gezinsmigrant,1942,Gooise Meren,35,
+2024,Gezinsmigrant,1945,Berg en Dal,7,
+2024,Gezinsmigrant,1948,Meierijstad,31,
+2024,Gezinsmigrant,1949,Waadhoeke,5,
+2024,Gezinsmigrant,1950,Westerwolde,,"1-4 (privacy, DUO -1)"
+2024,Gezinsmigrant,1952,Midden-Groningen,18,
+2024,Gezinsmigrant,1954,Beekdaelen,8,
+2024,Gezinsmigrant,1955,Montferland,9,
+2024,Gezinsmigrant,1959,Altena,8,
+2024,Gezinsmigrant,1960,West Betuwe,13,
+2024,Gezinsmigrant,1961,Vijfheerenlanden,32,
+2024,Gezinsmigrant,1963,Hoeksche Waard,24,
+2024,Gezinsmigrant,1966,Het Hogeland,12,
+2024,Gezinsmigrant,1969,Westerkwartier,11,
+2024,Gezinsmigrant,1970,Noardeast-Fryslan,5,
+2024,Gezinsmigrant,1978,Molenlanden,19,
+2024,Gezinsmigrant,1979,Eemsdelta,13,
+2024,Gezinsmigrant,1980,Dijk en Waard,46,
+2024,Gezinsmigrant,1982,Land van Cuijk,20,
+2024,Gezinsmigrant,1991,Maashorst,28,
+2024,Gezinsmigrant,1992,Voorne aan Zee,24,
+2024,Gezinsmigrant,1999,Register Niet Ingezetenen (RNI),572,
+2024,Overig,-1,Onbekend,,"1-4 (privacy, DUO -1)"
+2024,Overig,0014,Groningen,29,
+2024,Overig,0034,Almere,34,
+2024,Overig,0047,Veendam,,"1-4 (privacy, DUO -1)"
+2024,Overig,0074,Heerenveen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0080,Leeuwarden,10,
+2024,Overig,0090,Smallingerland,,"1-4 (privacy, DUO -1)"
+2024,Overig,0093,Terschelling,,"1-4 (privacy, DUO -1)"
+2024,Overig,0106,Assen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0109,Coevorden,,"1-4 (privacy, DUO -1)"
+2024,Overig,0114,Emmen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0118,Hoogeveen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0141,Almelo,,"1-4 (privacy, DUO -1)"
+2024,Overig,0150,Deventer,,"1-4 (privacy, DUO -1)"
+2024,Overig,0153,Enschede,11,
+2024,Overig,0163,Hellendoorn,,"1-4 (privacy, DUO -1)"
+2024,Overig,0164,Hengelo,,"1-4 (privacy, DUO -1)"
+2024,Overig,0166,Kampen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0173,Oldenzaal,,"1-4 (privacy, DUO -1)"
+2024,Overig,0177,Raalte,,"1-4 (privacy, DUO -1)"
+2024,Overig,0193,Zwolle,,"1-4 (privacy, DUO -1)"
+2024,Overig,0200,Apeldoorn,5,
+2024,Overig,0202,Arnhem,13,
+2024,Overig,0203,Barneveld,,"1-4 (privacy, DUO -1)"
+2024,Overig,0221,Doesburg,,"1-4 (privacy, DUO -1)"
+2024,Overig,0222,Doetinchem,,"1-4 (privacy, DUO -1)"
+2024,Overig,0226,Duiven,,"1-4 (privacy, DUO -1)"
+2024,Overig,0228,Ede,,"1-4 (privacy, DUO -1)"
+2024,Overig,0233,Ermelo,,"1-4 (privacy, DUO -1)"
+2024,Overig,0263,Maasdriel,,"1-4 (privacy, DUO -1)"
+2024,Overig,0267,Nijkerk,,"1-4 (privacy, DUO -1)"
+2024,Overig,0268,Nijmegen,10,
+2024,Overig,0281,Tiel,,"1-4 (privacy, DUO -1)"
+2024,Overig,0293,Westervoort,,"1-4 (privacy, DUO -1)"
+2024,Overig,0296,Wijchen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0297,Zaltbommel,,"1-4 (privacy, DUO -1)"
+2024,Overig,0299,Zevenaar,,"1-4 (privacy, DUO -1)"
+2024,Overig,0303,Dronten,,"1-4 (privacy, DUO -1)"
+2024,Overig,0307,Amersfoort,10,
+2024,Overig,0313,Bunschoten,,"1-4 (privacy, DUO -1)"
+2024,Overig,0321,Houten,,"1-4 (privacy, DUO -1)"
+2024,Overig,0331,Lopik,,"1-4 (privacy, DUO -1)"
+2024,Overig,0342,Soest,,"1-4 (privacy, DUO -1)"
+2024,Overig,0344,Utrecht,41,
+2024,Overig,0345,Veenendaal,,"1-4 (privacy, DUO -1)"
+2024,Overig,0353,IJsselstein,,"1-4 (privacy, DUO -1)"
+2024,Overig,0355,Zeist,,"1-4 (privacy, DUO -1)"
+2024,Overig,0356,Nieuwegein,,"1-4 (privacy, DUO -1)"
+2024,Overig,0358,Aalsmeer,,"1-4 (privacy, DUO -1)"
+2024,Overig,0361,Alkmaar,,"1-4 (privacy, DUO -1)"
+2024,Overig,0362,Amstelveen,19,
+2024,Overig,0363,Amsterdam,178,
+2024,Overig,0383,Castricum,,"1-4 (privacy, DUO -1)"
+2024,Overig,0384,Diemen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0385,Edam-Volendam,,"1-4 (privacy, DUO -1)"
+2024,Overig,0388,Enkhuizen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0392,Haarlem,9,
+2024,Overig,0394,Haarlemmermeer,12,
+2024,Overig,0397,Heemstede,,"1-4 (privacy, DUO -1)"
+2024,Overig,0399,Heiloo,,"1-4 (privacy, DUO -1)"
+2024,Overig,0400,Den Helder,,"1-4 (privacy, DUO -1)"
+2024,Overig,0402,Hilversum,7,
+2024,Overig,0405,Hoorn,,"1-4 (privacy, DUO -1)"
+2024,Overig,0420,Medemblik,,"1-4 (privacy, DUO -1)"
+2024,Overig,0437,Ouder-Amstel,,"1-4 (privacy, DUO -1)"
+2024,Overig,0439,Purmerend,10,
+2024,Overig,0448,Texel,,"1-4 (privacy, DUO -1)"
+2024,Overig,0451,Uithoorn,5,
+2024,Overig,0453,Velsen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0479,Zaanstad,18,
+2024,Overig,0484,Alphen aan den Rijn,,"1-4 (privacy, DUO -1)"
+2024,Overig,0489,Barendrecht,,"1-4 (privacy, DUO -1)"
+2024,Overig,0502,Capelle aan den IJssel,5,
+2024,Overig,0503,Delft,7,
+2024,Overig,0505,Dordrecht,5,
+2024,Overig,0512,Gorinchem,,"1-4 (privacy, DUO -1)"
+2024,Overig,0513,Gouda,,"1-4 (privacy, DUO -1)"
+2024,Overig,0518,'s-Gravenhage,92,
+2024,Overig,0534,Hillegom,,"1-4 (privacy, DUO -1)"
+2024,Overig,0537,Katwijk,,"1-4 (privacy, DUO -1)"
+2024,Overig,0542,Krimpen aan den IJssel,,"1-4 (privacy, DUO -1)"
+2024,Overig,0546,Leiden,10,
+2024,Overig,0547,Leiderdorp,,"1-4 (privacy, DUO -1)"
+2024,Overig,0556,Maassluis,,"1-4 (privacy, DUO -1)"
+2024,Overig,0579,Oegstgeest,,"1-4 (privacy, DUO -1)"
+2024,Overig,0590,Papendrecht,,"1-4 (privacy, DUO -1)"
+2024,Overig,0599,Rotterdam,56,
+2024,Overig,0603,Rijswijk,,"1-4 (privacy, DUO -1)"
+2024,Overig,0606,Schiedam,8,
+2024,Overig,0622,Vlaardingen,6,
+2024,Overig,0626,Voorschoten,,"1-4 (privacy, DUO -1)"
+2024,Overig,0627,Waddinxveen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0629,Wassenaar,,"1-4 (privacy, DUO -1)"
+2024,Overig,0632,Woerden,,"1-4 (privacy, DUO -1)"
+2024,Overig,0637,Zoetermeer,11,
+2024,Overig,0654,Borsele,,"1-4 (privacy, DUO -1)"
+2024,Overig,0664,Goes,,"1-4 (privacy, DUO -1)"
+2024,Overig,0687,Middelburg,,"1-4 (privacy, DUO -1)"
+2024,Overig,0715,Terneuzen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0718,Vlissingen,,"1-4 (privacy, DUO -1)"
+2024,Overig,0758,Breda,7,
+2024,Overig,0772,Eindhoven,46,
+2024,Overig,0777,Etten-Leur,,"1-4 (privacy, DUO -1)"
+2024,Overig,0779,Geertruidenberg,,"1-4 (privacy, DUO -1)"
+2024,Overig,0785,Goirle,,"1-4 (privacy, DUO -1)"
+2024,Overig,0794,Helmond,,"1-4 (privacy, DUO -1)"
+2024,Overig,0796,'s-Hertogenbosch,11,
+2024,Overig,0797,Heusden,,"1-4 (privacy, DUO -1)"
+2024,Overig,0826,Oosterhout,,"1-4 (privacy, DUO -1)"
+2024,Overig,0828,Oss,,"1-4 (privacy, DUO -1)"
+2024,Overig,0855,Tilburg,11,
+2024,Overig,0858,Valkenswaard,,"1-4 (privacy, DUO -1)"
+2024,Overig,0861,Veldhoven,,"1-4 (privacy, DUO -1)"
+2024,Overig,0867,Waalwijk,,"1-4 (privacy, DUO -1)"
+2024,Overig,0879,Zundert,,"1-4 (privacy, DUO -1)"
+2024,Overig,0882,Landgraaf,,"1-4 (privacy, DUO -1)"
+2024,Overig,0917,Heerlen,5,
+2024,Overig,0928,Kerkrade,,"1-4 (privacy, DUO -1)"
+2024,Overig,0935,Maastricht,16,
+2024,Overig,0957,Roermond,5,
+2024,Overig,0971,Stein,,"1-4 (privacy, DUO -1)"
+2024,Overig,0983,Venlo,,"1-4 (privacy, DUO -1)"
+2024,Overig,0995,Lelystad,6,
+2024,Overig,1507,Horst aan de Maas,,"1-4 (privacy, DUO -1)"
+2024,Overig,1525,Teylingen,,"1-4 (privacy, DUO -1)"
+2024,Overig,1581,Utrechtse Heuvelrug,,"1-4 (privacy, DUO -1)"
+2024,Overig,1586,Oost Gelre,,"1-4 (privacy, DUO -1)"
+2024,Overig,1598,Koggenland,,"1-4 (privacy, DUO -1)"
+2024,Overig,1640,Leudal,,"1-4 (privacy, DUO -1)"
+2024,Overig,1655,Halderberge,,"1-4 (privacy, DUO -1)"
+2024,Overig,1674,Roosendaal,,"1-4 (privacy, DUO -1)"
+2024,Overig,1676,Schouwen-Duiveland,,"1-4 (privacy, DUO -1)"
+2024,Overig,1681,Borger-Odoorn,,"1-4 (privacy, DUO -1)"
+2024,Overig,1690,De Wolden,,"1-4 (privacy, DUO -1)"
+2024,Overig,1705,Lingewaard,,"1-4 (privacy, DUO -1)"
+2024,Overig,1708,Steenwijkerland,,"1-4 (privacy, DUO -1)"
+2024,Overig,1709,Moerdijk,,"1-4 (privacy, DUO -1)"
+2024,Overig,1711,Echt-Susteren,,"1-4 (privacy, DUO -1)"
+2024,Overig,1719,Drimmelen,,"1-4 (privacy, DUO -1)"
+2024,Overig,1729,Gulpen-Wittem,,"1-4 (privacy, DUO -1)"
+2024,Overig,1735,Hof van Twente,,"1-4 (privacy, DUO -1)"
+2024,Overig,1771,Geldrop-Mierlo,,"1-4 (privacy, DUO -1)"
+2024,Overig,1783,Westland,,"1-4 (privacy, DUO -1)"
+2024,Overig,1859,Berkelland,,"1-4 (privacy, DUO -1)"
+2024,Overig,1883,Sittard-Geleen,,"1-4 (privacy, DUO -1)"
+2024,Overig,1892,Zuidplas,,"1-4 (privacy, DUO -1)"
+2024,Overig,1900,Súdwest-Fryslân,,"1-4 (privacy, DUO -1)"
+2024,Overig,1901,Bodegraven-Reeuwijk,,"1-4 (privacy, DUO -1)"
+2024,Overig,1904,Stichtse Vecht,6,
+2024,Overig,1916,Leidschendam-Voorburg,,"1-4 (privacy, DUO -1)"
+2024,Overig,1926,Pijnacker-Nootdorp,6,
+2024,Overig,1930,Nissewaard,,"1-4 (privacy, DUO -1)"
+2024,Overig,1940,De Fryske Marren,,"1-4 (privacy, DUO -1)"
+2024,Overig,1942,Gooise Meren,,"1-4 (privacy, DUO -1)"
+2024,Overig,1948,Meierijstad,,"1-4 (privacy, DUO -1)"
+2024,Overig,1949,Waadhoeke,,"1-4 (privacy, DUO -1)"
+2024,Overig,1950,Westerwolde,,"1-4 (privacy, DUO -1)"
+2024,Overig,1954,Beekdaelen,,"1-4 (privacy, DUO -1)"
+2024,Overig,1959,Altena,,"1-4 (privacy, DUO -1)"
+2024,Overig,1961,Vijfheerenlanden,,"1-4 (privacy, DUO -1)"
+2024,Overig,1969,Westerkwartier,,"1-4 (privacy, DUO -1)"
+2024,Overig,1980,Dijk en Waard,,"1-4 (privacy, DUO -1)"
+2024,Overig,1982,Land van Cuijk,,"1-4 (privacy, DUO -1)"
+2024,Overig,1992,Voorne aan Zee,,"1-4 (privacy, DUO -1)"
+2024,Overig,1999,Register Niet Ingezetenen (RNI),106,
+2025,Asielstatushouder,-1,Onbekend,68,
+2025,Asielstatushouder,0000,Onbekend,29,
+2025,Asielstatushouder,0014,Groningen,301,
+2025,Asielstatushouder,0034,Almere,301,
+2025,Asielstatushouder,0037,Stadskanaal,29,
+2025,Asielstatushouder,0047,Veendam,31,
+2025,Asielstatushouder,0050,Zeewolde,22,
+2025,Asielstatushouder,0059,Achtkarspelen,27,
+2025,Asielstatushouder,0072,Harlingen,19,
+2025,Asielstatushouder,0074,Heerenveen,66,
+2025,Asielstatushouder,0080,Leeuwarden,162,
+2025,Asielstatushouder,0085,Ooststellingwerf,24,
+2025,Asielstatushouder,0086,Opsterland,30,
+2025,Asielstatushouder,0090,Smallingerland,80,
+2025,Asielstatushouder,0098,Weststellingwerf,32,
+2025,Asielstatushouder,0106,Assen,78,
+2025,Asielstatushouder,0109,Coevorden,36,
+2025,Asielstatushouder,0114,Emmen,95,
+2025,Asielstatushouder,0118,Hoogeveen,45,
+2025,Asielstatushouder,0119,Meppel,46,
+2025,Asielstatushouder,0141,Almelo,84,
+2025,Asielstatushouder,0147,Borne,27,
+2025,Asielstatushouder,0148,Dalfsen,34,
+2025,Asielstatushouder,0150,Deventer,124,
+2025,Asielstatushouder,0153,Enschede,177,
+2025,Asielstatushouder,0158,Haaksbergen,22,
+2025,Asielstatushouder,0160,Hardenberg,51,
+2025,Asielstatushouder,0163,Hellendoorn,27,
+2025,Asielstatushouder,0164,Hengelo,87,
+2025,Asielstatushouder,0166,Kampen,41,
+2025,Asielstatushouder,0168,Losser,14,
+2025,Asielstatushouder,0171,Noordoostpolder,63,
+2025,Asielstatushouder,0173,Oldenzaal,22,
+2025,Asielstatushouder,0175,Ommen,32,
+2025,Asielstatushouder,0177,Raalte,38,
+2025,Asielstatushouder,0180,Staphorst,13,
+2025,Asielstatushouder,0183,Tubbergen,22,
+2025,Asielstatushouder,0184,Urk,26,
+2025,Asielstatushouder,0189,Wierden,24,
+2025,Asielstatushouder,0193,Zwolle,140,
+2025,Asielstatushouder,0197,Aalten,22,
+2025,Asielstatushouder,0200,Apeldoorn,228,
+2025,Asielstatushouder,0202,Arnhem,174,
+2025,Asielstatushouder,0203,Barneveld,65,
+2025,Asielstatushouder,0209,Beuningen,27,
+2025,Asielstatushouder,0213,Brummen,33,
+2025,Asielstatushouder,0214,Buren,14,
+2025,Asielstatushouder,0216,Culemborg,23,
+2025,Asielstatushouder,0221,Doesburg,8,
+2025,Asielstatushouder,0222,Doetinchem,71,
+2025,Asielstatushouder,0225,Druten,23,
+2025,Asielstatushouder,0226,Duiven,24,
+2025,Asielstatushouder,0228,Ede,134,
+2025,Asielstatushouder,0230,Elburg,35,
+2025,Asielstatushouder,0232,Epe,29,
+2025,Asielstatushouder,0233,Ermelo,46,
+2025,Asielstatushouder,0243,Harderwijk,47,
+2025,Asielstatushouder,0244,Hattem,12,
+2025,Asielstatushouder,0246,Heerde,20,
+2025,Asielstatushouder,0252,Heumen,17,
+2025,Asielstatushouder,0262,Lochem,41,
+2025,Asielstatushouder,0263,Maasdriel,19,
+2025,Asielstatushouder,0267,Nijkerk,45,
+2025,Asielstatushouder,0268,Nijmegen,198,
+2025,Asielstatushouder,0269,Oldebroek,27,
+2025,Asielstatushouder,0273,Putten,24,
+2025,Asielstatushouder,0274,Renkum,34,
+2025,Asielstatushouder,0275,Rheden,52,
+2025,Asielstatushouder,0277,Rozendaal,,"1-4 (privacy, DUO -1)"
+2025,Asielstatushouder,0279,Scherpenzeel,11,
+2025,Asielstatushouder,0281,Tiel,54,
+2025,Asielstatushouder,0285,Voorst,21,
+2025,Asielstatushouder,0289,Wageningen,67,
+2025,Asielstatushouder,0293,Westervoort,10,
+2025,Asielstatushouder,0294,Winterswijk,13,
+2025,Asielstatushouder,0296,Wijchen,53,
+2025,Asielstatushouder,0297,Zaltbommel,35,
+2025,Asielstatushouder,0299,Zevenaar,50,
+2025,Asielstatushouder,0301,Zutphen,75,
+2025,Asielstatushouder,0302,Nunspeet,26,
+2025,Asielstatushouder,0303,Dronten,26,
+2025,Asielstatushouder,0307,Amersfoort,199,
+2025,Asielstatushouder,0308,Baarn,26,
+2025,Asielstatushouder,0310,De Bilt,47,
+2025,Asielstatushouder,0312,Bunnik,23,
+2025,Asielstatushouder,0313,Bunschoten,25,
+2025,Asielstatushouder,0317,Eemnes,13,
+2025,Asielstatushouder,0321,Houten,86,
+2025,Asielstatushouder,0327,Leusden,37,
+2025,Asielstatushouder,0331,Lopik,11,
+2025,Asielstatushouder,0335,Montfoort,24,
+2025,Asielstatushouder,0339,Renswoude,6,
+2025,Asielstatushouder,0340,Rhenen,25,
+2025,Asielstatushouder,0342,Soest,44,
+2025,Asielstatushouder,0344,Utrecht,559,
+2025,Asielstatushouder,0345,Veenendaal,75,
+2025,Asielstatushouder,0351,Woudenberg,13,
+2025,Asielstatushouder,0352,Wijk bij Duurstede,20,
+2025,Asielstatushouder,0353,IJsselstein,35,
+2025,Asielstatushouder,0355,Zeist,70,
+2025,Asielstatushouder,0356,Nieuwegein,80,
+2025,Asielstatushouder,0358,Aalsmeer,48,
+2025,Asielstatushouder,0361,Alkmaar,147,
+2025,Asielstatushouder,0362,Amstelveen,108,
+2025,Asielstatushouder,0363,Amsterdam,1385,
+2025,Asielstatushouder,0373,Bergen (NH.),48,
+2025,Asielstatushouder,0375,Beverwijk,34,
+2025,Asielstatushouder,0376,Blaricum,10,
+2025,Asielstatushouder,0377,Bloemendaal,15,
+2025,Asielstatushouder,0383,Castricum,52,
+2025,Asielstatushouder,0384,Diemen,33,
+2025,Asielstatushouder,0385,Edam-Volendam,26,
+2025,Asielstatushouder,0388,Enkhuizen,16,
+2025,Asielstatushouder,0392,Haarlem,266,
+2025,Asielstatushouder,0394,Haarlemmermeer,133,
+2025,Asielstatushouder,0396,Heemskerk,44,
+2025,Asielstatushouder,0397,Heemstede,30,
+2025,Asielstatushouder,0399,Heiloo,35,
+2025,Asielstatushouder,0400,Den Helder,66,
+2025,Asielstatushouder,0402,Hilversum,128,
+2025,Asielstatushouder,0405,Hoorn,85,
+2025,Asielstatushouder,0406,Huizen,34,
+2025,Asielstatushouder,0415,Landsmeer,16,
+2025,Asielstatushouder,0417,Laren,16,
+2025,Asielstatushouder,0420,Medemblik,74,
+2025,Asielstatushouder,0431,Oostzaan,16,
+2025,Asielstatushouder,0432,Opmeer,12,
+2025,Asielstatushouder,0437,Ouder-Amstel,10,
+2025,Asielstatushouder,0439,Purmerend,62,
+2025,Asielstatushouder,0441,Schagen,44,
+2025,Asielstatushouder,0448,Texel,21,
+2025,Asielstatushouder,0450,Uitgeest,12,
+2025,Asielstatushouder,0451,Uithoorn,27,
+2025,Asielstatushouder,0453,Velsen,75,
+2025,Asielstatushouder,0473,Zandvoort,30,
+2025,Asielstatushouder,0479,Zaanstad,138,
+2025,Asielstatushouder,0482,Alblasserdam,17,
+2025,Asielstatushouder,0484,Alphen aan den Rijn,104,
+2025,Asielstatushouder,0489,Barendrecht,61,
+2025,Asielstatushouder,0498,Drechterland,16,
+2025,Asielstatushouder,0502,Capelle aan den IJssel,83,
+2025,Asielstatushouder,0503,Delft,110,
+2025,Asielstatushouder,0505,Dordrecht,108,
+2025,Asielstatushouder,0512,Gorinchem,34,
+2025,Asielstatushouder,0513,Gouda,78,
+2025,Asielstatushouder,0518,'s-Gravenhage,604,
+2025,Asielstatushouder,0523,Hardinxveld-Giessendam,22,
+2025,Asielstatushouder,0531,Hendrik-Ido-Ambacht,27,
+2025,Asielstatushouder,0532,Stede Broec,22,
+2025,Asielstatushouder,0534,Hillegom,17,
+2025,Asielstatushouder,0537,Katwijk,70,
+2025,Asielstatushouder,0542,Krimpen aan den IJssel,24,
+2025,Asielstatushouder,0546,Leiden,143,
+2025,Asielstatushouder,0547,Leiderdorp,33,
+2025,Asielstatushouder,0553,Lisse,14,
+2025,Asielstatushouder,0556,Maassluis,22,
+2025,Asielstatushouder,0569,Nieuwkoop,27,
+2025,Asielstatushouder,0575,Noordwijk,42,
+2025,Asielstatushouder,0579,Oegstgeest,43,
+2025,Asielstatushouder,0589,Oudewater,16,
+2025,Asielstatushouder,0590,Papendrecht,31,
+2025,Asielstatushouder,0597,Ridderkerk,46,
+2025,Asielstatushouder,0599,Rotterdam,584,
+2025,Asielstatushouder,0603,Rijswijk,79,
+2025,Asielstatushouder,0606,Schiedam,94,
+2025,Asielstatushouder,0610,Sliedrecht,21,
+2025,Asielstatushouder,0613,Albrandswaard,23,
+2025,Asielstatushouder,0622,Vlaardingen,73,
+2025,Asielstatushouder,0626,Voorschoten,35,
+2025,Asielstatushouder,0627,Waddinxveen,35,
+2025,Asielstatushouder,0629,Wassenaar,33,
+2025,Asielstatushouder,0632,Woerden,54,
+2025,Asielstatushouder,0637,Zoetermeer,139,
+2025,Asielstatushouder,0638,Zoeterwoude,12,
+2025,Asielstatushouder,0642,Zwijndrecht,44,
+2025,Asielstatushouder,0654,Borsele,17,
+2025,Asielstatushouder,0664,Goes,53,
+2025,Asielstatushouder,0668,West Maas en Waal,20,
+2025,Asielstatushouder,0677,Hulst,33,
+2025,Asielstatushouder,0678,Kapelle,6,
+2025,Asielstatushouder,0687,Middelburg,49,
+2025,Asielstatushouder,0703,Reimerswaal,31,
+2025,Asielstatushouder,0715,Terneuzen,66,
+2025,Asielstatushouder,0716,Tholen,28,
+2025,Asielstatushouder,0717,Veere,30,
+2025,Asielstatushouder,0718,Vlissingen,53,
+2025,Asielstatushouder,0736,De Ronde Venen,38,
+2025,Asielstatushouder,0737,Tytsjerksteradiel,24,
+2025,Asielstatushouder,0743,Asten,12,
+2025,Asielstatushouder,0744,Baarle-Nassau,6,
+2025,Asielstatushouder,0748,Bergen op Zoom,69,
+2025,Asielstatushouder,0753,Best,33,
+2025,Asielstatushouder,0755,Boekel,16,
+2025,Asielstatushouder,0757,Boxtel,50,
+2025,Asielstatushouder,0758,Breda,210,
+2025,Asielstatushouder,0762,Deurne,29,
+2025,Asielstatushouder,0765,Pekela,19,
+2025,Asielstatushouder,0766,Dongen,24,
+2025,Asielstatushouder,0770,Eersel,16,
+2025,Asielstatushouder,0772,Eindhoven,231,
+2025,Asielstatushouder,0777,Etten-Leur,56,
+2025,Asielstatushouder,0779,Geertruidenberg,11,
+2025,Asielstatushouder,0784,Gilze en Rijen,12,
+2025,Asielstatushouder,0785,Goirle,30,
+2025,Asielstatushouder,0794,Helmond,89,
+2025,Asielstatushouder,0796,'s-Hertogenbosch,166,
+2025,Asielstatushouder,0797,Heusden,38,
+2025,Asielstatushouder,0798,Hilvarenbeek,18,
+2025,Asielstatushouder,0809,Loon op Zand,24,
+2025,Asielstatushouder,0820,"Nuenen, Gerwen en Nederwetten",15,
+2025,Asielstatushouder,0823,Oirschot,22,
+2025,Asielstatushouder,0824,Oisterwijk,29,
+2025,Asielstatushouder,0826,Oosterhout,53,
+2025,Asielstatushouder,0828,Oss,74,
+2025,Asielstatushouder,0840,Rucphen,23,
+2025,Asielstatushouder,0845,Sint-Michielsgestel,32,
+2025,Asielstatushouder,0847,Someren,27,
+2025,Asielstatushouder,0848,Son en Breugel,15,
+2025,Asielstatushouder,0851,Steenbergen,28,
+2025,Asielstatushouder,0852,Waterland,11,
+2025,Asielstatushouder,0855,Tilburg,275,
+2025,Asielstatushouder,0858,Valkenswaard,49,
+2025,Asielstatushouder,0861,Veldhoven,53,
+2025,Asielstatushouder,0865,Vught,45,
+2025,Asielstatushouder,0866,Waalre,18,
+2025,Asielstatushouder,0867,Waalwijk,63,
+2025,Asielstatushouder,0873,Woensdrecht,16,
+2025,Asielstatushouder,0879,Zundert,19,
+2025,Asielstatushouder,0880,Wormerland,17,
+2025,Asielstatushouder,0882,Landgraaf,39,
+2025,Asielstatushouder,0888,Beek,26,
+2025,Asielstatushouder,0889,Beesel,12,
+2025,Asielstatushouder,0893,Bergen (L.),9,
+2025,Asielstatushouder,0899,Brunssum,46,
+2025,Asielstatushouder,0907,Gennep,17,
+2025,Asielstatushouder,0917,Heerlen,109,
+2025,Asielstatushouder,0928,Kerkrade,49,
+2025,Asielstatushouder,0935,Maastricht,147,
+2025,Asielstatushouder,0938,Meerssen,31,
+2025,Asielstatushouder,0944,Mook en Middelaar,14,
+2025,Asielstatushouder,0946,Nederweert,19,
+2025,Asielstatushouder,0957,Roermond,57,
+2025,Asielstatushouder,0965,Simpelveld,12,
+2025,Asielstatushouder,0971,Stein,27,
+2025,Asielstatushouder,0981,Vaals,15,
+2025,Asielstatushouder,0983,Venlo,127,
+2025,Asielstatushouder,0984,Venray,51,
+2025,Asielstatushouder,0986,Voerendaal,16,
+2025,Asielstatushouder,0988,Weert,40,
+2025,Asielstatushouder,0994,Valkenburg aan de Geul,27,
+2025,Asielstatushouder,0995,Lelystad,83,
+2025,Asielstatushouder,1507,Horst aan de Maas,38,
+2025,Asielstatushouder,1509,Oude IJsselstreek,50,
+2025,Asielstatushouder,1525,Teylingen,34,
+2025,Asielstatushouder,1581,Utrechtse Heuvelrug,56,
+2025,Asielstatushouder,1586,Oost Gelre,25,
+2025,Asielstatushouder,1598,Koggenland,30,
+2025,Asielstatushouder,1621,Lansingerland,61,
+2025,Asielstatushouder,1640,Leudal,49,
+2025,Asielstatushouder,1641,Maasgouw,32,
+2025,Asielstatushouder,1652,Gemert-Bakel,30,
+2025,Asielstatushouder,1655,Halderberge,23,
+2025,Asielstatushouder,1658,Heeze-Leende,14,
+2025,Asielstatushouder,1659,Laarbeek,21,
+2025,Asielstatushouder,1667,Reusel-De Mierden,18,
+2025,Asielstatushouder,1669,Roerdalen,20,
+2025,Asielstatushouder,1674,Roosendaal,65,
+2025,Asielstatushouder,1676,Schouwen-Duiveland,52,
+2025,Asielstatushouder,1680,Aa en Hunze,26,
+2025,Asielstatushouder,1681,Borger-Odoorn,18,
+2025,Asielstatushouder,1690,De Wolden,38,
+2025,Asielstatushouder,1695,Noord-Beveland,11,
+2025,Asielstatushouder,1696,Wijdemeren,28,
+2025,Asielstatushouder,1699,Noordenveld,36,
+2025,Asielstatushouder,1700,Twenterand,40,
+2025,Asielstatushouder,1701,Westerveld,16,
+2025,Asielstatushouder,1705,Lingewaard,44,
+2025,Asielstatushouder,1706,Cranendonck,21,
+2025,Asielstatushouder,1708,Steenwijkerland,37,
+2025,Asielstatushouder,1709,Moerdijk,27,
+2025,Asielstatushouder,1711,Echt-Susteren,34,
+2025,Asielstatushouder,1714,Sluis,27,
+2025,Asielstatushouder,1719,Drimmelen,22,
+2025,Asielstatushouder,1721,Bernheze,28,
+2025,Asielstatushouder,1723,Alphen-Chaam,10,
+2025,Asielstatushouder,1724,Bergeijk,17,
+2025,Asielstatushouder,1728,Bladel,22,
+2025,Asielstatushouder,1729,Gulpen-Wittem,22,
+2025,Asielstatushouder,1730,Tynaarlo,20,
+2025,Asielstatushouder,1731,Midden-Drenthe,26,
+2025,Asielstatushouder,1734,Overbetuwe,47,
+2025,Asielstatushouder,1735,Hof van Twente,62,
+2025,Asielstatushouder,1740,Neder-Betuwe,32,
+2025,Asielstatushouder,1742,Rijssen-Holten,44,
+2025,Asielstatushouder,1771,Geldrop-Mierlo,43,
+2025,Asielstatushouder,1773,Olst-Wijhe,14,
+2025,Asielstatushouder,1774,Dinkelland,37,
+2025,Asielstatushouder,1783,Westland,94,
+2025,Asielstatushouder,1842,Midden-Delfland,27,
+2025,Asielstatushouder,1859,Berkelland,52,
+2025,Asielstatushouder,1876,Bronckhorst,29,
+2025,Asielstatushouder,1883,Sittard-Geleen,94,
+2025,Asielstatushouder,1884,Kaag en Braassem,20,
+2025,Asielstatushouder,1891,Dantumadiel,12,
+2025,Asielstatushouder,1892,Zuidplas,49,
+2025,Asielstatushouder,1894,Peel en Maas,47,
+2025,Asielstatushouder,1895,Oldambt,38,
+2025,Asielstatushouder,1896,Zwartewaterland,20,
+2025,Asielstatushouder,1900,Súdwest-Fryslân,79,
+2025,Asielstatushouder,1901,Bodegraven-Reeuwijk,30,
+2025,Asielstatushouder,1903,Eijsden-Margraten,38,
+2025,Asielstatushouder,1904,Stichtse Vecht,97,
+2025,Asielstatushouder,1911,Hollands Kroon,46,
+2025,Asielstatushouder,1916,Leidschendam-Voorburg,109,
+2025,Asielstatushouder,1924,Goeree-Overflakkee,34,
+2025,Asielstatushouder,1926,Pijnacker-Nootdorp,65,
+2025,Asielstatushouder,1930,Nissewaard,86,
+2025,Asielstatushouder,1931,Krimpenerwaard,55,
+2025,Asielstatushouder,1940,De Fryske Marren,40,
+2025,Asielstatushouder,1942,Gooise Meren,68,
+2025,Asielstatushouder,1945,Berg en Dal,31,
+2025,Asielstatushouder,1948,Meierijstad,97,
+2025,Asielstatushouder,1949,Waadhoeke,44,
+2025,Asielstatushouder,1950,Westerwolde,25,
+2025,Asielstatushouder,1952,Midden-Groningen,74,
+2025,Asielstatushouder,1954,Beekdaelen,30,
+2025,Asielstatushouder,1955,Montferland,48,
+2025,Asielstatushouder,1959,Altena,50,
+2025,Asielstatushouder,1960,West Betuwe,58,
+2025,Asielstatushouder,1961,Vijfheerenlanden,83,
+2025,Asielstatushouder,1963,Hoeksche Waard,74,
+2025,Asielstatushouder,1966,Het Hogeland,57,
+2025,Asielstatushouder,1969,Westerkwartier,43,
+2025,Asielstatushouder,1970,Noardeast-Fryslan,51,
+2025,Asielstatushouder,1978,Molenlanden,29,
+2025,Asielstatushouder,1979,Eemsdelta,9,
+2025,Asielstatushouder,1980,Dijk en Waard,135,
+2025,Asielstatushouder,1982,Land van Cuijk,72,
+2025,Asielstatushouder,1991,Maashorst,48,
+2025,Asielstatushouder,1992,Voorne aan Zee,65,
+2025,Asielstatushouder,1999,Register Niet Ingezetenen (RNI),190,
+2025,Gezinsmigrant,-1,Onbekend,11,
+2025,Gezinsmigrant,0014,Groningen,170,
+2025,Gezinsmigrant,0034,Almere,377,
+2025,Gezinsmigrant,0037,Stadskanaal,7,
+2025,Gezinsmigrant,0047,Veendam,10,
+2025,Gezinsmigrant,0050,Zeewolde,7,
+2025,Gezinsmigrant,0059,Achtkarspelen,5,
+2025,Gezinsmigrant,0060,Ameland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0072,Harlingen,5,
+2025,Gezinsmigrant,0074,Heerenveen,12,
+2025,Gezinsmigrant,0080,Leeuwarden,82,
+2025,Gezinsmigrant,0085,Ooststellingwerf,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0086,Opsterland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0090,Smallingerland,24,
+2025,Gezinsmigrant,0093,Terschelling,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0096,Vlieland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0098,Weststellingwerf,10,
+2025,Gezinsmigrant,0106,Assen,40,
+2025,Gezinsmigrant,0109,Coevorden,6,
+2025,Gezinsmigrant,0114,Emmen,34,
+2025,Gezinsmigrant,0118,Hoogeveen,29,
+2025,Gezinsmigrant,0119,Meppel,18,
+2025,Gezinsmigrant,0141,Almelo,40,
+2025,Gezinsmigrant,0147,Borne,5,
+2025,Gezinsmigrant,0148,Dalfsen,6,
+2025,Gezinsmigrant,0150,Deventer,52,
+2025,Gezinsmigrant,0153,Enschede,116,
+2025,Gezinsmigrant,0158,Haaksbergen,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0160,Hardenberg,10,
+2025,Gezinsmigrant,0163,Hellendoorn,7,
+2025,Gezinsmigrant,0164,Hengelo,45,
+2025,Gezinsmigrant,0166,Kampen,28,
+2025,Gezinsmigrant,0168,Losser,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0171,Noordoostpolder,21,
+2025,Gezinsmigrant,0173,Oldenzaal,6,
+2025,Gezinsmigrant,0175,Ommen,5,
+2025,Gezinsmigrant,0177,Raalte,8,
+2025,Gezinsmigrant,0180,Staphorst,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0183,Tubbergen,5,
+2025,Gezinsmigrant,0184,Urk,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0189,Wierden,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0193,Zwolle,61,
+2025,Gezinsmigrant,0197,Aalten,6,
+2025,Gezinsmigrant,0200,Apeldoorn,95,
+2025,Gezinsmigrant,0202,Arnhem,181,
+2025,Gezinsmigrant,0203,Barneveld,18,
+2025,Gezinsmigrant,0209,Beuningen,10,
+2025,Gezinsmigrant,0213,Brummen,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0214,Buren,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0216,Culemborg,8,
+2025,Gezinsmigrant,0221,Doesburg,10,
+2025,Gezinsmigrant,0222,Doetinchem,22,
+2025,Gezinsmigrant,0225,Druten,5,
+2025,Gezinsmigrant,0226,Duiven,15,
+2025,Gezinsmigrant,0228,Ede,50,
+2025,Gezinsmigrant,0230,Elburg,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0232,Epe,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0233,Ermelo,8,
+2025,Gezinsmigrant,0243,Harderwijk,14,
+2025,Gezinsmigrant,0244,Hattem,5,
+2025,Gezinsmigrant,0246,Heerde,5,
+2025,Gezinsmigrant,0252,Heumen,6,
+2025,Gezinsmigrant,0262,Lochem,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0263,Maasdriel,9,
+2025,Gezinsmigrant,0267,Nijkerk,11,
+2025,Gezinsmigrant,0268,Nijmegen,117,
+2025,Gezinsmigrant,0269,Oldebroek,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0273,Putten,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0274,Renkum,12,
+2025,Gezinsmigrant,0275,Rheden,14,
+2025,Gezinsmigrant,0277,Rozendaal,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0281,Tiel,21,
+2025,Gezinsmigrant,0285,Voorst,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0289,Wageningen,24,
+2025,Gezinsmigrant,0293,Westervoort,12,
+2025,Gezinsmigrant,0294,Winterswijk,7,
+2025,Gezinsmigrant,0296,Wijchen,10,
+2025,Gezinsmigrant,0297,Zaltbommel,11,
+2025,Gezinsmigrant,0299,Zevenaar,8,
+2025,Gezinsmigrant,0301,Zutphen,21,
+2025,Gezinsmigrant,0302,Nunspeet,8,
+2025,Gezinsmigrant,0303,Dronten,13,
+2025,Gezinsmigrant,0307,Amersfoort,118,
+2025,Gezinsmigrant,0308,Baarn,13,
+2025,Gezinsmigrant,0310,De Bilt,15,
+2025,Gezinsmigrant,0312,Bunnik,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0313,Bunschoten,6,
+2025,Gezinsmigrant,0317,Eemnes,6,
+2025,Gezinsmigrant,0321,Houten,24,
+2025,Gezinsmigrant,0327,Leusden,7,
+2025,Gezinsmigrant,0331,Lopik,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0335,Montfoort,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0339,Renswoude,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0340,Rhenen,8,
+2025,Gezinsmigrant,0342,Soest,27,
+2025,Gezinsmigrant,0344,Utrecht,411,
+2025,Gezinsmigrant,0345,Veenendaal,56,
+2025,Gezinsmigrant,0351,Woudenberg,6,
+2025,Gezinsmigrant,0352,Wijk bij Duurstede,7,
+2025,Gezinsmigrant,0353,IJsselstein,23,
+2025,Gezinsmigrant,0355,Zeist,35,
+2025,Gezinsmigrant,0356,Nieuwegein,91,
+2025,Gezinsmigrant,0358,Aalsmeer,17,
+2025,Gezinsmigrant,0361,Alkmaar,66,
+2025,Gezinsmigrant,0362,Amstelveen,133,
+2025,Gezinsmigrant,0363,Amsterdam,1635,
+2025,Gezinsmigrant,0373,Bergen (NH.),8,
+2025,Gezinsmigrant,0375,Beverwijk,32,
+2025,Gezinsmigrant,0376,Blaricum,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0377,Bloemendaal,7,
+2025,Gezinsmigrant,0383,Castricum,11,
+2025,Gezinsmigrant,0384,Diemen,54,
+2025,Gezinsmigrant,0385,Edam-Volendam,9,
+2025,Gezinsmigrant,0388,Enkhuizen,8,
+2025,Gezinsmigrant,0392,Haarlem,156,
+2025,Gezinsmigrant,0394,Haarlemmermeer,173,
+2025,Gezinsmigrant,0396,Heemskerk,22,
+2025,Gezinsmigrant,0397,Heemstede,12,
+2025,Gezinsmigrant,0399,Heiloo,5,
+2025,Gezinsmigrant,0400,Den Helder,34,
+2025,Gezinsmigrant,0402,Hilversum,86,
+2025,Gezinsmigrant,0405,Hoorn,65,
+2025,Gezinsmigrant,0406,Huizen,23,
+2025,Gezinsmigrant,0415,Landsmeer,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0417,Laren,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0420,Medemblik,12,
+2025,Gezinsmigrant,0431,Oostzaan,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0432,Opmeer,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0437,Ouder-Amstel,13,
+2025,Gezinsmigrant,0439,Purmerend,84,
+2025,Gezinsmigrant,0441,Schagen,16,
+2025,Gezinsmigrant,0448,Texel,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0450,Uitgeest,8,
+2025,Gezinsmigrant,0451,Uithoorn,31,
+2025,Gezinsmigrant,0453,Velsen,49,
+2025,Gezinsmigrant,0473,Zandvoort,8,
+2025,Gezinsmigrant,0479,Zaanstad,176,
+2025,Gezinsmigrant,0482,Alblasserdam,8,
+2025,Gezinsmigrant,0484,Alphen aan den Rijn,95,
+2025,Gezinsmigrant,0489,Barendrecht,22,
+2025,Gezinsmigrant,0498,Drechterland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0502,Capelle aan den IJssel,71,
+2025,Gezinsmigrant,0503,Delft,114,
+2025,Gezinsmigrant,0505,Dordrecht,90,
+2025,Gezinsmigrant,0512,Gorinchem,35,
+2025,Gezinsmigrant,0513,Gouda,78,
+2025,Gezinsmigrant,0518,'s-Gravenhage,790,
+2025,Gezinsmigrant,0523,Hardinxveld-Giessendam,8,
+2025,Gezinsmigrant,0531,Hendrik-Ido-Ambacht,9,
+2025,Gezinsmigrant,0532,Stede Broec,9,
+2025,Gezinsmigrant,0534,Hillegom,16,
+2025,Gezinsmigrant,0537,Katwijk,15,
+2025,Gezinsmigrant,0542,Krimpen aan den IJssel,13,
+2025,Gezinsmigrant,0546,Leiden,114,
+2025,Gezinsmigrant,0547,Leiderdorp,21,
+2025,Gezinsmigrant,0553,Lisse,8,
+2025,Gezinsmigrant,0556,Maassluis,23,
+2025,Gezinsmigrant,0569,Nieuwkoop,10,
+2025,Gezinsmigrant,0575,Noordwijk,17,
+2025,Gezinsmigrant,0579,Oegstgeest,12,
+2025,Gezinsmigrant,0589,Oudewater,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0590,Papendrecht,17,
+2025,Gezinsmigrant,0597,Ridderkerk,25,
+2025,Gezinsmigrant,0599,Rotterdam,820,
+2025,Gezinsmigrant,0603,Rijswijk,76,
+2025,Gezinsmigrant,0606,Schiedam,84,
+2025,Gezinsmigrant,0610,Sliedrecht,14,
+2025,Gezinsmigrant,0613,Albrandswaard,8,
+2025,Gezinsmigrant,0622,Vlaardingen,55,
+2025,Gezinsmigrant,0626,Voorschoten,9,
+2025,Gezinsmigrant,0627,Waddinxveen,22,
+2025,Gezinsmigrant,0629,Wassenaar,22,
+2025,Gezinsmigrant,0632,Woerden,26,
+2025,Gezinsmigrant,0637,Zoetermeer,86,
+2025,Gezinsmigrant,0638,Zoeterwoude,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0642,Zwijndrecht,23,
+2025,Gezinsmigrant,0654,Borsele,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0664,Goes,22,
+2025,Gezinsmigrant,0668,West Maas en Waal,7,
+2025,Gezinsmigrant,0677,Hulst,7,
+2025,Gezinsmigrant,0678,Kapelle,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0687,Middelburg,25,
+2025,Gezinsmigrant,0703,Reimerswaal,5,
+2025,Gezinsmigrant,0715,Terneuzen,26,
+2025,Gezinsmigrant,0716,Tholen,8,
+2025,Gezinsmigrant,0717,Veere,7,
+2025,Gezinsmigrant,0718,Vlissingen,37,
+2025,Gezinsmigrant,0736,De Ronde Venen,19,
+2025,Gezinsmigrant,0737,Tytsjerksteradiel,7,
+2025,Gezinsmigrant,0743,Asten,7,
+2025,Gezinsmigrant,0744,Baarle-Nassau,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0748,Bergen op Zoom,44,
+2025,Gezinsmigrant,0753,Best,21,
+2025,Gezinsmigrant,0755,Boekel,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0757,Boxtel,18,
+2025,Gezinsmigrant,0758,Breda,109,
+2025,Gezinsmigrant,0762,Deurne,9,
+2025,Gezinsmigrant,0765,Pekela,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0766,Dongen,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0770,Eersel,5,
+2025,Gezinsmigrant,0772,Eindhoven,361,
+2025,Gezinsmigrant,0777,Etten-Leur,21,
+2025,Gezinsmigrant,0779,Geertruidenberg,10,
+2025,Gezinsmigrant,0784,Gilze en Rijen,8,
+2025,Gezinsmigrant,0785,Goirle,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0794,Helmond,76,
+2025,Gezinsmigrant,0796,'s-Hertogenbosch,104,
+2025,Gezinsmigrant,0797,Heusden,22,
+2025,Gezinsmigrant,0798,Hilvarenbeek,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0809,Loon op Zand,5,
+2025,Gezinsmigrant,0820,"Nuenen, Gerwen en Nederwetten",9,
+2025,Gezinsmigrant,0823,Oirschot,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0824,Oisterwijk,5,
+2025,Gezinsmigrant,0826,Oosterhout,25,
+2025,Gezinsmigrant,0828,Oss,46,
+2025,Gezinsmigrant,0840,Rucphen,6,
+2025,Gezinsmigrant,0845,Sint-Michielsgestel,15,
+2025,Gezinsmigrant,0847,Someren,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0848,Son en Breugel,6,
+2025,Gezinsmigrant,0851,Steenbergen,5,
+2025,Gezinsmigrant,0852,Waterland,8,
+2025,Gezinsmigrant,0855,Tilburg,125,
+2025,Gezinsmigrant,0858,Valkenswaard,13,
+2025,Gezinsmigrant,0861,Veldhoven,42,
+2025,Gezinsmigrant,0865,Vught,6,
+2025,Gezinsmigrant,0866,Waalre,7,
+2025,Gezinsmigrant,0867,Waalwijk,22,
+2025,Gezinsmigrant,0873,Woensdrecht,5,
+2025,Gezinsmigrant,0879,Zundert,7,
+2025,Gezinsmigrant,0880,Wormerland,10,
+2025,Gezinsmigrant,0882,Landgraaf,16,
+2025,Gezinsmigrant,0888,Beek,7,
+2025,Gezinsmigrant,0889,Beesel,6,
+2025,Gezinsmigrant,0893,Bergen (L.),7,
+2025,Gezinsmigrant,0899,Brunssum,11,
+2025,Gezinsmigrant,0907,Gennep,12,
+2025,Gezinsmigrant,0917,Heerlen,64,
+2025,Gezinsmigrant,0928,Kerkrade,18,
+2025,Gezinsmigrant,0935,Maastricht,94,
+2025,Gezinsmigrant,0938,Meerssen,5,
+2025,Gezinsmigrant,0944,Mook en Middelaar,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0946,Nederweert,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0957,Roermond,54,
+2025,Gezinsmigrant,0965,Simpelveld,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0971,Stein,5,
+2025,Gezinsmigrant,0981,Vaals,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,0983,Venlo,54,
+2025,Gezinsmigrant,0984,Venray,15,
+2025,Gezinsmigrant,0986,Voerendaal,6,
+2025,Gezinsmigrant,0988,Weert,26,
+2025,Gezinsmigrant,0994,Valkenburg aan de Geul,8,
+2025,Gezinsmigrant,0995,Lelystad,91,
+2025,Gezinsmigrant,1507,Horst aan de Maas,7,
+2025,Gezinsmigrant,1509,Oude IJsselstreek,9,
+2025,Gezinsmigrant,1525,Teylingen,17,
+2025,Gezinsmigrant,1581,Utrechtse Heuvelrug,9,
+2025,Gezinsmigrant,1586,Oost Gelre,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1598,Koggenland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1621,Lansingerland,29,
+2025,Gezinsmigrant,1640,Leudal,7,
+2025,Gezinsmigrant,1641,Maasgouw,11,
+2025,Gezinsmigrant,1652,Gemert-Bakel,8,
+2025,Gezinsmigrant,1655,Halderberge,9,
+2025,Gezinsmigrant,1658,Heeze-Leende,7,
+2025,Gezinsmigrant,1659,Laarbeek,5,
+2025,Gezinsmigrant,1667,Reusel-De Mierden,5,
+2025,Gezinsmigrant,1669,Roerdalen,12,
+2025,Gezinsmigrant,1674,Roosendaal,53,
+2025,Gezinsmigrant,1676,Schouwen-Duiveland,13,
+2025,Gezinsmigrant,1680,Aa en Hunze,6,
+2025,Gezinsmigrant,1681,Borger-Odoorn,5,
+2025,Gezinsmigrant,1690,De Wolden,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1695,Noord-Beveland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1696,Wijdemeren,6,
+2025,Gezinsmigrant,1699,Noordenveld,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1700,Twenterand,5,
+2025,Gezinsmigrant,1701,Westerveld,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1705,Lingewaard,12,
+2025,Gezinsmigrant,1706,Cranendonck,5,
+2025,Gezinsmigrant,1708,Steenwijkerland,20,
+2025,Gezinsmigrant,1709,Moerdijk,9,
+2025,Gezinsmigrant,1711,Echt-Susteren,11,
+2025,Gezinsmigrant,1714,Sluis,13,
+2025,Gezinsmigrant,1719,Drimmelen,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1721,Bernheze,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1723,Alphen-Chaam,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1724,Bergeijk,8,
+2025,Gezinsmigrant,1728,Bladel,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1729,Gulpen-Wittem,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1730,Tynaarlo,8,
+2025,Gezinsmigrant,1731,Midden-Drenthe,7,
+2025,Gezinsmigrant,1734,Overbetuwe,14,
+2025,Gezinsmigrant,1735,Hof van Twente,6,
+2025,Gezinsmigrant,1740,Neder-Betuwe,7,
+2025,Gezinsmigrant,1742,Rijssen-Holten,13,
+2025,Gezinsmigrant,1771,Geldrop-Mierlo,18,
+2025,Gezinsmigrant,1773,Olst-Wijhe,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1774,Dinkelland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1783,Westland,35,
+2025,Gezinsmigrant,1842,Midden-Delfland,6,
+2025,Gezinsmigrant,1859,Berkelland,6,
+2025,Gezinsmigrant,1876,Bronckhorst,5,
+2025,Gezinsmigrant,1883,Sittard-Geleen,51,
+2025,Gezinsmigrant,1884,Kaag en Braassem,16,
+2025,Gezinsmigrant,1891,Dantumadiel,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1892,Zuidplas,11,
+2025,Gezinsmigrant,1894,Peel en Maas,7,
+2025,Gezinsmigrant,1895,Oldambt,14,
+2025,Gezinsmigrant,1896,Zwartewaterland,,"1-4 (privacy, DUO -1)"
+2025,Gezinsmigrant,1900,Súdwest-Fryslân,17,
+2025,Gezinsmigrant,1901,Bodegraven-Reeuwijk,17,
+2025,Gezinsmigrant,1903,Eijsden-Margraten,10,
+2025,Gezinsmigrant,1904,Stichtse Vecht,35,
+2025,Gezinsmigrant,1911,Hollands Kroon,17,
+2025,Gezinsmigrant,1916,Leidschendam-Voorburg,71,
+2025,Gezinsmigrant,1924,Goeree-Overflakkee,12,
+2025,Gezinsmigrant,1926,Pijnacker-Nootdorp,32,
+2025,Gezinsmigrant,1930,Nissewaard,55,
+2025,Gezinsmigrant,1931,Krimpenerwaard,22,
+2025,Gezinsmigrant,1940,De Fryske Marren,17,
+2025,Gezinsmigrant,1942,Gooise Meren,28,
+2025,Gezinsmigrant,1945,Berg en Dal,7,
+2025,Gezinsmigrant,1948,Meierijstad,35,
+2025,Gezinsmigrant,1949,Waadhoeke,6,
+2025,Gezinsmigrant,1950,Westerwolde,5,
+2025,Gezinsmigrant,1952,Midden-Groningen,26,
+2025,Gezinsmigrant,1954,Beekdaelen,6,
+2025,Gezinsmigrant,1955,Montferland,14,
+2025,Gezinsmigrant,1959,Altena,12,
+2025,Gezinsmigrant,1960,West Betuwe,16,
+2025,Gezinsmigrant,1961,Vijfheerenlanden,38,
+2025,Gezinsmigrant,1963,Hoeksche Waard,24,
+2025,Gezinsmigrant,1966,Het Hogeland,15,
+2025,Gezinsmigrant,1969,Westerkwartier,9,
+2025,Gezinsmigrant,1970,Noardeast-Fryslan,12,
+2025,Gezinsmigrant,1978,Molenlanden,16,
+2025,Gezinsmigrant,1979,Eemsdelta,19,
+2025,Gezinsmigrant,1980,Dijk en Waard,46,
+2025,Gezinsmigrant,1982,Land van Cuijk,28,
+2025,Gezinsmigrant,1991,Maashorst,26,
+2025,Gezinsmigrant,1992,Voorne aan Zee,40,
+2025,Gezinsmigrant,1999,Register Niet Ingezetenen (RNI),364,
+2025,Overig,-1,Onbekend,,"1-4 (privacy, DUO -1)"
+2025,Overig,0000,Onbekend,,"1-4 (privacy, DUO -1)"
+2025,Overig,0014,Groningen,18,
+2025,Overig,0034,Almere,36,
+2025,Overig,0037,Stadskanaal,,"1-4 (privacy, DUO -1)"
+2025,Overig,0074,Heerenveen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0080,Leeuwarden,7,
+2025,Overig,0090,Smallingerland,,"1-4 (privacy, DUO -1)"
+2025,Overig,0106,Assen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0114,Emmen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0118,Hoogeveen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0141,Almelo,,"1-4 (privacy, DUO -1)"
+2025,Overig,0150,Deventer,,"1-4 (privacy, DUO -1)"
+2025,Overig,0153,Enschede,7,
+2025,Overig,0158,Haaksbergen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0164,Hengelo,6,
+2025,Overig,0177,Raalte,,"1-4 (privacy, DUO -1)"
+2025,Overig,0193,Zwolle,7,
+2025,Overig,0197,Aalten,,"1-4 (privacy, DUO -1)"
+2025,Overig,0200,Apeldoorn,5,
+2025,Overig,0202,Arnhem,22,
+2025,Overig,0203,Barneveld,,"1-4 (privacy, DUO -1)"
+2025,Overig,0209,Beuningen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0226,Duiven,,"1-4 (privacy, DUO -1)"
+2025,Overig,0228,Ede,7,
+2025,Overig,0243,Harderwijk,,"1-4 (privacy, DUO -1)"
+2025,Overig,0246,Heerde,,"1-4 (privacy, DUO -1)"
+2025,Overig,0268,Nijmegen,15,
+2025,Overig,0275,Rheden,,"1-4 (privacy, DUO -1)"
+2025,Overig,0281,Tiel,,"1-4 (privacy, DUO -1)"
+2025,Overig,0289,Wageningen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0294,Winterswijk,,"1-4 (privacy, DUO -1)"
+2025,Overig,0299,Zevenaar,,"1-4 (privacy, DUO -1)"
+2025,Overig,0303,Dronten,,"1-4 (privacy, DUO -1)"
+2025,Overig,0307,Amersfoort,8,
+2025,Overig,0310,De Bilt,,"1-4 (privacy, DUO -1)"
+2025,Overig,0312,Bunnik,,"1-4 (privacy, DUO -1)"
+2025,Overig,0321,Houten,,"1-4 (privacy, DUO -1)"
+2025,Overig,0340,Rhenen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0342,Soest,,"1-4 (privacy, DUO -1)"
+2025,Overig,0344,Utrecht,34,
+2025,Overig,0353,IJsselstein,,"1-4 (privacy, DUO -1)"
+2025,Overig,0355,Zeist,,"1-4 (privacy, DUO -1)"
+2025,Overig,0356,Nieuwegein,,"1-4 (privacy, DUO -1)"
+2025,Overig,0358,Aalsmeer,,"1-4 (privacy, DUO -1)"
+2025,Overig,0361,Alkmaar,6,
+2025,Overig,0362,Amstelveen,30,
+2025,Overig,0363,Amsterdam,290,
+2025,Overig,0375,Beverwijk,,"1-4 (privacy, DUO -1)"
+2025,Overig,0383,Castricum,,"1-4 (privacy, DUO -1)"
+2025,Overig,0384,Diemen,9,
+2025,Overig,0388,Enkhuizen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0392,Haarlem,13,
+2025,Overig,0394,Haarlemmermeer,21,
+2025,Overig,0396,Heemskerk,,"1-4 (privacy, DUO -1)"
+2025,Overig,0397,Heemstede,,"1-4 (privacy, DUO -1)"
+2025,Overig,0399,Heiloo,,"1-4 (privacy, DUO -1)"
+2025,Overig,0400,Den Helder,5,
+2025,Overig,0402,Hilversum,7,
+2025,Overig,0405,Hoorn,,"1-4 (privacy, DUO -1)"
+2025,Overig,0406,Huizen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0420,Medemblik,,"1-4 (privacy, DUO -1)"
+2025,Overig,0437,Ouder-Amstel,,"1-4 (privacy, DUO -1)"
+2025,Overig,0439,Purmerend,16,
+2025,Overig,0451,Uithoorn,6,
+2025,Overig,0453,Velsen,5,
+2025,Overig,0479,Zaanstad,24,
+2025,Overig,0482,Alblasserdam,,"1-4 (privacy, DUO -1)"
+2025,Overig,0484,Alphen aan den Rijn,,"1-4 (privacy, DUO -1)"
+2025,Overig,0502,Capelle aan den IJssel,13,
+2025,Overig,0503,Delft,7,
+2025,Overig,0505,Dordrecht,,"1-4 (privacy, DUO -1)"
+2025,Overig,0512,Gorinchem,,"1-4 (privacy, DUO -1)"
+2025,Overig,0513,Gouda,6,
+2025,Overig,0518,'s-Gravenhage,84,
+2025,Overig,0534,Hillegom,,"1-4 (privacy, DUO -1)"
+2025,Overig,0542,Krimpen aan den IJssel,,"1-4 (privacy, DUO -1)"
+2025,Overig,0546,Leiden,15,
+2025,Overig,0547,Leiderdorp,,"1-4 (privacy, DUO -1)"
+2025,Overig,0575,Noordwijk,,"1-4 (privacy, DUO -1)"
+2025,Overig,0590,Papendrecht,,"1-4 (privacy, DUO -1)"
+2025,Overig,0597,Ridderkerk,,"1-4 (privacy, DUO -1)"
+2025,Overig,0599,Rotterdam,104,
+2025,Overig,0603,Rijswijk,11,
+2025,Overig,0606,Schiedam,6,
+2025,Overig,0613,Albrandswaard,,"1-4 (privacy, DUO -1)"
+2025,Overig,0622,Vlaardingen,5,
+2025,Overig,0626,Voorschoten,,"1-4 (privacy, DUO -1)"
+2025,Overig,0627,Waddinxveen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0629,Wassenaar,,"1-4 (privacy, DUO -1)"
+2025,Overig,0632,Woerden,,"1-4 (privacy, DUO -1)"
+2025,Overig,0637,Zoetermeer,8,
+2025,Overig,0642,Zwijndrecht,,"1-4 (privacy, DUO -1)"
+2025,Overig,0677,Hulst,,"1-4 (privacy, DUO -1)"
+2025,Overig,0703,Reimerswaal,,"1-4 (privacy, DUO -1)"
+2025,Overig,0715,Terneuzen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0736,De Ronde Venen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0748,Bergen op Zoom,,"1-4 (privacy, DUO -1)"
+2025,Overig,0757,Boxtel,,"1-4 (privacy, DUO -1)"
+2025,Overig,0758,Breda,11,
+2025,Overig,0772,Eindhoven,39,
+2025,Overig,0777,Etten-Leur,,"1-4 (privacy, DUO -1)"
+2025,Overig,0784,Gilze en Rijen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0794,Helmond,,"1-4 (privacy, DUO -1)"
+2025,Overig,0796,'s-Hertogenbosch,,"1-4 (privacy, DUO -1)"
+2025,Overig,0797,Heusden,,"1-4 (privacy, DUO -1)"
+2025,Overig,0826,Oosterhout,,"1-4 (privacy, DUO -1)"
+2025,Overig,0828,Oss,,"1-4 (privacy, DUO -1)"
+2025,Overig,0848,Son en Breugel,,"1-4 (privacy, DUO -1)"
+2025,Overig,0855,Tilburg,19,
+2025,Overig,0858,Valkenswaard,,"1-4 (privacy, DUO -1)"
+2025,Overig,0861,Veldhoven,,"1-4 (privacy, DUO -1)"
+2025,Overig,0865,Vught,,"1-4 (privacy, DUO -1)"
+2025,Overig,0867,Waalwijk,,"1-4 (privacy, DUO -1)"
+2025,Overig,0873,Woensdrecht,,"1-4 (privacy, DUO -1)"
+2025,Overig,0882,Landgraaf,,"1-4 (privacy, DUO -1)"
+2025,Overig,0888,Beek,,"1-4 (privacy, DUO -1)"
+2025,Overig,0917,Heerlen,,"1-4 (privacy, DUO -1)"
+2025,Overig,0928,Kerkrade,6,
+2025,Overig,0935,Maastricht,14,
+2025,Overig,0957,Roermond,,"1-4 (privacy, DUO -1)"
+2025,Overig,0983,Venlo,,"1-4 (privacy, DUO -1)"
+2025,Overig,0984,Venray,,"1-4 (privacy, DUO -1)"
+2025,Overig,0988,Weert,,"1-4 (privacy, DUO -1)"
+2025,Overig,0995,Lelystad,7,
+2025,Overig,1525,Teylingen,,"1-4 (privacy, DUO -1)"
+2025,Overig,1581,Utrechtse Heuvelrug,,"1-4 (privacy, DUO -1)"
+2025,Overig,1621,Lansingerland,,"1-4 (privacy, DUO -1)"
+2025,Overig,1669,Roerdalen,,"1-4 (privacy, DUO -1)"
+2025,Overig,1674,Roosendaal,,"1-4 (privacy, DUO -1)"
+2025,Overig,1681,Borger-Odoorn,,"1-4 (privacy, DUO -1)"
+2025,Overig,1706,Cranendonck,,"1-4 (privacy, DUO -1)"
+2025,Overig,1714,Sluis,,"1-4 (privacy, DUO -1)"
+2025,Overig,1719,Drimmelen,,"1-4 (privacy, DUO -1)"
+2025,Overig,1721,Bernheze,,"1-4 (privacy, DUO -1)"
+2025,Overig,1729,Gulpen-Wittem,,"1-4 (privacy, DUO -1)"
+2025,Overig,1771,Geldrop-Mierlo,,"1-4 (privacy, DUO -1)"
+2025,Overig,1783,Westland,,"1-4 (privacy, DUO -1)"
+2025,Overig,1876,Bronckhorst,,"1-4 (privacy, DUO -1)"
+2025,Overig,1883,Sittard-Geleen,,"1-4 (privacy, DUO -1)"
+2025,Overig,1892,Zuidplas,,"1-4 (privacy, DUO -1)"
+2025,Overig,1895,Oldambt,,"1-4 (privacy, DUO -1)"
+2025,Overig,1903,Eijsden-Margraten,,"1-4 (privacy, DUO -1)"
+2025,Overig,1904,Stichtse Vecht,,"1-4 (privacy, DUO -1)"
+2025,Overig,1916,Leidschendam-Voorburg,6,
+2025,Overig,1924,Goeree-Overflakkee,,"1-4 (privacy, DUO -1)"
+2025,Overig,1926,Pijnacker-Nootdorp,,"1-4 (privacy, DUO -1)"
+2025,Overig,1930,Nissewaard,7,
+2025,Overig,1942,Gooise Meren,,"1-4 (privacy, DUO -1)"
+2025,Overig,1945,Berg en Dal,,"1-4 (privacy, DUO -1)"
+2025,Overig,1948,Meierijstad,5,
+2025,Overig,1955,Montferland,,"1-4 (privacy, DUO -1)"
+2025,Overig,1960,West Betuwe,,"1-4 (privacy, DUO -1)"
+2025,Overig,1970,Noardeast-Fryslan,,"1-4 (privacy, DUO -1)"
+2025,Overig,1979,Eemsdelta,,"1-4 (privacy, DUO -1)"
+2025,Overig,1980,Dijk en Waard,,"1-4 (privacy, DUO -1)"
+2025,Overig,1982,Land van Cuijk,5,
+2025,Overig,1992,Voorne aan Zee,,"1-4 (privacy, DUO -1)"
+2025,Overig,1999,Register Niet Ingezetenen (RNI),71,
+2026,Asielstatushouder,-1,Onbekend,1925,
+2026,Asielstatushouder,0000,Onbekend,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,0014,Groningen,197,
+2026,Asielstatushouder,0034,Almere,177,
+2026,Asielstatushouder,0037,Stadskanaal,25,
+2026,Asielstatushouder,0047,Veendam,20,
+2026,Asielstatushouder,0050,Zeewolde,16,
+2026,Asielstatushouder,0059,Achtkarspelen,11,
+2026,Asielstatushouder,0072,Harlingen,5,
+2026,Asielstatushouder,0074,Heerenveen,54,
+2026,Asielstatushouder,0080,Leeuwarden,104,
+2026,Asielstatushouder,0085,Ooststellingwerf,8,
+2026,Asielstatushouder,0086,Opsterland,24,
+2026,Asielstatushouder,0090,Smallingerland,38,
+2026,Asielstatushouder,0098,Weststellingwerf,19,
+2026,Asielstatushouder,0106,Assen,66,
+2026,Asielstatushouder,0109,Coevorden,31,
+2026,Asielstatushouder,0114,Emmen,86,
+2026,Asielstatushouder,0118,Hoogeveen,41,
+2026,Asielstatushouder,0119,Meppel,28,
+2026,Asielstatushouder,0141,Almelo,73,
+2026,Asielstatushouder,0147,Borne,16,
+2026,Asielstatushouder,0148,Dalfsen,34,
+2026,Asielstatushouder,0150,Deventer,95,
+2026,Asielstatushouder,0153,Enschede,130,
+2026,Asielstatushouder,0158,Haaksbergen,13,
+2026,Asielstatushouder,0160,Hardenberg,35,
+2026,Asielstatushouder,0163,Hellendoorn,29,
+2026,Asielstatushouder,0164,Hengelo,49,
+2026,Asielstatushouder,0166,Kampen,40,
+2026,Asielstatushouder,0168,Losser,23,
+2026,Asielstatushouder,0171,Noordoostpolder,22,
+2026,Asielstatushouder,0173,Oldenzaal,22,
+2026,Asielstatushouder,0175,Ommen,16,
+2026,Asielstatushouder,0177,Raalte,25,
+2026,Asielstatushouder,0180,Staphorst,12,
+2026,Asielstatushouder,0183,Tubbergen,10,
+2026,Asielstatushouder,0184,Urk,16,
+2026,Asielstatushouder,0189,Wierden,24,
+2026,Asielstatushouder,0193,Zwolle,93,
+2026,Asielstatushouder,0197,Aalten,12,
+2026,Asielstatushouder,0200,Apeldoorn,125,
+2026,Asielstatushouder,0202,Arnhem,149,
+2026,Asielstatushouder,0203,Barneveld,48,
+2026,Asielstatushouder,0209,Beuningen,21,
+2026,Asielstatushouder,0213,Brummen,13,
+2026,Asielstatushouder,0214,Buren,11,
+2026,Asielstatushouder,0216,Culemborg,18,
+2026,Asielstatushouder,0221,Doesburg,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,0222,Doetinchem,64,
+2026,Asielstatushouder,0225,Druten,28,
+2026,Asielstatushouder,0226,Duiven,24,
+2026,Asielstatushouder,0228,Ede,126,
+2026,Asielstatushouder,0230,Elburg,15,
+2026,Asielstatushouder,0232,Epe,23,
+2026,Asielstatushouder,0233,Ermelo,14,
+2026,Asielstatushouder,0243,Harderwijk,44,
+2026,Asielstatushouder,0244,Hattem,13,
+2026,Asielstatushouder,0246,Heerde,19,
+2026,Asielstatushouder,0252,Heumen,9,
+2026,Asielstatushouder,0262,Lochem,18,
+2026,Asielstatushouder,0263,Maasdriel,19,
+2026,Asielstatushouder,0267,Nijkerk,42,
+2026,Asielstatushouder,0268,Nijmegen,137,
+2026,Asielstatushouder,0269,Oldebroek,18,
+2026,Asielstatushouder,0273,Putten,13,
+2026,Asielstatushouder,0274,Renkum,22,
+2026,Asielstatushouder,0275,Rheden,44,
+2026,Asielstatushouder,0277,Rozendaal,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,0281,Tiel,26,
+2026,Asielstatushouder,0285,Voorst,20,
+2026,Asielstatushouder,0289,Wageningen,43,
+2026,Asielstatushouder,0293,Westervoort,9,
+2026,Asielstatushouder,0294,Winterswijk,12,
+2026,Asielstatushouder,0296,Wijchen,37,
+2026,Asielstatushouder,0297,Zaltbommel,32,
+2026,Asielstatushouder,0299,Zevenaar,24,
+2026,Asielstatushouder,0301,Zutphen,43,
+2026,Asielstatushouder,0302,Nunspeet,13,
+2026,Asielstatushouder,0303,Dronten,38,
+2026,Asielstatushouder,0307,Amersfoort,152,
+2026,Asielstatushouder,0308,Baarn,16,
+2026,Asielstatushouder,0310,De Bilt,36,
+2026,Asielstatushouder,0312,Bunnik,15,
+2026,Asielstatushouder,0313,Bunschoten,18,
+2026,Asielstatushouder,0317,Eemnes,10,
+2026,Asielstatushouder,0321,Houten,39,
+2026,Asielstatushouder,0327,Leusden,20,
+2026,Asielstatushouder,0331,Lopik,7,
+2026,Asielstatushouder,0335,Montfoort,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,0339,Renswoude,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,0340,Rhenen,21,
+2026,Asielstatushouder,0342,Soest,38,
+2026,Asielstatushouder,0344,Utrecht,314,
+2026,Asielstatushouder,0345,Veenendaal,46,
+2026,Asielstatushouder,0351,Woudenberg,11,
+2026,Asielstatushouder,0352,Wijk bij Duurstede,16,
+2026,Asielstatushouder,0353,IJsselstein,39,
+2026,Asielstatushouder,0355,Zeist,63,
+2026,Asielstatushouder,0356,Nieuwegein,67,
+2026,Asielstatushouder,0358,Aalsmeer,19,
+2026,Asielstatushouder,0361,Alkmaar,98,
+2026,Asielstatushouder,0362,Amstelveen,78,
+2026,Asielstatushouder,0363,Amsterdam,919,
+2026,Asielstatushouder,0373,Bergen (NH.),21,
+2026,Asielstatushouder,0375,Beverwijk,36,
+2026,Asielstatushouder,0376,Blaricum,6,
+2026,Asielstatushouder,0377,Bloemendaal,5,
+2026,Asielstatushouder,0383,Castricum,14,
+2026,Asielstatushouder,0384,Diemen,39,
+2026,Asielstatushouder,0385,Edam-Volendam,38,
+2026,Asielstatushouder,0388,Enkhuizen,16,
+2026,Asielstatushouder,0392,Haarlem,145,
+2026,Asielstatushouder,0394,Haarlemmermeer,116,
+2026,Asielstatushouder,0396,Heemskerk,22,
+2026,Asielstatushouder,0397,Heemstede,11,
+2026,Asielstatushouder,0399,Heiloo,22,
+2026,Asielstatushouder,0400,Den Helder,50,
+2026,Asielstatushouder,0402,Hilversum,76,
+2026,Asielstatushouder,0405,Hoorn,58,
+2026,Asielstatushouder,0406,Huizen,29,
+2026,Asielstatushouder,0415,Landsmeer,8,
+2026,Asielstatushouder,0417,Laren,14,
+2026,Asielstatushouder,0420,Medemblik,30,
+2026,Asielstatushouder,0431,Oostzaan,13,
+2026,Asielstatushouder,0432,Opmeer,7,
+2026,Asielstatushouder,0437,Ouder-Amstel,25,
+2026,Asielstatushouder,0439,Purmerend,81,
+2026,Asielstatushouder,0441,Schagen,35,
+2026,Asielstatushouder,0448,Texel,12,
+2026,Asielstatushouder,0450,Uitgeest,7,
+2026,Asielstatushouder,0451,Uithoorn,11,
+2026,Asielstatushouder,0453,Velsen,59,
+2026,Asielstatushouder,0473,Zandvoort,17,
+2026,Asielstatushouder,0479,Zaanstad,87,
+2026,Asielstatushouder,0482,Alblasserdam,18,
+2026,Asielstatushouder,0484,Alphen aan den Rijn,76,
+2026,Asielstatushouder,0489,Barendrecht,38,
+2026,Asielstatushouder,0498,Drechterland,17,
+2026,Asielstatushouder,0502,Capelle aan den IJssel,59,
+2026,Asielstatushouder,0503,Delft,109,
+2026,Asielstatushouder,0505,Dordrecht,100,
+2026,Asielstatushouder,0512,Gorinchem,29,
+2026,Asielstatushouder,0513,Gouda,61,
+2026,Asielstatushouder,0518,'s-Gravenhage,368,
+2026,Asielstatushouder,0523,Hardinxveld-Giessendam,13,
+2026,Asielstatushouder,0531,Hendrik-Ido-Ambacht,17,
+2026,Asielstatushouder,0532,Stede Broec,19,
+2026,Asielstatushouder,0534,Hillegom,22,
+2026,Asielstatushouder,0537,Katwijk,47,
+2026,Asielstatushouder,0542,Krimpen aan den IJssel,19,
+2026,Asielstatushouder,0546,Leiden,106,
+2026,Asielstatushouder,0547,Leiderdorp,19,
+2026,Asielstatushouder,0553,Lisse,18,
+2026,Asielstatushouder,0556,Maassluis,19,
+2026,Asielstatushouder,0569,Nieuwkoop,27,
+2026,Asielstatushouder,0575,Noordwijk,28,
+2026,Asielstatushouder,0579,Oegstgeest,17,
+2026,Asielstatushouder,0589,Oudewater,18,
+2026,Asielstatushouder,0590,Papendrecht,22,
+2026,Asielstatushouder,0597,Ridderkerk,28,
+2026,Asielstatushouder,0599,Rotterdam,433,
+2026,Asielstatushouder,0603,Rijswijk,24,
+2026,Asielstatushouder,0606,Schiedam,49,
+2026,Asielstatushouder,0610,Sliedrecht,19,
+2026,Asielstatushouder,0613,Albrandswaard,15,
+2026,Asielstatushouder,0622,Vlaardingen,36,
+2026,Asielstatushouder,0626,Voorschoten,20,
+2026,Asielstatushouder,0627,Waddinxveen,28,
+2026,Asielstatushouder,0629,Wassenaar,25,
+2026,Asielstatushouder,0632,Woerden,25,
+2026,Asielstatushouder,0637,Zoetermeer,112,
+2026,Asielstatushouder,0638,Zoeterwoude,6,
+2026,Asielstatushouder,0642,Zwijndrecht,37,
+2026,Asielstatushouder,0654,Borsele,16,
+2026,Asielstatushouder,0664,Goes,29,
+2026,Asielstatushouder,0668,West Maas en Waal,13,
+2026,Asielstatushouder,0677,Hulst,13,
+2026,Asielstatushouder,0678,Kapelle,9,
+2026,Asielstatushouder,0687,Middelburg,31,
+2026,Asielstatushouder,0703,Reimerswaal,22,
+2026,Asielstatushouder,0715,Terneuzen,51,
+2026,Asielstatushouder,0716,Tholen,25,
+2026,Asielstatushouder,0717,Veere,13,
+2026,Asielstatushouder,0718,Vlissingen,37,
+2026,Asielstatushouder,0736,De Ronde Venen,33,
+2026,Asielstatushouder,0737,Tytsjerksteradiel,16,
+2026,Asielstatushouder,0743,Asten,13,
+2026,Asielstatushouder,0744,Baarle-Nassau,5,
+2026,Asielstatushouder,0748,Bergen op Zoom,42,
+2026,Asielstatushouder,0753,Best,23,
+2026,Asielstatushouder,0755,Boekel,16,
+2026,Asielstatushouder,0757,Boxtel,31,
+2026,Asielstatushouder,0758,Breda,172,
+2026,Asielstatushouder,0762,Deurne,22,
+2026,Asielstatushouder,0765,Pekela,13,
+2026,Asielstatushouder,0766,Dongen,18,
+2026,Asielstatushouder,0770,Eersel,9,
+2026,Asielstatushouder,0772,Eindhoven,198,
+2026,Asielstatushouder,0777,Etten-Leur,40,
+2026,Asielstatushouder,0779,Geertruidenberg,16,
+2026,Asielstatushouder,0784,Gilze en Rijen,24,
+2026,Asielstatushouder,0785,Goirle,26,
+2026,Asielstatushouder,0794,Helmond,89,
+2026,Asielstatushouder,0796,'s-Hertogenbosch,144,
+2026,Asielstatushouder,0797,Heusden,39,
+2026,Asielstatushouder,0798,Hilvarenbeek,11,
+2026,Asielstatushouder,0809,Loon op Zand,19,
+2026,Asielstatushouder,0820,"Nuenen, Gerwen en Nederwetten",9,
+2026,Asielstatushouder,0823,Oirschot,11,
+2026,Asielstatushouder,0824,Oisterwijk,27,
+2026,Asielstatushouder,0826,Oosterhout,52,
+2026,Asielstatushouder,0828,Oss,73,
+2026,Asielstatushouder,0840,Rucphen,16,
+2026,Asielstatushouder,0845,Sint-Michielsgestel,26,
+2026,Asielstatushouder,0847,Someren,12,
+2026,Asielstatushouder,0848,Son en Breugel,24,
+2026,Asielstatushouder,0851,Steenbergen,22,
+2026,Asielstatushouder,0852,Waterland,7,
+2026,Asielstatushouder,0855,Tilburg,188,
+2026,Asielstatushouder,0858,Valkenswaard,37,
+2026,Asielstatushouder,0861,Veldhoven,44,
+2026,Asielstatushouder,0865,Vught,21,
+2026,Asielstatushouder,0866,Waalre,11,
+2026,Asielstatushouder,0867,Waalwijk,59,
+2026,Asielstatushouder,0873,Woensdrecht,17,
+2026,Asielstatushouder,0879,Zundert,12,
+2026,Asielstatushouder,0880,Wormerland,19,
+2026,Asielstatushouder,0882,Landgraaf,31,
+2026,Asielstatushouder,0888,Beek,16,
+2026,Asielstatushouder,0889,Beesel,12,
+2026,Asielstatushouder,0893,Bergen (L.),12,
+2026,Asielstatushouder,0899,Brunssum,24,
+2026,Asielstatushouder,0907,Gennep,9,
+2026,Asielstatushouder,0917,Heerlen,65,
+2026,Asielstatushouder,0928,Kerkrade,31,
+2026,Asielstatushouder,0935,Maastricht,102,
+2026,Asielstatushouder,0938,Meerssen,11,
+2026,Asielstatushouder,0944,Mook en Middelaar,10,
+2026,Asielstatushouder,0946,Nederweert,7,
+2026,Asielstatushouder,0957,Roermond,38,
+2026,Asielstatushouder,0965,Simpelveld,12,
+2026,Asielstatushouder,0971,Stein,26,
+2026,Asielstatushouder,0981,Vaals,9,
+2026,Asielstatushouder,0983,Venlo,57,
+2026,Asielstatushouder,0984,Venray,23,
+2026,Asielstatushouder,0986,Voerendaal,17,
+2026,Asielstatushouder,0988,Weert,38,
+2026,Asielstatushouder,0994,Valkenburg aan de Geul,9,
+2026,Asielstatushouder,0995,Lelystad,76,
+2026,Asielstatushouder,1507,Horst aan de Maas,22,
+2026,Asielstatushouder,1509,Oude IJsselstreek,32,
+2026,Asielstatushouder,1525,Teylingen,20,
+2026,Asielstatushouder,1581,Utrechtse Heuvelrug,35,
+2026,Asielstatushouder,1586,Oost Gelre,30,
+2026,Asielstatushouder,1598,Koggenland,24,
+2026,Asielstatushouder,1621,Lansingerland,51,
+2026,Asielstatushouder,1640,Leudal,23,
+2026,Asielstatushouder,1641,Maasgouw,17,
+2026,Asielstatushouder,1652,Gemert-Bakel,23,
+2026,Asielstatushouder,1655,Halderberge,28,
+2026,Asielstatushouder,1658,Heeze-Leende,14,
+2026,Asielstatushouder,1659,Laarbeek,19,
+2026,Asielstatushouder,1667,Reusel-De Mierden,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,1669,Roerdalen,17,
+2026,Asielstatushouder,1674,Roosendaal,69,
+2026,Asielstatushouder,1676,Schouwen-Duiveland,37,
+2026,Asielstatushouder,1680,Aa en Hunze,12,
+2026,Asielstatushouder,1681,Borger-Odoorn,22,
+2026,Asielstatushouder,1690,De Wolden,20,
+2026,Asielstatushouder,1695,Noord-Beveland,,"1-4 (privacy, DUO -1)"
+2026,Asielstatushouder,1696,Wijdemeren,23,
+2026,Asielstatushouder,1699,Noordenveld,26,
+2026,Asielstatushouder,1700,Twenterand,30,
+2026,Asielstatushouder,1701,Westerveld,17,
+2026,Asielstatushouder,1705,Lingewaard,38,
+2026,Asielstatushouder,1706,Cranendonck,14,
+2026,Asielstatushouder,1708,Steenwijkerland,29,
+2026,Asielstatushouder,1709,Moerdijk,31,
+2026,Asielstatushouder,1711,Echt-Susteren,29,
+2026,Asielstatushouder,1714,Sluis,11,
+2026,Asielstatushouder,1719,Drimmelen,23,
+2026,Asielstatushouder,1721,Bernheze,17,
+2026,Asielstatushouder,1723,Alphen-Chaam,5,
+2026,Asielstatushouder,1724,Bergeijk,18,
+2026,Asielstatushouder,1728,Bladel,21,
+2026,Asielstatushouder,1729,Gulpen-Wittem,19,
+2026,Asielstatushouder,1730,Tynaarlo,19,
+2026,Asielstatushouder,1731,Midden-Drenthe,29,
+2026,Asielstatushouder,1734,Overbetuwe,35,
+2026,Asielstatushouder,1735,Hof van Twente,19,
+2026,Asielstatushouder,1740,Neder-Betuwe,16,
+2026,Asielstatushouder,1742,Rijssen-Holten,30,
+2026,Asielstatushouder,1771,Geldrop-Mierlo,39,
+2026,Asielstatushouder,1773,Olst-Wijhe,13,
+2026,Asielstatushouder,1774,Dinkelland,18,
+2026,Asielstatushouder,1783,Westland,62,
+2026,Asielstatushouder,1842,Midden-Delfland,6,
+2026,Asielstatushouder,1859,Berkelland,35,
+2026,Asielstatushouder,1876,Bronckhorst,19,
+2026,Asielstatushouder,1883,Sittard-Geleen,89,
+2026,Asielstatushouder,1884,Kaag en Braassem,21,
+2026,Asielstatushouder,1891,Dantumadiel,18,
+2026,Asielstatushouder,1892,Zuidplas,28,
+2026,Asielstatushouder,1894,Peel en Maas,23,
+2026,Asielstatushouder,1895,Oldambt,14,
+2026,Asielstatushouder,1896,Zwartewaterland,21,
+2026,Asielstatushouder,1900,Súdwest-Fryslân,65,
+2026,Asielstatushouder,1901,Bodegraven-Reeuwijk,24,
+2026,Asielstatushouder,1903,Eijsden-Margraten,17,
+2026,Asielstatushouder,1904,Stichtse Vecht,48,
+2026,Asielstatushouder,1911,Hollands Kroon,39,
+2026,Asielstatushouder,1916,Leidschendam-Voorburg,122,
+2026,Asielstatushouder,1924,Goeree-Overflakkee,52,
+2026,Asielstatushouder,1926,Pijnacker-Nootdorp,48,
+2026,Asielstatushouder,1930,Nissewaard,44,
+2026,Asielstatushouder,1931,Krimpenerwaard,45,
+2026,Asielstatushouder,1940,De Fryske Marren,20,
+2026,Asielstatushouder,1942,Gooise Meren,49,
+2026,Asielstatushouder,1945,Berg en Dal,15,
+2026,Asielstatushouder,1948,Meierijstad,82,
+2026,Asielstatushouder,1949,Waadhoeke,29,
+2026,Asielstatushouder,1950,Westerwolde,14,
+2026,Asielstatushouder,1952,Midden-Groningen,44,
+2026,Asielstatushouder,1954,Beekdaelen,27,
+2026,Asielstatushouder,1955,Montferland,24,
+2026,Asielstatushouder,1959,Altena,41,
+2026,Asielstatushouder,1960,West Betuwe,34,
+2026,Asielstatushouder,1961,Vijfheerenlanden,48,
+2026,Asielstatushouder,1963,Hoeksche Waard,73,
+2026,Asielstatushouder,1966,Het Hogeland,45,
+2026,Asielstatushouder,1969,Westerkwartier,35,
+2026,Asielstatushouder,1970,Noardeast-Fryslan,23,
+2026,Asielstatushouder,1978,Molenlanden,36,
+2026,Asielstatushouder,1980,Dijk en Waard,54,
+2026,Asielstatushouder,1982,Land van Cuijk,72,
+2026,Asielstatushouder,1991,Maashorst,55,
+2026,Asielstatushouder,1992,Voorne aan Zee,44,
+2026,Asielstatushouder,1999,Register Niet Ingezetenen (RNI),44,
+2026,Gezinsmigrant,-1,Onbekend,139,
+2026,Gezinsmigrant,0014,Groningen,151,
+2026,Gezinsmigrant,0034,Almere,315,
+2026,Gezinsmigrant,0037,Stadskanaal,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0047,Veendam,10,
+2026,Gezinsmigrant,0050,Zeewolde,9,
+2026,Gezinsmigrant,0059,Achtkarspelen,5,
+2026,Gezinsmigrant,0060,Ameland,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0072,Harlingen,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0074,Heerenveen,29,
+2026,Gezinsmigrant,0080,Leeuwarden,71,
+2026,Gezinsmigrant,0085,Ooststellingwerf,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0086,Opsterland,6,
+2026,Gezinsmigrant,0090,Smallingerland,23,
+2026,Gezinsmigrant,0093,Terschelling,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0098,Weststellingwerf,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0106,Assen,29,
+2026,Gezinsmigrant,0109,Coevorden,7,
+2026,Gezinsmigrant,0114,Emmen,31,
+2026,Gezinsmigrant,0118,Hoogeveen,20,
+2026,Gezinsmigrant,0119,Meppel,19,
+2026,Gezinsmigrant,0141,Almelo,41,
+2026,Gezinsmigrant,0147,Borne,5,
+2026,Gezinsmigrant,0148,Dalfsen,6,
+2026,Gezinsmigrant,0150,Deventer,43,
+2026,Gezinsmigrant,0153,Enschede,93,
+2026,Gezinsmigrant,0158,Haaksbergen,7,
+2026,Gezinsmigrant,0160,Hardenberg,16,
+2026,Gezinsmigrant,0163,Hellendoorn,10,
+2026,Gezinsmigrant,0164,Hengelo,36,
+2026,Gezinsmigrant,0166,Kampen,17,
+2026,Gezinsmigrant,0168,Losser,5,
+2026,Gezinsmigrant,0171,Noordoostpolder,19,
+2026,Gezinsmigrant,0173,Oldenzaal,13,
+2026,Gezinsmigrant,0175,Ommen,5,
+2026,Gezinsmigrant,0177,Raalte,10,
+2026,Gezinsmigrant,0180,Staphorst,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0183,Tubbergen,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0184,Urk,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0189,Wierden,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0193,Zwolle,70,
+2026,Gezinsmigrant,0197,Aalten,10,
+2026,Gezinsmigrant,0200,Apeldoorn,72,
+2026,Gezinsmigrant,0202,Arnhem,127,
+2026,Gezinsmigrant,0203,Barneveld,14,
+2026,Gezinsmigrant,0209,Beuningen,8,
+2026,Gezinsmigrant,0213,Brummen,6,
+2026,Gezinsmigrant,0214,Buren,6,
+2026,Gezinsmigrant,0216,Culemborg,10,
+2026,Gezinsmigrant,0221,Doesburg,7,
+2026,Gezinsmigrant,0222,Doetinchem,19,
+2026,Gezinsmigrant,0225,Druten,6,
+2026,Gezinsmigrant,0226,Duiven,8,
+2026,Gezinsmigrant,0228,Ede,72,
+2026,Gezinsmigrant,0230,Elburg,6,
+2026,Gezinsmigrant,0232,Epe,9,
+2026,Gezinsmigrant,0233,Ermelo,11,
+2026,Gezinsmigrant,0243,Harderwijk,21,
+2026,Gezinsmigrant,0244,Hattem,6,
+2026,Gezinsmigrant,0246,Heerde,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0252,Heumen,7,
+2026,Gezinsmigrant,0262,Lochem,5,
+2026,Gezinsmigrant,0263,Maasdriel,6,
+2026,Gezinsmigrant,0267,Nijkerk,10,
+2026,Gezinsmigrant,0268,Nijmegen,99,
+2026,Gezinsmigrant,0269,Oldebroek,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0273,Putten,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0274,Renkum,13,
+2026,Gezinsmigrant,0275,Rheden,14,
+2026,Gezinsmigrant,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0281,Tiel,19,
+2026,Gezinsmigrant,0285,Voorst,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0289,Wageningen,30,
+2026,Gezinsmigrant,0293,Westervoort,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0294,Winterswijk,8,
+2026,Gezinsmigrant,0296,Wijchen,8,
+2026,Gezinsmigrant,0297,Zaltbommel,5,
+2026,Gezinsmigrant,0299,Zevenaar,9,
+2026,Gezinsmigrant,0301,Zutphen,16,
+2026,Gezinsmigrant,0302,Nunspeet,8,
+2026,Gezinsmigrant,0303,Dronten,11,
+2026,Gezinsmigrant,0307,Amersfoort,106,
+2026,Gezinsmigrant,0308,Baarn,10,
+2026,Gezinsmigrant,0310,De Bilt,16,
+2026,Gezinsmigrant,0313,Bunschoten,11,
+2026,Gezinsmigrant,0317,Eemnes,8,
+2026,Gezinsmigrant,0321,Houten,19,
+2026,Gezinsmigrant,0327,Leusden,9,
+2026,Gezinsmigrant,0331,Lopik,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0335,Montfoort,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0339,Renswoude,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0340,Rhenen,5,
+2026,Gezinsmigrant,0342,Soest,10,
+2026,Gezinsmigrant,0344,Utrecht,366,
+2026,Gezinsmigrant,0345,Veenendaal,43,
+2026,Gezinsmigrant,0351,Woudenberg,7,
+2026,Gezinsmigrant,0352,Wijk bij Duurstede,5,
+2026,Gezinsmigrant,0353,IJsselstein,12,
+2026,Gezinsmigrant,0355,Zeist,34,
+2026,Gezinsmigrant,0356,Nieuwegein,72,
+2026,Gezinsmigrant,0358,Aalsmeer,11,
+2026,Gezinsmigrant,0361,Alkmaar,61,
+2026,Gezinsmigrant,0362,Amstelveen,119,
+2026,Gezinsmigrant,0363,Amsterdam,1382,
+2026,Gezinsmigrant,0373,Bergen (NH.),7,
+2026,Gezinsmigrant,0375,Beverwijk,33,
+2026,Gezinsmigrant,0376,Blaricum,5,
+2026,Gezinsmigrant,0377,Bloemendaal,8,
+2026,Gezinsmigrant,0383,Castricum,6,
+2026,Gezinsmigrant,0384,Diemen,44,
+2026,Gezinsmigrant,0385,Edam-Volendam,14,
+2026,Gezinsmigrant,0388,Enkhuizen,9,
+2026,Gezinsmigrant,0392,Haarlem,141,
+2026,Gezinsmigrant,0394,Haarlemmermeer,101,
+2026,Gezinsmigrant,0396,Heemskerk,13,
+2026,Gezinsmigrant,0397,Heemstede,9,
+2026,Gezinsmigrant,0399,Heiloo,5,
+2026,Gezinsmigrant,0400,Den Helder,35,
+2026,Gezinsmigrant,0402,Hilversum,83,
+2026,Gezinsmigrant,0405,Hoorn,49,
+2026,Gezinsmigrant,0406,Huizen,17,
+2026,Gezinsmigrant,0415,Landsmeer,7,
+2026,Gezinsmigrant,0417,Laren,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0420,Medemblik,12,
+2026,Gezinsmigrant,0431,Oostzaan,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0432,Opmeer,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0437,Ouder-Amstel,10,
+2026,Gezinsmigrant,0439,Purmerend,82,
+2026,Gezinsmigrant,0441,Schagen,13,
+2026,Gezinsmigrant,0448,Texel,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0450,Uitgeest,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0451,Uithoorn,21,
+2026,Gezinsmigrant,0453,Velsen,40,
+2026,Gezinsmigrant,0473,Zandvoort,10,
+2026,Gezinsmigrant,0479,Zaanstad,145,
+2026,Gezinsmigrant,0482,Alblasserdam,6,
+2026,Gezinsmigrant,0484,Alphen aan den Rijn,57,
+2026,Gezinsmigrant,0489,Barendrecht,20,
+2026,Gezinsmigrant,0498,Drechterland,6,
+2026,Gezinsmigrant,0502,Capelle aan den IJssel,46,
+2026,Gezinsmigrant,0503,Delft,112,
+2026,Gezinsmigrant,0505,Dordrecht,84,
+2026,Gezinsmigrant,0512,Gorinchem,22,
+2026,Gezinsmigrant,0513,Gouda,47,
+2026,Gezinsmigrant,0518,'s-Gravenhage,672,
+2026,Gezinsmigrant,0523,Hardinxveld-Giessendam,7,
+2026,Gezinsmigrant,0531,Hendrik-Ido-Ambacht,9,
+2026,Gezinsmigrant,0532,Stede Broec,5,
+2026,Gezinsmigrant,0534,Hillegom,9,
+2026,Gezinsmigrant,0537,Katwijk,28,
+2026,Gezinsmigrant,0542,Krimpen aan den IJssel,8,
+2026,Gezinsmigrant,0546,Leiden,121,
+2026,Gezinsmigrant,0547,Leiderdorp,14,
+2026,Gezinsmigrant,0553,Lisse,6,
+2026,Gezinsmigrant,0556,Maassluis,19,
+2026,Gezinsmigrant,0569,Nieuwkoop,6,
+2026,Gezinsmigrant,0575,Noordwijk,14,
+2026,Gezinsmigrant,0579,Oegstgeest,11,
+2026,Gezinsmigrant,0589,Oudewater,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0590,Papendrecht,13,
+2026,Gezinsmigrant,0597,Ridderkerk,19,
+2026,Gezinsmigrant,0599,Rotterdam,719,
+2026,Gezinsmigrant,0603,Rijswijk,74,
+2026,Gezinsmigrant,0606,Schiedam,77,
+2026,Gezinsmigrant,0610,Sliedrecht,10,
+2026,Gezinsmigrant,0613,Albrandswaard,8,
+2026,Gezinsmigrant,0622,Vlaardingen,49,
+2026,Gezinsmigrant,0626,Voorschoten,7,
+2026,Gezinsmigrant,0627,Waddinxveen,20,
+2026,Gezinsmigrant,0629,Wassenaar,14,
+2026,Gezinsmigrant,0632,Woerden,25,
+2026,Gezinsmigrant,0637,Zoetermeer,99,
+2026,Gezinsmigrant,0638,Zoeterwoude,5,
+2026,Gezinsmigrant,0642,Zwijndrecht,19,
+2026,Gezinsmigrant,0654,Borsele,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0664,Goes,17,
+2026,Gezinsmigrant,0668,West Maas en Waal,5,
+2026,Gezinsmigrant,0677,Hulst,7,
+2026,Gezinsmigrant,0678,Kapelle,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0687,Middelburg,15,
+2026,Gezinsmigrant,0703,Reimerswaal,5,
+2026,Gezinsmigrant,0715,Terneuzen,25,
+2026,Gezinsmigrant,0716,Tholen,6,
+2026,Gezinsmigrant,0717,Veere,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0718,Vlissingen,30,
+2026,Gezinsmigrant,0736,De Ronde Venen,14,
+2026,Gezinsmigrant,0737,Tytsjerksteradiel,6,
+2026,Gezinsmigrant,0743,Asten,5,
+2026,Gezinsmigrant,0744,Baarle-Nassau,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0748,Bergen op Zoom,29,
+2026,Gezinsmigrant,0753,Best,11,
+2026,Gezinsmigrant,0755,Boekel,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0757,Boxtel,14,
+2026,Gezinsmigrant,0758,Breda,96,
+2026,Gezinsmigrant,0762,Deurne,5,
+2026,Gezinsmigrant,0765,Pekela,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0766,Dongen,11,
+2026,Gezinsmigrant,0770,Eersel,6,
+2026,Gezinsmigrant,0772,Eindhoven,276,
+2026,Gezinsmigrant,0777,Etten-Leur,16,
+2026,Gezinsmigrant,0779,Geertruidenberg,8,
+2026,Gezinsmigrant,0784,Gilze en Rijen,9,
+2026,Gezinsmigrant,0785,Goirle,5,
+2026,Gezinsmigrant,0794,Helmond,76,
+2026,Gezinsmigrant,0796,'s-Hertogenbosch,99,
+2026,Gezinsmigrant,0797,Heusden,15,
+2026,Gezinsmigrant,0798,Hilvarenbeek,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0809,Loon op Zand,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0820,"Nuenen, Gerwen en Nederwetten",,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0823,Oirschot,6,
+2026,Gezinsmigrant,0824,Oisterwijk,5,
+2026,Gezinsmigrant,0826,Oosterhout,28,
+2026,Gezinsmigrant,0828,Oss,45,
+2026,Gezinsmigrant,0840,Rucphen,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0845,Sint-Michielsgestel,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0847,Someren,9,
+2026,Gezinsmigrant,0848,Son en Breugel,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0851,Steenbergen,13,
+2026,Gezinsmigrant,0852,Waterland,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0855,Tilburg,125,
+2026,Gezinsmigrant,0858,Valkenswaard,19,
+2026,Gezinsmigrant,0861,Veldhoven,31,
+2026,Gezinsmigrant,0865,Vught,14,
+2026,Gezinsmigrant,0866,Waalre,8,
+2026,Gezinsmigrant,0867,Waalwijk,12,
+2026,Gezinsmigrant,0873,Woensdrecht,5,
+2026,Gezinsmigrant,0879,Zundert,8,
+2026,Gezinsmigrant,0880,Wormerland,9,
+2026,Gezinsmigrant,0882,Landgraaf,10,
+2026,Gezinsmigrant,0888,Beek,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0889,Beesel,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0893,Bergen (L.),,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0899,Brunssum,9,
+2026,Gezinsmigrant,0907,Gennep,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0917,Heerlen,53,
+2026,Gezinsmigrant,0928,Kerkrade,14,
+2026,Gezinsmigrant,0935,Maastricht,73,
+2026,Gezinsmigrant,0938,Meerssen,6,
+2026,Gezinsmigrant,0944,Mook en Middelaar,6,
+2026,Gezinsmigrant,0946,Nederweert,5,
+2026,Gezinsmigrant,0957,Roermond,34,
+2026,Gezinsmigrant,0965,Simpelveld,5,
+2026,Gezinsmigrant,0971,Stein,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0981,Vaals,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0983,Venlo,56,
+2026,Gezinsmigrant,0984,Venray,13,
+2026,Gezinsmigrant,0986,Voerendaal,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0988,Weert,36,
+2026,Gezinsmigrant,0994,Valkenburg aan de Geul,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,0995,Lelystad,97,
+2026,Gezinsmigrant,1507,Horst aan de Maas,9,
+2026,Gezinsmigrant,1509,Oude IJsselstreek,6,
+2026,Gezinsmigrant,1525,Teylingen,13,
+2026,Gezinsmigrant,1581,Utrechtse Heuvelrug,14,
+2026,Gezinsmigrant,1586,Oost Gelre,6,
+2026,Gezinsmigrant,1598,Koggenland,7,
+2026,Gezinsmigrant,1621,Lansingerland,19,
+2026,Gezinsmigrant,1640,Leudal,10,
+2026,Gezinsmigrant,1641,Maasgouw,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1652,Gemert-Bakel,5,
+2026,Gezinsmigrant,1655,Halderberge,5,
+2026,Gezinsmigrant,1658,Heeze-Leende,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1659,Laarbeek,5,
+2026,Gezinsmigrant,1667,Reusel-De Mierden,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1669,Roerdalen,10,
+2026,Gezinsmigrant,1674,Roosendaal,31,
+2026,Gezinsmigrant,1676,Schouwen-Duiveland,17,
+2026,Gezinsmigrant,1680,Aa en Hunze,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1681,Borger-Odoorn,6,
+2026,Gezinsmigrant,1690,De Wolden,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1695,Noord-Beveland,5,
+2026,Gezinsmigrant,1696,Wijdemeren,9,
+2026,Gezinsmigrant,1699,Noordenveld,7,
+2026,Gezinsmigrant,1700,Twenterand,5,
+2026,Gezinsmigrant,1701,Westerveld,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1705,Lingewaard,6,
+2026,Gezinsmigrant,1706,Cranendonck,10,
+2026,Gezinsmigrant,1708,Steenwijkerland,13,
+2026,Gezinsmigrant,1709,Moerdijk,16,
+2026,Gezinsmigrant,1711,Echt-Susteren,9,
+2026,Gezinsmigrant,1714,Sluis,10,
+2026,Gezinsmigrant,1719,Drimmelen,7,
+2026,Gezinsmigrant,1721,Bernheze,8,
+2026,Gezinsmigrant,1723,Alphen-Chaam,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1724,Bergeijk,6,
+2026,Gezinsmigrant,1728,Bladel,6,
+2026,Gezinsmigrant,1729,Gulpen-Wittem,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1730,Tynaarlo,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1731,Midden-Drenthe,8,
+2026,Gezinsmigrant,1734,Overbetuwe,14,
+2026,Gezinsmigrant,1735,Hof van Twente,7,
+2026,Gezinsmigrant,1740,Neder-Betuwe,6,
+2026,Gezinsmigrant,1742,Rijssen-Holten,8,
+2026,Gezinsmigrant,1771,Geldrop-Mierlo,16,
+2026,Gezinsmigrant,1773,Olst-Wijhe,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1774,Dinkelland,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1783,Westland,27,
+2026,Gezinsmigrant,1842,Midden-Delfland,5,
+2026,Gezinsmigrant,1859,Berkelland,11,
+2026,Gezinsmigrant,1876,Bronckhorst,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1883,Sittard-Geleen,44,
+2026,Gezinsmigrant,1884,Kaag en Braassem,15,
+2026,Gezinsmigrant,1891,Dantumadiel,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1892,Zuidplas,11,
+2026,Gezinsmigrant,1894,Peel en Maas,6,
+2026,Gezinsmigrant,1895,Oldambt,14,
+2026,Gezinsmigrant,1896,Zwartewaterland,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1900,Súdwest-Fryslân,27,
+2026,Gezinsmigrant,1901,Bodegraven-Reeuwijk,13,
+2026,Gezinsmigrant,1903,Eijsden-Margraten,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1904,Stichtse Vecht,32,
+2026,Gezinsmigrant,1911,Hollands Kroon,14,
+2026,Gezinsmigrant,1916,Leidschendam-Voorburg,78,
+2026,Gezinsmigrant,1924,Goeree-Overflakkee,12,
+2026,Gezinsmigrant,1926,Pijnacker-Nootdorp,21,
+2026,Gezinsmigrant,1930,Nissewaard,45,
+2026,Gezinsmigrant,1931,Krimpenerwaard,13,
+2026,Gezinsmigrant,1940,De Fryske Marren,7,
+2026,Gezinsmigrant,1942,Gooise Meren,27,
+2026,Gezinsmigrant,1945,Berg en Dal,5,
+2026,Gezinsmigrant,1948,Meierijstad,35,
+2026,Gezinsmigrant,1949,Waadhoeke,6,
+2026,Gezinsmigrant,1950,Westerwolde,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1952,Midden-Groningen,27,
+2026,Gezinsmigrant,1954,Beekdaelen,,"1-4 (privacy, DUO -1)"
+2026,Gezinsmigrant,1955,Montferland,9,
+2026,Gezinsmigrant,1959,Altena,10,
+2026,Gezinsmigrant,1960,West Betuwe,6,
+2026,Gezinsmigrant,1961,Vijfheerenlanden,27,
+2026,Gezinsmigrant,1963,Hoeksche Waard,29,
+2026,Gezinsmigrant,1966,Het Hogeland,12,
+2026,Gezinsmigrant,1969,Westerkwartier,10,
+2026,Gezinsmigrant,1970,Noardeast-Fryslan,13,
+2026,Gezinsmigrant,1978,Molenlanden,12,
+2026,Gezinsmigrant,1979,Eemsdelta,13,
+2026,Gezinsmigrant,1980,Dijk en Waard,39,
+2026,Gezinsmigrant,1982,Land van Cuijk,32,
+2026,Gezinsmigrant,1991,Maashorst,21,
+2026,Gezinsmigrant,1992,Voorne aan Zee,22,
+2026,Gezinsmigrant,1999,Register Niet Ingezetenen (RNI),96,
+2026,Overig,-1,Onbekend,7,
+2026,Overig,0014,Groningen,9,
+2026,Overig,0034,Almere,23,
+2026,Overig,0074,Heerenveen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0080,Leeuwarden,7,
+2026,Overig,0090,Smallingerland,,"1-4 (privacy, DUO -1)"
+2026,Overig,0114,Emmen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0118,Hoogeveen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0141,Almelo,,"1-4 (privacy, DUO -1)"
+2026,Overig,0148,Dalfsen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0150,Deventer,,"1-4 (privacy, DUO -1)"
+2026,Overig,0153,Enschede,,"1-4 (privacy, DUO -1)"
+2026,Overig,0164,Hengelo,5,
+2026,Overig,0166,Kampen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0168,Losser,,"1-4 (privacy, DUO -1)"
+2026,Overig,0180,Staphorst,,"1-4 (privacy, DUO -1)"
+2026,Overig,0193,Zwolle,6,
+2026,Overig,0197,Aalten,,"1-4 (privacy, DUO -1)"
+2026,Overig,0200,Apeldoorn,8,
+2026,Overig,0202,Arnhem,9,
+2026,Overig,0216,Culemborg,,"1-4 (privacy, DUO -1)"
+2026,Overig,0228,Ede,,"1-4 (privacy, DUO -1)"
+2026,Overig,0232,Epe,,"1-4 (privacy, DUO -1)"
+2026,Overig,0233,Ermelo,,"1-4 (privacy, DUO -1)"
+2026,Overig,0243,Harderwijk,,"1-4 (privacy, DUO -1)"
+2026,Overig,0246,Heerde,,"1-4 (privacy, DUO -1)"
+2026,Overig,0267,Nijkerk,,"1-4 (privacy, DUO -1)"
+2026,Overig,0268,Nijmegen,5,
+2026,Overig,0279,Scherpenzeel,,"1-4 (privacy, DUO -1)"
+2026,Overig,0281,Tiel,,"1-4 (privacy, DUO -1)"
+2026,Overig,0289,Wageningen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0293,Westervoort,,"1-4 (privacy, DUO -1)"
+2026,Overig,0297,Zaltbommel,,"1-4 (privacy, DUO -1)"
+2026,Overig,0299,Zevenaar,,"1-4 (privacy, DUO -1)"
+2026,Overig,0301,Zutphen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0303,Dronten,,"1-4 (privacy, DUO -1)"
+2026,Overig,0307,Amersfoort,6,
+2026,Overig,0310,De Bilt,,"1-4 (privacy, DUO -1)"
+2026,Overig,0313,Bunschoten,,"1-4 (privacy, DUO -1)"
+2026,Overig,0327,Leusden,,"1-4 (privacy, DUO -1)"
+2026,Overig,0344,Utrecht,26,
+2026,Overig,0355,Zeist,,"1-4 (privacy, DUO -1)"
+2026,Overig,0356,Nieuwegein,,"1-4 (privacy, DUO -1)"
+2026,Overig,0361,Alkmaar,,"1-4 (privacy, DUO -1)"
+2026,Overig,0362,Amstelveen,10,
+2026,Overig,0363,Amsterdam,132,
+2026,Overig,0375,Beverwijk,,"1-4 (privacy, DUO -1)"
+2026,Overig,0377,Bloemendaal,,"1-4 (privacy, DUO -1)"
+2026,Overig,0384,Diemen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0388,Enkhuizen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0392,Haarlem,7,
+2026,Overig,0394,Haarlemmermeer,10,
+2026,Overig,0396,Heemskerk,,"1-4 (privacy, DUO -1)"
+2026,Overig,0402,Hilversum,8,
+2026,Overig,0405,Hoorn,,"1-4 (privacy, DUO -1)"
+2026,Overig,0406,Huizen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0439,Purmerend,5,
+2026,Overig,0451,Uithoorn,,"1-4 (privacy, DUO -1)"
+2026,Overig,0453,Velsen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0473,Zandvoort,,"1-4 (privacy, DUO -1)"
+2026,Overig,0479,Zaanstad,6,
+2026,Overig,0484,Alphen aan den Rijn,,"1-4 (privacy, DUO -1)"
+2026,Overig,0502,Capelle aan den IJssel,,"1-4 (privacy, DUO -1)"
+2026,Overig,0503,Delft,,"1-4 (privacy, DUO -1)"
+2026,Overig,0505,Dordrecht,,"1-4 (privacy, DUO -1)"
+2026,Overig,0512,Gorinchem,,"1-4 (privacy, DUO -1)"
+2026,Overig,0513,Gouda,,"1-4 (privacy, DUO -1)"
+2026,Overig,0518,'s-Gravenhage,52,
+2026,Overig,0532,Stede Broec,,"1-4 (privacy, DUO -1)"
+2026,Overig,0534,Hillegom,,"1-4 (privacy, DUO -1)"
+2026,Overig,0537,Katwijk,,"1-4 (privacy, DUO -1)"
+2026,Overig,0546,Leiden,15,
+2026,Overig,0547,Leiderdorp,,"1-4 (privacy, DUO -1)"
+2026,Overig,0553,Lisse,,"1-4 (privacy, DUO -1)"
+2026,Overig,0590,Papendrecht,,"1-4 (privacy, DUO -1)"
+2026,Overig,0599,Rotterdam,70,
+2026,Overig,0603,Rijswijk,,"1-4 (privacy, DUO -1)"
+2026,Overig,0606,Schiedam,5,
+2026,Overig,0622,Vlaardingen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0629,Wassenaar,6,
+2026,Overig,0632,Woerden,,"1-4 (privacy, DUO -1)"
+2026,Overig,0637,Zoetermeer,6,
+2026,Overig,0664,Goes,,"1-4 (privacy, DUO -1)"
+2026,Overig,0677,Hulst,,"1-4 (privacy, DUO -1)"
+2026,Overig,0687,Middelburg,,"1-4 (privacy, DUO -1)"
+2026,Overig,0715,Terneuzen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0718,Vlissingen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0736,De Ronde Venen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0737,Tytsjerksteradiel,,"1-4 (privacy, DUO -1)"
+2026,Overig,0753,Best,,"1-4 (privacy, DUO -1)"
+2026,Overig,0758,Breda,7,
+2026,Overig,0762,Deurne,,"1-4 (privacy, DUO -1)"
+2026,Overig,0766,Dongen,,"1-4 (privacy, DUO -1)"
+2026,Overig,0772,Eindhoven,28,
+2026,Overig,0779,Geertruidenberg,,"1-4 (privacy, DUO -1)"
+2026,Overig,0794,Helmond,,"1-4 (privacy, DUO -1)"
+2026,Overig,0796,'s-Hertogenbosch,5,
+2026,Overig,0820,"Nuenen, Gerwen en Nederwetten",,"1-4 (privacy, DUO -1)"
+2026,Overig,0826,Oosterhout,,"1-4 (privacy, DUO -1)"
+2026,Overig,0828,Oss,,"1-4 (privacy, DUO -1)"
+2026,Overig,0847,Someren,,"1-4 (privacy, DUO -1)"
+2026,Overig,0855,Tilburg,9,
+2026,Overig,0861,Veldhoven,,"1-4 (privacy, DUO -1)"
+2026,Overig,0867,Waalwijk,,"1-4 (privacy, DUO -1)"
+2026,Overig,0882,Landgraaf,,"1-4 (privacy, DUO -1)"
+2026,Overig,0889,Beesel,,"1-4 (privacy, DUO -1)"
+2026,Overig,0899,Brunssum,,"1-4 (privacy, DUO -1)"
+2026,Overig,0917,Heerlen,5,
+2026,Overig,0928,Kerkrade,,"1-4 (privacy, DUO -1)"
+2026,Overig,0935,Maastricht,11,
+2026,Overig,0957,Roermond,6,
+2026,Overig,0983,Venlo,,"1-4 (privacy, DUO -1)"
+2026,Overig,0995,Lelystad,7,
+2026,Overig,1509,Oude IJsselstreek,,"1-4 (privacy, DUO -1)"
+2026,Overig,1581,Utrechtse Heuvelrug,,"1-4 (privacy, DUO -1)"
+2026,Overig,1652,Gemert-Bakel,,"1-4 (privacy, DUO -1)"
+2026,Overig,1674,Roosendaal,,"1-4 (privacy, DUO -1)"
+2026,Overig,1708,Steenwijkerland,,"1-4 (privacy, DUO -1)"
+2026,Overig,1742,Rijssen-Holten,,"1-4 (privacy, DUO -1)"
+2026,Overig,1771,Geldrop-Mierlo,5,
+2026,Overig,1783,Westland,,"1-4 (privacy, DUO -1)"
+2026,Overig,1883,Sittard-Geleen,,"1-4 (privacy, DUO -1)"
+2026,Overig,1884,Kaag en Braassem,,"1-4 (privacy, DUO -1)"
+2026,Overig,1894,Peel en Maas,,"1-4 (privacy, DUO -1)"
+2026,Overig,1895,Oldambt,,"1-4 (privacy, DUO -1)"
+2026,Overig,1896,Zwartewaterland,,"1-4 (privacy, DUO -1)"
+2026,Overig,1900,Súdwest-Fryslân,,"1-4 (privacy, DUO -1)"
+2026,Overig,1901,Bodegraven-Reeuwijk,,"1-4 (privacy, DUO -1)"
+2026,Overig,1916,Leidschendam-Voorburg,6,
+2026,Overig,1930,Nissewaard,,"1-4 (privacy, DUO -1)"
+2026,Overig,1945,Berg en Dal,,"1-4 (privacy, DUO -1)"
+2026,Overig,1952,Midden-Groningen,,"1-4 (privacy, DUO -1)"
+2026,Overig,1954,Beekdaelen,,"1-4 (privacy, DUO -1)"
+2026,Overig,1959,Altena,,"1-4 (privacy, DUO -1)"
+2026,Overig,1961,Vijfheerenlanden,,"1-4 (privacy, DUO -1)"
+2026,Overig,1979,Eemsdelta,,"1-4 (privacy, DUO -1)"
+2026,Overig,1980,Dijk en Waard,,"1-4 (privacy, DUO -1)"
+2026,Overig,1982,Land van Cuijk,,"1-4 (privacy, DUO -1)"
+2026,Overig,1991,Maashorst,,"1-4 (privacy, DUO -1)"
+2026,Overig,1992,Voorne aan Zee,,"1-4 (privacy, DUO -1)"
+2026,Overig,1999,Register Niet Ingezetenen (RNI),13,

@@ -1,0 +1,39 @@
+{
+    "name": "nesravomigarbi/inburgering-examen-nederland",
+    "description": "Dutch naturalisation statistics (CBS 1985-2025, IND 2021-2026), inburgeringsexamen and Staatsexamen NT2 pass rates, DUO Wi2013/Wi2021 progress data and naturalisation rules as CSV.",
+    "type": "library",
+    "keywords": [
+        "inburgeringsexamen",
+        "inburgering",
+        "naturalisatie",
+        "netherlands",
+        "naturalisation",
+        "citizenship",
+        "open-data",
+        "dataset"
+    ],
+    "homepage": "https://inburgering-examen.nl/",
+    "license": "CC-BY-4.0",
+    "authors": [
+        {
+            "name": "Nesra Vomigarbi",
+            "homepage": "https://inburgering-examen.nl/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nesravomigarbi/inburgering-examen-nederland-php/issues",
+        "source": "https://github.com/nesravomigarbi/inburgering-examen-nederland-php",
+        "docs": "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026#readme"
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "NesraVomigarbi\\InburgeringExamenNederland\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/smoke.php"
+    }
+}

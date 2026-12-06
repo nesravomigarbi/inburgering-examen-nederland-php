@@ -1,0 +1,21 @@
+fact_id,onderwerp,beschrijving,waarde,eenheid,rechtsgrond_of_instantie,bron_url,opmerking
+N01,Naturalisatie,Minimale termijn toelating en hoofdverblijf direct voor het verzoek,5,jaar,"Rijkswet op het Nederlanderschap, art. 8 lid 1 onder c",https://wetten.overheid.nl/BWBR0003738/,in het Europese deel van Nederland of de Caribische delen van het Koninkrijk; uitzonderingen in art. 8 lid 2-4
+N02,Naturalisatie,Minimumleeftijd verzoeker,18,jaar (meerderjarig),"Rijkswet op het Nederlanderschap, art. 8 lid 1 onder a",https://wetten.overheid.nl/BWBR0003738/,
+N03,Naturalisatie,"Inburgeringseis: kennis van taal, staatsinrichting en maatschappij, bij AMvB te bepalen",ja,,"Rijkswet op het Nederlanderschap, art. 8 lid 1 onder d",https://wetten.overheid.nl/BWBR0003738/,uitgewerkt in het Besluit naturalisatietoets
+N04,Naturalisatie,Taalniveau van het inburgeringsexamen voor naturalisatie (naturalisatietoets),A2,ERK-niveau,"IND, Inburgering voor naturalisatie",https://ind.nl/nl/nederlanderschap/inburgering-voor-naturalisatie,na slagen: digitaal inburgeringsdiploma; geen inburgeringsexamen bij optie
+N05,Naturalisatie,"Onderdelen inburgeringsexamen: lezen, luisteren, schrijven, spreken, KNM, ONA (Wi2013) of MAP (Wi2021), participatieverklaringstraject",7,onderdelen,"IND, Inburgering voor naturalisatie",https://ind.nl/nl/nederlanderschap/inburgering-voor-naturalisatie,telling van de opsomming op de IND-pagina
+K01,Kosten IND 2026,Naturalisatieverzoek 1 persoon,1139,euro,"IND, Leges: kosten van een aanvraag",https://ind.nl/nl/kosten,
+K02,Kosten IND 2026,Naturalisatieverzoek samen met partner,1454,euro,"IND, Leges",https://ind.nl/nl/kosten,
+K03,Kosten IND 2026,Mee-naturaliseren kind jonger dan 18,168,euro,"IND, Leges",https://ind.nl/nl/kosten,
+K04,Kosten IND 2026,"Verzoek door staatloze, vergunninghouder asiel of EU-langdurig ingezetene met aantekening internationale bescherming",847,euro,"IND, Leges",https://ind.nl/nl/kosten,
+K05,Kosten IND 2026,Optieverzoek 1 persoon,241,euro,"IND, Leges",https://ind.nl/nl/kosten,
+K06,Kosten IND 2026,Optieverzoek samen met partner,412,euro,"IND, Leges",https://ind.nl/nl/kosten,
+E01,Examen DUO,Examen Kennis van de Nederlandse Maatschappij (KNM): duur,45,minuten,"DUO, inburgeren.nl, Kennisexamens",https://www.inburgeren.nl/examen-doen/inhoud-kennisexamens.jsp,"op de computer, vragen per thema"
+E02,Examen DUO,Examen ONA (Wi2013): kosten,40,euro,"DUO, inburgeren.nl, Kennisexamens",https://www.inburgeren.nl/examen-doen/inhoud-kennisexamens.jsp,portfolio met 8 resultaatkaarten plus eindgesprek (ca. 30 minuten) of 64 uur ONA-cursus
+E03,Examen DUO,Examenkosten per taalexamen en KNM,50,euro per examen,"DUO, inburgeren.nl, Hoeveel kost inburgeren?",https://www.inburgeren.nl/inburgeren-betalen/,gecontroleerd 28-11-2026; pagina gaf HTTP 500 op 06-12-2026
+E04,Examen DUO,Totale examenkosten Wet inburgering 2013 (4 taalexamens + KNM + ONA),290,euro,"DUO, inburgeren.nl, Hoeveel kost inburgeren?",https://www.inburgeren.nl/inburgeren-betalen/,gecontroleerd 28-11-2026
+E05,Examen DUO,Totale examenkosten Wet inburgering 2021 (zonder ONA; MAP gratis),250,euro,"DUO, inburgeren.nl, Hoeveel kost inburgeren?",https://www.inburgeren.nl/inburgeren-betalen/,gecontroleerd 28-11-2026
+E06,Examen DUO,Participatieverklaring tekenen: termijn Wi2021,3,jaar,"DUO, inburgeren.nl, Kennisexamens",https://www.inburgeren.nl/examen-doen/inhoud-kennisexamens.jsp,Wi2013: 1 jaar na inschrijving bij de gemeente; boete bij verwijtbaar te laat 340 euro
+E07,Examen DUO,Inburgeringstermijn Wi2013,3,jaar,"DUO, Voortgangscijfers Wi2013",https://www.duo.nl/data/Totaal%20Nederland.pdf,na verwijtbare overschrijding: boete en nieuwe termijn van 2 jaar
+S01,Staatsexamen NT2,"Onderdelen per programma: Lezen, Luisteren, Schrijven, Spreken",4,onderdelen,"CvTE, Jaarverslag 2025, par. 2.5",https://www.cvte.nl/site/binaries/site-content/collections/documents/2026/04/13/jaarverslag-2025/jaarverslag-college-voor-toetsen-en-examens.pdf,"programma I vergelijkbaar met B1, programma II met B2; diploma na slagen voor alle 4"
+S02,Inburgeringsexamen,"Examenonderdelen volgens het kabinet: spreek-, luister-, schrijf-, leesvaardigheid en KNM",5,onderdelen,"Kamerstuk 37035-XV nr. 3, antwoord 57",https://www.tweedekamer.nl/downloads/document?id=2026D46396,"taalonderdelen op A2, B1 of B2"

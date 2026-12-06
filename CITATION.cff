@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025"
+authors:
+  - family-names: Vomigarbi
+    given-names: Nesra
+    affiliation: "Inburgering Examen (inburgering-examen.nl)"
+type: dataset
+version: 1.0.0
+date-released: "2026-12-06"
+license: CC-BY-4.0
+url: "https://inburgering-examen.nl/"
+repository-code: "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026"
+keywords:
+  - inburgeringsexamen
+  - inburgering
+  - naturalisatie
+  - Nederlanderschap
+  - Staatsexamen NT2
+  - KNM
+  - Netherlands
+  - Nederland
+  - naturalisation
+  - citizenship
+  - civic integration
+  - CBS
+  - DUO
+  - IND
+  - open data
