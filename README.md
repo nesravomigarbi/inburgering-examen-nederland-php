@@ -8,6 +8,8 @@ Data package for the dataset *Dutch Civic Integration Exam and Naturalisation: O
 
 - **Source repository:** https://github.com/nesravomigarbi/inburgering-examen-nederland-2026
 - **License:** CC BY 4.0 (see `LICENSE`)
+- **DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002277.svg)](https://doi.org/10.5281/zenodo.25002277) [10.5281/zenodo.25002277](https://doi.org/10.5281/zenodo.25002277) (all versions: [10.5281/zenodo.25002276](https://doi.org/10.5281/zenodo.25002276))
+- **Zenodo:** https://zenodo.org/records/25002277
 
 It bundles CBS tables on every acquisition of Dutch nationality since 1985 (by procedure, and 2022–2025 by former nationality), IND naturalisation figures 2021 – August 2026, official pass rates of the inburgeringsexamen (A2/B1/B2, 2026) and the Staatsexamen NT2 (2021–2025), DUO progress data for the Wi2013 and Wi2021, and the naturalisation and exam rules.
 
@@ -52,10 +54,11 @@ CBS StatLine 37199ned and 85630NED (CC BY 4.0); IND Jaarcijfers 2023–2025 and 
 
 ## Citation
 
-> Vomigarbi, N. (2026). Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025 (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/inburgering-examen-nederland-2026
+> Vomigarbi, N. (2026). Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025 (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002277
 
 ## Also available on
 
+- [Zenodo (DOI 10.5281/zenodo.25002277)](https://doi.org/10.5281/zenodo.25002277)
 - [Mendeley Data (DOI 10.17632/4fzbmpw2c8.1)](https://doi.org/10.17632/4fzbmpw2c8.1)
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/inburgering-examen-nederland-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/dutch-naturalisation-and-inburgering-exam-19852026)

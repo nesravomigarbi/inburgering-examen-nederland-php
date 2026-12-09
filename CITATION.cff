@@ -8,7 +8,11 @@ authors:
 type: dataset
 version: 1.0.0
 date-released: "2026-12-06"
+doi: 10.5281/zenodo.25002277
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25002277
+    description: "Zenodo"
   - type: doi
     value: 10.17632/4fzbmpw2c8.1
     description: "Mendeley Data"
