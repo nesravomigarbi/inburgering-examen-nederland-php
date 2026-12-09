@@ -8,6 +8,10 @@ authors:
 type: dataset
 version: 1.0.0
 date-released: "2026-12-06"
+identifiers:
+  - type: doi
+    value: 10.17632/4fzbmpw2c8.1
+    description: "Mendeley Data"
 license: CC-BY-4.0
 url: "https://inburgering-examen.nl/"
 repository-code: "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026"

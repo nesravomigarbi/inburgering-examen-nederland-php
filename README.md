@@ -56,6 +56,7 @@ CBS StatLine 37199ned and 85630NED (CC BY 4.0); IND Jaarcijfers 2023–2025 and 
 
 ## Also available on
 
+- [Mendeley Data (DOI 10.17632/4fzbmpw2c8.1)](https://doi.org/10.17632/4fzbmpw2c8.1)
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/inburgering-examen-nederland-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/dutch-naturalisation-and-inburgering-exam-19852026)
 - [GitHub](https://github.com/nesravomigarbi/inburgering-examen-nederland-2026)
